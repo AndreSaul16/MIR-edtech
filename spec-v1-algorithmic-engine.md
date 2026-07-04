@@ -3,6 +3,7 @@
 > Fase SDD-Spec v1. Cobertura: FSRS-5, CAT/IRT 4PL, DKT-lite, Banco+Auto-calibración+Fatiga.
 > RF-01 a RF-25. 12 tablas PostgreSQL + TimescaleDB. 6 grupos de API contracts.
 > Para la capa de producto (RF-26 a RF-106), ver `spec-v2-product-layer.md`.
+> **Estado de implementación (archive, 2026-07-04)**: ver `spec-status-matrix.md` — RF-01 a RF-25.
 
 **Versión:** 1.0 · **Fase:** SDD-Spec · **Estado:** Draft para implementación
 **Cambio:** "MIR EdTech de Frontera — la app definitiva para que los médicos estudien"

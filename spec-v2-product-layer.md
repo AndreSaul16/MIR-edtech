@@ -2,6 +2,7 @@
 
 > Ampliación de la Spec v1 (motor algorítmico). Continúa desde RF-26.
 > Principio fundacional: **auto-comparación como motor de motivación** — el usuario compite contra su yo del pasado, no contra otros.
+> **Estado de implementación (archive, 2026-07-04)**: ver `spec-status-matrix.md` — RF-26 a RF-106.
 
 ---
 

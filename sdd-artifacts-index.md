@@ -7,8 +7,12 @@
 ## Estado del ciclo SDD
 
 ```
-explore ✅ → propose ✅ → spec ✅ (v1+v2+v3) → design ✅ → tasks ✅ → apply ✅ (núcleo + validación viva) → verify ✅ (v1/v2/v3) → archive 🔲
+explore ✅ → propose ✅ → spec ✅ (v1+v2+v3) → design ✅ → tasks ✅ → apply ✅ (núcleo + validación viva) → verify ✅ (v1/v2/v3) → archive ✅
 ```
+
+**Ciclo SDD completo (2026-07-04).** Cierre formal en [`sdd-archive.md`](sdd-archive.md):
+veredicto habilitante = PASS de `sdd-verify-3.md`, specs v1/v2/v3 sincronizadas con
+`spec-status-matrix.md`, backlog del próximo ciclo consolidado en `docs/pending.md`.
 
 ## Progreso de apply (actualización 2026-07-04, 3ª sesión — validación viva)
 
@@ -72,13 +76,23 @@ explore ✅ → propose ✅ → spec ✅ (v1+v2+v3) → design ✅ → tasks ✅
 | **Verify** | `sdd-verify.md` / `sdd-reverify.md` | Validación estructural inicial | — |
 | **Verify** | `sdd-verify-2.md` | 2ª pasada: tests reales sobre SQLite, estado honesto | — |
 | **Verify** | `sdd-verify-3.md` | **3ª pasada: validación VIVA e2e + modelos reales (FSRS-5, pgvector)** | — |
+| **Archive** | `sdd-archive.md` | Reporte de cierre del ciclo: veredicto habilitante, specs sincronizadas, changelog, completitud de tasks, pendientes heredados, trazabilidad engram | RF-01 a RF-152 |
+| **Archive** | `spec-status-matrix.md` | Matriz de estado de implementación por clúster de dominio (anexo de las 3 specs) | RF-01 a RF-152 |
+| **Archive** | `CHANGELOG.md` | Changelog del incremento `[0.1.0]` (Keep a Changelog) | — |
+| **Archive** | `docs/architecture.md`, `docs/services.md`, `docs/development.md`, `docs/pending.md` | Documentación de ingeniería de la arquitectura real implementada + backlog priorizado | — |
 
 ## Pendiente de crear
 
-| Fase | Artefacto | Descripción |
+Todos los artefactos del ciclo SDD `mir-edtech-frontier-platform` están creados; el ciclo está
+cerrado (ver `sdd-archive.md`). El único "pendiente de crear" real es funcionalidad de producto,
+no artefactos SDD — queda como backlog priorizado en `docs/pending.md` para el próximo ciclo:
+
+| Prioridad | Pendiente | Descripción |
 |------|-----------|-------------|
-| **Apply** | *(UI)* | Rutas de UI del diseño aún sin construir (analytics, groups, paths, onboarding, billing) |
-| **Archive** | `sdd-archive.md` | Sync specs finales + changelog |
+| P0 | *(UI)* | Rutas de UI del diseño aún sin construir (analytics, groups, paths, onboarding, billing, simulacro CAT, documents, search, knowledge-map) |
+| P0 | `ai-gen-svc` LLM real | Proveedores LLM reales no implementados (`NotImplementedError` explícito); siempre corre plantillas deterministas |
+| P0/P1 | Testing | Suite de integración servicio-a-servicio, E2E Playwright, cobertura ≥80% |
+| P1 | Modelos pesados | BioBERT/DeBERTa/Whisper activables por env, no ejecutados en vivo (coste CPU) |
 
 ## Decisiones clave resueltas
 
@@ -106,11 +120,14 @@ Infra:     PWA offline-first (Service Workers + IndexedDB) + CDN (media + modelo
 
 ## Cómo continuar
 
-Si eres una herramienta AI retomando este proyecto:
+El ciclo SDD `mir-edtech-frontier-platform` está **completo y archivado**
+(`sdd-archive.md`, 2026-07-04). Si eres una herramienta AI retomando este proyecto para abrir el
+**siguiente ciclo SDD**:
 
-1. **Lee este archivo primero** — `sdd-artifacts-index.md`
-2. **Lee la propuesta** — `sdd-proposal.md` (visión y decisiones)
-3. **Lee las specs** — `spec-v1-algorithmic-engine.md` + `spec-v2-product-layer.md` + `spec-v3-ai-generative.md` (RF-01 a RF-152)
-4. **Lee el schema** — `database-schema.md` (modelo de datos relacional)
-5. **Consulta engram memory** — proyecto `mir`, topic_keys `sdd/mir-edtech/*`
-6. **Siguiente fase**: Design (arquitectura de servicios + NoSQL schema + frontend PWA + 3D + RAG + LangGraph)
+1. **Lee el cierre del ciclo anterior** — `sdd-archive.md` (veredicto, qué se entregó, pendientes)
+2. **Lee el backlog priorizado** — `docs/pending.md` (P0/P1/P2 — de aquí sale la próxima propuesta)
+3. **Lee el estado real de implementación** — `spec-status-matrix.md` (qué RFs están ✅/⚠️/🔲)
+4. **Lee las specs vigentes** — `spec-v1-algorithmic-engine.md` + `spec-v2-product-layer.md` + `spec-v3-ai-generative.md` (RF-01 a RF-152, siguen siendo la fuente de verdad)
+5. **Lee la arquitectura real** — `docs/architecture.md` + `docs/services.md` (no `sdd-design.md` a ciegas, que incluye aspiracional no implementado)
+6. **Consulta engram memory** — proyecto `mir`, topic_keys `sdd/mir-edtech-frontier-platform/*`
+7. **Siguiente fase**: Explore/Propose sobre el backlog de `docs/pending.md` (nuevo change name)

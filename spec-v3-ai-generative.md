@@ -3,6 +3,7 @@
 > Ampliación de Spec v1 (motor algorítmico) y Spec v2 (capa de producto).
 > Continúa desde RF-107. Esta spec trae IA **generativa** al producto, no solo predictiva.
 > Principio: "IA-first de frontera" significa que la IA crea contenido, no solo lo evalúa.
+> **Estado de implementación (archive, 2026-07-04)**: ver `spec-status-matrix.md` — RF-107 a RF-152.
 
 ---
 

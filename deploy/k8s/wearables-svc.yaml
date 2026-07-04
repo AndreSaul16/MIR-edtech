@@ -1,0 +1,67 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mir-wearables-svc
+  labels:
+    app: mir
+    service: wearables
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: mir
+      service: wearables
+  template:
+    metadata:
+      labels:
+        app: mir
+        service: wearables
+    spec:
+      containers:
+        - name: wearables-svc
+          image: ghcr.io/mir-edtech/wearables-svc:latest
+          ports:
+            - containerPort: 8008
+          env:
+            - name: DATABASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: mir-db-credentials
+                  key: url
+            - name: REDIS_URL
+              valueFrom:
+                secretKeyRef:
+                  name: mir-db-credentials
+                  key: redis_url
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
+            limits:
+              cpu: "500m"
+              memory: "256Mi"
+          livenessProbe:
+            httpGet:
+              path: /api/v1/wearables/health
+              port: 8008
+            initialDelaySeconds: 10
+            periodSeconds: 30
+          readinessProbe:
+            httpGet:
+              path: /api/v1/wearables/health
+              port: 8008
+            initialDelaySeconds: 5
+            periodSeconds: 10
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mir-wearables-svc
+spec:
+  selector:
+    app: mir
+    service: wearables
+  ports:
+    - port: 8008
+      targetPort: 8008
+  type: ClusterIP

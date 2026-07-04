@@ -98,6 +98,13 @@ services:
       - VIRTUAL_PATIENT_SVC_URL=http://virtual-patient-svc:8012
       - WEBXR_SVC_URL=http://webxr-svc:8013
       - BILLING_SVC_URL=http://billing-svc:8014
+      - STUDY_SVC_URL=http://study-svc:8015
+      - TUTOR_SVC_URL=http://tutor-svc:8016
+      - SEARCH_SVC_URL=http://search-svc:8017
+      - MEDIA_SVC_URL=http://media-svc:8018
+      - SOCIAL_SVC_URL=http://social-svc:8019
+      - RECOMMENDATION_SVC_URL=http://recommendation-svc:8020
+      - PATH_SVC_URL=http://path-svc:8021
     depends_on:
       - auth-svc
     networks:
@@ -215,8 +222,10 @@ services:
       - "8010:8010"
     environment:
       - REDIS_URL=redis://redis:6379/3
+      - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
     depends_on:
       - redis
+      - postgres
     networks:
       - mir-network
     restart: unless-stopped
@@ -267,6 +276,23 @@ services:
       - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
     depends_on:
       - postgres
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  study-svc:
+    build: ./services/study-svc
+    container_name: mir-study-svc
+    ports:
+      - "8015:8015"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
+      - REDIS_URL=redis://redis:6379/5
+      - ALGORITHM_SVC_URL=http://algorithm-svc:8004
+    depends_on:
+      - postgres
+      - redis
+      - algorithm-svc
     networks:
       - mir-network
     restart: unless-stopped

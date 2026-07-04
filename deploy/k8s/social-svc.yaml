@@ -1,0 +1,67 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mir-social-svc
+  labels:
+    app: mir
+    service: social
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: mir
+      service: social
+  template:
+    metadata:
+      labels:
+        app: mir
+        service: social
+    spec:
+      containers:
+        - name: social-svc
+          image: ghcr.io/mir-edtech/social-svc:latest
+          ports:
+            - containerPort: 8019
+          env:
+            - name: DATABASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: mir-db-credentials
+                  key: url
+            - name: REDIS_URL
+              valueFrom:
+                secretKeyRef:
+                  name: mir-db-credentials
+                  key: redis_url
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
+            limits:
+              cpu: "500m"
+              memory: "256Mi"
+          livenessProbe:
+            httpGet:
+              path: /api/v1/social/health
+              port: 8019
+            initialDelaySeconds: 10
+            periodSeconds: 30
+          readinessProbe:
+            httpGet:
+              path: /api/v1/social/health
+              port: 8019
+            initialDelaySeconds: 5
+            periodSeconds: 10
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mir-social-svc
+spec:
+  selector:
+    app: mir
+    service: social
+  ports:
+    - port: 8019
+      targetPort: 8019
+  type: ClusterIP

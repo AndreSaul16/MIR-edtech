@@ -1,0 +1,67 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mir-search-svc
+  labels:
+    app: mir
+    service: search
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: mir
+      service: search
+  template:
+    metadata:
+      labels:
+        app: mir
+        service: search
+    spec:
+      containers:
+        - name: search-svc
+          image: ghcr.io/mir-edtech/search-svc:latest
+          ports:
+            - containerPort: 8017
+          env:
+            - name: DATABASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: mir-db-credentials
+                  key: url
+            - name: REDIS_URL
+              valueFrom:
+                secretKeyRef:
+                  name: mir-db-credentials
+                  key: redis_url
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
+            limits:
+              cpu: "500m"
+              memory: "256Mi"
+          livenessProbe:
+            httpGet:
+              path: /api/v1/search/health
+              port: 8017
+            initialDelaySeconds: 10
+            periodSeconds: 30
+          readinessProbe:
+            httpGet:
+              path: /api/v1/search/health
+              port: 8017
+            initialDelaySeconds: 5
+            periodSeconds: 10
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mir-search-svc
+spec:
+  selector:
+    app: mir
+    service: search
+  ports:
+    - port: 8017
+      targetPort: 8017
+  type: ClusterIP

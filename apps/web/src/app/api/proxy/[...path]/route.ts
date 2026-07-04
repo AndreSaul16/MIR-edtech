@@ -58,6 +58,19 @@ async function forward(
       }
     });
 
+    // SSE (text/event-stream): reenvía el ReadableStream sin bufferizar para que
+    // el streaming del tutor llegue token a token al cliente.
+    const contentType = upstream.headers.get('content-type') ?? '';
+    if (contentType.includes('text/event-stream') && upstream.body) {
+      responseHeaders.set('Cache-Control', 'no-cache, no-transform');
+      responseHeaders.set('Connection', 'keep-alive');
+      return new NextResponse(upstream.body, {
+        status: upstream.status,
+        statusText: upstream.statusText,
+        headers: responseHeaders,
+      });
+    }
+
     const body = await upstream.arrayBuffer();
     return new NextResponse(body, {
       status: upstream.status,

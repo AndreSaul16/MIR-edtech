@@ -2,12 +2,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Box, ChevronRight } from 'lucide-react';
 import { Card, CardDescription, CardTitle } from '@/components/ui/Card';
-import { ANATOMY_MODELS } from '@/lib/anatomy/models';
+import { getAnatomyModels } from '@/lib/anatomy/api';
 
 export const metadata: Metadata = { title: 'Anatomía 3D' };
 
-// Server Component: lista el catálogo de modelos anatómicos.
-export default function AnatomyIndexPage() {
+// Server Component: lista el catálogo de modelos anatómicos (anatomy-svc, con
+// fallback al catálogo local si el backend no responde).
+export default async function AnatomyIndexPage() {
+  const models = await getAnatomyModels();
   return (
     <div className="mx-auto flex max-w-3xl flex-col gap-6">
       <div className="flex flex-col gap-1">
@@ -19,7 +21,7 @@ export default function AnatomyIndexPage() {
       </div>
 
       <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-        {ANATOMY_MODELS.map((model) => (
+        {models.map((model) => (
           <li key={model.id}>
             <Link
               href={`/anatomy/${model.id}`}

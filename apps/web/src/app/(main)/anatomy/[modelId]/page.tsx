@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
 import { AnatomyViewer } from '@/components/anatomy/AnatomyViewer';
 import { ANATOMY_MODELS, getAnatomyModel } from '@/lib/anatomy/models';
+import { getAnatomyModelById } from '@/lib/anatomy/api';
 
 interface PageProps {
   params: Promise<{ modelId: string }>;
@@ -20,10 +21,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return { title: model ? `Anatomía · ${model.name}` : 'Anatomía 3D' };
 }
 
-// Server Component: resuelve el modelo y delega el render 3D al visor cliente.
+// Server Component: resuelve el modelo (anatomy-svc con fallback al mock) y
+// delega el render 3D al visor cliente.
 export default async function AnatomyModelPage({ params }: PageProps) {
   const { modelId } = await params;
-  const model = getAnatomyModel(modelId);
+  const model = await getAnatomyModelById(modelId);
   if (!model) notFound();
 
   return (

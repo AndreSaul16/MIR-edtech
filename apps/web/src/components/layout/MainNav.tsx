@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { CalendarCheck, Layers, ClipboardList, Trophy, Box } from 'lucide-react';
+import { CalendarCheck, Layers, ClipboardList, Trophy, Box, Sparkles } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { cn } from '@/lib/utils/cn';
 
@@ -16,6 +16,7 @@ const NAV_ITEMS: NavItem[] = [
   { href: '/today', label: 'Hoy', icon: CalendarCheck },
   { href: '/study/review', label: 'Repaso', icon: Layers },
   { href: '/exam', label: 'Examen', icon: ClipboardList },
+  { href: '/tutor', label: 'Tutor IA', icon: Sparkles },
   { href: '/anatomy', label: 'Anatomía', icon: Box },
   { href: '/profile/personal-best', label: 'Récords', icon: Trophy },
 ];

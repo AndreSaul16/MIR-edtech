@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+/*
+ * MIR EdTech — Design tokens (Tailwind 4 @theme)
+ * Modo oscuro por defecto (offline-first, sesiones nocturnas de estudio).
+ * Tipografía médica legible. Colores de acento + semáforo de fatiga.
+ */
+@theme {
+  /* Marca */
+  --color-primary: #0066ff;
+  --color-primary-dark: #0044cc;
+  --color-primary-foreground: #ffffff;
+  --color-accent: #00d4aa;
+  --color-danger: #ff3366;
+  --color-success: #00cc66;
+  --color-warning: #ffaa00;
+
+  /* Semáforo de fatiga */
+  --color-fatigue-green: #00cc66;
+  --color-fatigue-amber: #ffaa00;
+  --color-fatigue-red: #ff3366;
+
+  /* Superficies (dark) */
+  --color-bg: #0a0a0f;
+  --color-surface: #14141f;
+  --color-surface-elevated: #1e1e2e;
+  --color-border: #2a2a3a;
+
+  /* Texto */
+  --color-text: #f5f5fa;
+  --color-text-muted: #9a9ab0;
+
+  /* Ratings FSRS */
+  --color-rating-again: #ff3366;
+  --color-rating-hard: #ffaa00;
+  --color-rating-good: #00cc66;
+  --color-rating-easy: #0066ff;
+
+  /* Tipografía */
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+
+  /* Radios */
+  --radius-card: 16px;
+  --radius-button: 12px;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Foco visible accesible en toda la app */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Respeta reduce-motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 
 // Rutas que requieren autenticación
-const PROTECTED_ROUTES = ['/study', '/exam', '/tutor', '/anatomy', '/profile'];
+const PROTECTED_ROUTES = ['/today', '/study', '/exam', '/tutor', '/anatomy', '/profile'];
 
 // Rutas de autenticación (no accesibles si ya estás logueado)
 const AUTH_ROUTES = ['/login', '/register'];
@@ -23,7 +23,7 @@ export function middleware(request: NextRequest) {
   // 2. Verificar si es una ruta de auth y ya hay token (redirigir al panel de estudio)
   const isAuthRoute = AUTH_ROUTES.some(route => pathname.startsWith(route));
   if (isAuthRoute && token) {
-    return NextResponse.redirect(new URL('/study', request.url));
+    return NextResponse.redirect(new URL('/today', request.url));
   }
 
   return NextResponse.next();

@@ -7,13 +7,26 @@
 ## Estado del ciclo SDD
 
 ```
-explore ✅ → propose ✅ → spec ✅ (v1+v2+v3) → design ✅ → tasks ✅ → apply ⏳ (avanzada) → verify 🔲 → archive 🔲
+explore ✅ → propose ✅ → spec ✅ (v1+v2+v3) → design ✅ → tasks ✅ → apply ✅ (núcleo + validación viva) → verify ✅ (v1/v2/v3) → archive 🔲
 ```
 
-## Progreso de apply (actualización 2026-07-04, sesión agente autónomo)
+## Progreso de apply (actualización 2026-07-04, 3ª sesión — validación viva)
 
-**Suite global: 235 tests, 0 fallos, en 23 servicios. Frontend `tsc --noEmit` limpio.**
-Detalle honesto de lo pendiente en `sdd-verify-2.md`.
+**Suite global: 270 tests, 0 fallos, en 25 servicios. Frontend `tsc --noEmit` limpio.**
+**Validación VIVA end-to-end contra infra real (Podman): smoke e2e 10/10.** Detalle en `sdd-verify-3.md`.
+
+### Novedades de esta pasada (verify-3)
+- [x] **Infra viva**: PostgreSQL 16+TimescaleDB+**pgvector**, MongoDB rs0, Redis 7 en Podman rootless; 11 servicios core con uvicorn contra infra real (`scripts/dev-up.sh`, `smoke-e2e.sh`)
+- [x] **FSRS-5 real**: `py-fsrs` Scheduler + 19 pesos canónicos (sustituye placeholders); tests contra el algoritmo real (algorithm-svc 62→68)
+- [x] **pgvector real** en tutor-svc: tabla `rag_embeddings` + HNSW + búsqueda coseno; ingest de documentos; fallback en memoria (tutor 21→25)
+- [x] **ai-gen-svc** (8024): generación de casos clínicos CoD+CoVe con LLM abstracto + fallback determinista (19 tests)
+- [x] **anatomy-svc** (8023): backend del catálogo 3D que consume el visor WebXR (6 tests); frontend conectado con fallback al mock
+- [x] **Migraciones centralizadas** 000002 (37 tablas + rag_embeddings) generadas desde metadata SQLAlchemy; runner `db-migrate.sh`
+- [x] **UI**: ruta tutor chat SSE + proxy BFF con passthrough de stream; iconos PWA
+- [x] **3 bugs de runtime** corregidos solo detectables en vivo (auth DSN asyncpg, study naive/aware datetime, progress sin create_all)
+- [ ] Pendiente honesto: rutas UI analytics/groups/paths/onboarding/billing; modelos pesados (BioBERT/DeBERTa/Whisper) por env; E2E Playwright; cobertura ≥80%
+
+### P0 — Producto mínimo funcional (verify-2)
 
 ### P0 — Producto mínimo funcional
 - [x] Gateway: routing corregido (bug env vars AUTH_SERVICE_URL vs AUTH_SVC_URL) + mapa de segmentos coherente con compose
@@ -52,13 +65,19 @@ Detalle honesto de lo pendiente en `sdd-verify-2.md`.
 | **Apply (M1)** | `services/auth-svc/` | Microservicio de Autenticación y Autorización en FastAPI con Argon2id, JWT RS256 y JWKS | — |
 | **Apply (M1)** | `services/gateway/` | API Gateway asíncrono en FastAPI con soporte para Streaming (SSE) y proxy transparente | — |
 | **Apply (M1)** | `apps/web/` | BFF de Next.js 15 (App Router) con gestión segura de cookies HttpOnly y middleware de rutas | — |
+| **Apply** | `services/` | 25 microservicios FastAPI (incl. ai-gen-svc 8024, anatomy-svc 8023) | RF-01 a RF-152 |
+| **Apply** | `deploy/podman/infra-compose.yml` | Infra local Podman rootless (PostgreSQL+pgvector, Mongo rs0, Redis) | — |
+| **Apply** | `scripts/` | dev-up/dev-down/restart-svc/health-check/db-migrate/gen_migration/**smoke-e2e** | — |
+| **Apply** | `infra/db/migrations/000002_*` | Migraciones centralizadas de tablas de servicios (up/down) | — |
+| **Verify** | `sdd-verify.md` / `sdd-reverify.md` | Validación estructural inicial | — |
+| **Verify** | `sdd-verify-2.md` | 2ª pasada: tests reales sobre SQLite, estado honesto | — |
+| **Verify** | `sdd-verify-3.md` | **3ª pasada: validación VIVA e2e + modelos reales (FSRS-5, pgvector)** | — |
 
 ## Pendiente de crear
 
 | Fase | Artefacto | Descripción |
 |------|-----------|-------------|
-| **Apply** | *(código)* | Implementación |
-| **Verify** | `sdd-verify.md` | Validación contra specs |
+| **Apply** | *(UI)* | Rutas de UI del diseño aún sin construir (analytics, groups, paths, onboarding, billing) |
 | **Archive** | `sdd-archive.md` | Sync specs finales + changelog |
 
 ## Decisiones clave resueltas

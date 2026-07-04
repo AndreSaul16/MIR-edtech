@@ -1,0 +1,78 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mir-gateway
+  labels:
+    app: mir
+    service: gateway
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: mir
+      service: gateway
+  template:
+    metadata:
+      labels:
+        app: mir
+        service: gateway
+    spec:
+      containers:
+        - name: gateway
+          image: ghcr.io/mir-edtech/gateway:latest
+          ports:
+            - containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: mir-gateway-config
+          resources:
+            requests:
+              cpu: "200m"
+              memory: "256Mi"
+            limits:
+              cpu: "1000m"
+              memory: "512Mi"
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 10
+            periodSeconds: 30
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 5
+            periodSeconds: 10
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mir-gateway
+spec:
+  selector:
+    app: mir
+    service: gateway
+  ports:
+    - port: 8000
+      targetPort: 8000
+  type: ClusterIP
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mir-gateway-config
+data:
+  AUTH_SVC_URL: "http://mir-auth-svc:8001"
+  SESSION_SVC_URL: "http://mir-session-svc:8002"
+  NLI_SVC_URL: "http://mir-nli-svc:8003"
+  ALGORITHM_SVC_URL: "http://mir-algorithm-svc:8004"
+  QUESTION_SVC_URL: "http://mir-question-bank-svc:8005"
+  CONTENT_SVC_URL: "http://mir-content-svc:8006"
+  PROGRESS_SVC_URL: "http://mir-progress-svc:8007"
+  WEARABLES_SVC_URL: "http://mir-wearables-svc:8008"
+  GAMIFICATION_SVC_URL: "http://mir-gamification-svc:8009"
+  NOTIFICATION_SVC_URL: "http://mir-notification-svc:8010"
+  ANALYTICS_SVC_URL: "http://mir-analytics-svc:8011"
+  VIRTUAL_PATIENT_SVC_URL: "http://mir-virtual-patient-svc:8012"
+  WEBXR_SVC_URL: "http://mir-webxr-svc:8013"

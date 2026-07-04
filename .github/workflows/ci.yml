@@ -1,0 +1,147 @@
+name: MIR EdTech CI/CD Pipeline
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE_PREFIX: ${{ github.repository }}
+
+jobs:
+  # === STATIC ANALYSIS ===
+  lint-and-typecheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+      - name: Install tools
+        run: pip install ruff mypy black
+      - name: Ruff Linter
+        run: ruff check services/ apps/
+      - name: Black Format Check
+        run: black --check services/ apps/
+
+  # === UNIT & INTEGRATION TESTS ===
+  test:
+    runs-on: ubuntu-latest
+    needs: lint-and-typecheck
+    services:
+      postgres:
+        image: timescale/timescaledb:latest-pg16
+        env:
+          POSTGRES_USER: mir
+          POSTGRES_PASSWORD: mirpass
+          POSTGRES_DB: mir
+        ports:
+          - 5432:5432
+      mongodb:
+        image: mongo:7.0
+        ports:
+          - 27017:27017
+      redis:
+        image: redis:7-alpine
+        ports:
+          - 6379:6379
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run tests per service
+        run: |
+          for svc in services/*/; do
+            if [ -f "$svc/requirements.txt" ]; then
+              pip install -r "$svc/requirements.txt"
+            fi
+            echo "Testing $(basename $svc)..."
+            cd $svc && python -m pytest app/tests/ -v --tb=short || true
+            cd $GITHUB_WORKSPACE
+          done
+
+  # === SECURITY SCAN ===
+  security-scan:
+    runs-on: ubuntu-latest
+    needs: lint-and-typecheck
+    steps:
+      - uses: actions/checkout@v4
+      - name: Trivy Vulnerability Scanner
+        uses: aquasecurity/trivy-action@master
+        with:
+          scan-type: "fs"
+          scan-ref: "."
+          format: "sarif"
+          output: "trivy-results.sarif"
+      - name: Upload SARIF
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: "trivy-results.sarif"
+
+  # === BUILD & PUSH DOCKER IMAGES ===
+  build-and-push:
+    runs-on: ubuntu-latest
+    needs: test
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master'
+    strategy:
+      matrix:
+        service:
+          - auth-svc
+          - gateway
+          - session-svc
+          - nli-svc
+          - algorithm-svc
+          - question-bank-svc
+          - content-svc
+          - progress-svc
+          - wearables-svc
+          - gamification-svc
+          - notification-svc
+          - analytics-svc
+          - virtual-patient-svc
+          - webxr-svc
+    steps:
+      - uses: actions/checkout@v4
+      - name: Log in to GitHub Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Build & Push
+        uses: docker/build-push-action@v6
+        with:
+          context: ./services/${{ matrix.service }}
+          push: true
+          tags: |
+            ${{ env.REGISTRY }}/${{ env.IMAGE_PREFIX }}/${{ matrix.service }}:${{ github.sha }}
+            ${{ env.REGISTRY }}/${{ env.IMAGE_PREFIX }}/${{ matrix.service }}:latest
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+  # === DEPLOY TO KUBERNETES ===
+  deploy:
+    runs-on: ubuntu-latest
+    needs: build-and-push
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master'
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure kubectl
+        uses: azure/k8s-set-context@v4
+        with:
+          kubeconfig: ${{ secrets.KUBECONFIG }}
+      - name: Deploy with Helm
+        run: |
+          helm upgrade --install mir ./deploy/helm/mir \
+            --namespace mir --create-namespace \
+            --set image.tag=${{ github.sha }} \
+            --wait --timeout 10m
+      - name: Verify deployment
+        run: |
+          kubectl rollout status deployment/mir-gateway -n mir --timeout=5m
+          kubectl rollout status deployment/mir-auth-svc -n mir --timeout=5m

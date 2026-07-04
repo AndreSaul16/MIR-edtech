@@ -1,0 +1,14 @@
+apiVersion: v2
+name: mir
+description: MIR EdTech Platform — Umbrella Helm Chart
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+keywords:
+  - edtech
+  - microservices
+  - ai
+  - medical-education
+maintainers:
+  - name: MIR Team
+    email: dev@mir.education

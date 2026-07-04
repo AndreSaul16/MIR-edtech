@@ -1,0 +1,299 @@
+version: '3.8'
+
+services:
+  # === INFRAESTRUCTURA ===
+  postgres:
+    image: timescale/timescaledb:latest-pg16
+    container_name: mir-postgres
+    environment:
+      POSTGRES_USER: mir
+      POSTGRES_PASSWORD: mirpass
+      POSTGRES_DB: mir
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./infra/db/migrations:/docker-entrypoint-initdb.d
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  mongodb:
+    image: mongo:7.0
+    container_name: mir-mongodb
+    command: mongod --replSet rs0 --bind_ip_all
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  mongodb-rs-init:
+    image: mongo:7.0
+    container_name: mir-mongodb-rs-init
+    depends_on:
+      - mongodb
+    networks:
+      - mir-network
+    entrypoint: ["bash", "-c", "sleep 5 && mongosh --host mongodb:27017 --eval 'rs.initiate({_id: \"rs0\", members: [{_id: 0, host: \"mongodb:27017\"}]})' || true"]
+
+  redis:
+    image: redis:7-alpine
+    container_name: mir-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  localstack:
+    image: localstack/localstack:latest
+    container_name: mir-localstack
+    ports:
+      - "4566:4566"
+    environment:
+      - SERVICES=s3
+      - AWS_DEFAULT_REGION=us-east-1
+    volumes:
+      - localstack_data:/var/lib/localstack
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  # === MICROSERVICIOS ===
+  auth-svc:
+    build: ./services/auth-svc
+    container_name: mir-auth-svc
+    ports:
+      - "8001:8001"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
+    depends_on:
+      - postgres
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  gateway:
+    build: ./services/gateway
+    container_name: mir-gateway
+    ports:
+      - "8000:8000"
+    environment:
+      - AUTH_SVC_URL=http://auth-svc:8001
+      - SESSION_SVC_URL=http://session-svc:8002
+      - NLI_SVC_URL=http://nli-svc:8003
+      - ALGORITHM_SVC_URL=http://algorithm-svc:8004
+      - QUESTION_SVC_URL=http://question-bank-svc:8005
+      - CONTENT_SVC_URL=http://content-svc:8006
+      - PROGRESS_SVC_URL=http://progress-svc:8007
+      - WEARABLES_SVC_URL=http://wearables-svc:8008
+      - GAMIFICATION_SVC_URL=http://gamification-svc:8009
+      - NOTIFICATION_SVC_URL=http://notification-svc:8010
+      - ANALYTICS_SVC_URL=http://analytics-svc:8011
+      - VIRTUAL_PATIENT_SVC_URL=http://virtual-patient-svc:8012
+      - WEBXR_SVC_URL=http://webxr-svc:8013
+      - BILLING_SVC_URL=http://billing-svc:8014
+    depends_on:
+      - auth-svc
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  session-svc:
+    build: ./services/session-svc
+    container_name: mir-session-svc
+    ports:
+      - "8002:8002"
+    environment:
+      - MONGODB_URL=mongodb://mongodb:27017
+      - REDIS_URL=redis://redis:6379/0
+    depends_on:
+      - mongodb
+      - redis
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  nli-svc:
+    build: ./services/nli-svc
+    container_name: mir-nli-svc
+    ports:
+      - "8003:8003"
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  algorithm-svc:
+    build: ./services/algorithm-svc
+    container_name: mir-algorithm-svc
+    ports:
+      - "8004:8004"
+    environment:
+      - REDIS_URL=redis://redis:6379/1
+    depends_on:
+      - redis
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  question-bank-svc:
+    build: ./services/question-bank-svc
+    container_name: mir-question-bank-svc
+    ports:
+      - "8005:8005"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
+    depends_on:
+      - postgres
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  content-svc:
+    build: ./services/content-svc
+    container_name: mir-content-svc
+    ports:
+      - "8006:8006"
+    volumes:
+      - content_data:/data/uploads
+    environment:
+      - STORAGE_BACKEND=local
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  progress-svc:
+    build: ./services/progress-svc
+    container_name: mir-progress-svc
+    ports:
+      - "8007:8007"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
+      - REDIS_URL=redis://redis:6379/2
+    depends_on:
+      - postgres
+      - redis
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  wearables-svc:
+    build: ./services/wearables-svc
+    container_name: mir-wearables-svc
+    ports:
+      - "8008:8008"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
+    depends_on:
+      - postgres
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  gamification-svc:
+    build: ./services/gamification-svc
+    container_name: mir-gamification-svc
+    ports:
+      - "8009:8009"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
+    depends_on:
+      - postgres
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  notification-svc:
+    build: ./services/notification-svc
+    container_name: mir-notification-svc
+    ports:
+      - "8010:8010"
+    environment:
+      - REDIS_URL=redis://redis:6379/3
+    depends_on:
+      - redis
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  analytics-svc:
+    build: ./services/analytics-svc
+    container_name: mir-analytics-svc
+    ports:
+      - "8011:8011"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
+    depends_on:
+      - postgres
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  virtual-patient-svc:
+    build: ./services/virtual-patient-svc
+    container_name: mir-virtual-patient-svc
+    ports:
+      - "8012:8012"
+    volumes:
+      - gltf_data:/data/gltf
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  webxr-svc:
+    build: ./services/webxr-svc
+    container_name: mir-webxr-svc
+    ports:
+      - "8013:8013"
+    volumes:
+      - xr_data:/data/xr-assets
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  billing-svc:
+    build: ./services/billing-svc
+    container_name: mir-billing-svc
+    ports:
+      - "8014:8014"
+    environment:
+      - STRIPE_SECRET_KEY=${STRIPE_SECRET_KEY:-sk_test_placeholder}
+      - STRIPE_WEBHOOK_SECRET=${STRIPE_WEBHOOK_SECRET:-whsec_placeholder}
+      - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
+    depends_on:
+      - postgres
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  # BFF Next.js
+  web:
+    build: ./apps/web
+    container_name: mir-web
+    ports:
+      - "3000:3000"
+    environment:
+      - API_GATEWAY_URL=http://gateway:8000
+    depends_on:
+      - gateway
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+  mongodb_data:
+  redis_data:
+  localstack_data:
+  content_data:
+  gltf_data:
+  xr_data:
+
+networks:
+  mir-network:
+    driver: bridge

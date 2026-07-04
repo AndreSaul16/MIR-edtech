@@ -1,0 +1,76 @@
+# Default values for MIR Helm chart
+image:
+  registry: ghcr.io
+  repository: mir-edtech
+  tag: latest
+  pullPolicy: IfNotPresent
+
+replicaCount: 2
+
+# Secrets managed by Vault — inject via External Secrets Operator
+vault:
+  enabled: true
+  address: "https://vault.mir.internal:8200"
+  role: "mir-backend"
+
+services:
+  auth:
+    port: 8001
+  gateway:
+    port: 8000
+  session:
+    port: 8002
+  nli:
+    port: 8003
+  algorithm:
+    port: 8004
+  questionBank:
+    port: 8005
+  content:
+    port: 8006
+  progress:
+    port: 8007
+  wearables:
+    port: 8008
+  gamification:
+    port: 8009
+  notification:
+    port: 8010
+  analytics:
+    port: 8011
+  virtualPatient:
+    port: 8012
+  webxr:
+    port: 8013
+
+ingress:
+  enabled: true
+  className: nginx
+  hosts:
+    - host: api.mir.education
+      paths:
+        - path: /
+          pathType: Prefix
+    - host: app.mir.education
+      paths:
+        - path: /
+          pathType: Prefix
+  tls:
+    - secretName: mir-tls
+      hosts:
+        - api.mir.education
+        - app.mir.education
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    cpu: 500m
+    memory: 256Mi
+
+autoscaling:
+  enabled: true
+  minReplicas: 2
+  maxReplicas: 10
+  targetCPUUtilizationPercentage: 70

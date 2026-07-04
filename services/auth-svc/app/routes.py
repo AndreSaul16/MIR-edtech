@@ -11,7 +11,7 @@ router = APIRouter()
 
 # Dependencia para obtener una conexión a la base de datos
 async def get_db_connection():
-    conn = await asyncpg.connect(settings.DATABASE_URL)
+    conn = await asyncpg.connect(settings.ASYNCPG_DSN)
     try:
         yield conn
     finally:

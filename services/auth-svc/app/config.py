@@ -16,6 +16,20 @@ class Settings(BaseSettings):
     
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
+    @property
+    def ASYNCPG_DSN(self) -> str:
+        """DSN nativo para asyncpg.connect().
+
+        DATABASE_URL suele venir con el dialecto de SQLAlchemy
+        (``postgresql+asyncpg://``). asyncpg.connect() no acepta el sufijo
+        ``+asyncpg``/``+psycopg`` en el esquema, así que lo normalizamos.
+        """
+        dsn = self.DATABASE_URL
+        for prefix in ("postgresql+asyncpg://", "postgresql+psycopg://", "postgres+asyncpg://"):
+            if dsn.startswith(prefix):
+                return "postgresql://" + dsn[len(prefix):]
+        return dsn
+
 settings = Settings()
 
 # Generar claves de prueba en memoria si no están configuradas

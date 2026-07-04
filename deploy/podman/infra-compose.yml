@@ -1,0 +1,59 @@
+# Infra-only compose for podman rootless (Misión 2 — validación viva).
+# Los 23 microservicios NO se containerizan aquí: corren con uvicorn desde el .venv
+# contra esta infra. Ver scripts/dev-up.sh y scripts/smoke-e2e.sh.
+#
+# Imagen postgres: timescaledb-ha:pg16 incluye TimescaleDB 2.28 + pgvector 0.8.
+version: '3.8'
+
+services:
+  postgres:
+    image: docker.io/timescale/timescaledb-ha:pg16
+    container_name: mir-postgres
+    environment:
+      POSTGRES_USER: mir
+      POSTGRES_PASSWORD: mirpass
+      POSTGRES_DB: mir
+    ports:
+      - "5432:5432"
+    volumes:
+      - mir_postgres_data:/home/postgres/pgdata/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mir -d mir"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  mongodb:
+    image: docker.io/library/mongo:7.0
+    container_name: mir-mongodb
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all"]
+    ports:
+      - "27017:27017"
+    volumes:
+      - mir_mongodb_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  redis:
+    image: docker.io/library/redis:7-alpine
+    container_name: mir-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - mir_redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+volumes:
+  mir_postgres_data:
+  mir_mongodb_data:
+  mir_redis_data:

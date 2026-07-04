@@ -10,7 +10,7 @@ from app.routes import router
 async def lifespan(app: FastAPI):
     # Lógica de inicio (verificar conexión a la base de datos)
     try:
-        conn = await asyncpg.connect(settings.DATABASE_URL)
+        conn = await asyncpg.connect(settings.ASYNCPG_DSN)
         await conn.close()
         print("Conexión de prueba a la base de datos PostgreSQL completada con éxito.")
     except Exception as e:

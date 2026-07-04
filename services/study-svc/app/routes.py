@@ -1,7 +1,7 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select
-from datetime import datetime
+from datetime import datetime, timezone
 from typing import Optional
 
 from app.database import get_db
@@ -132,9 +132,16 @@ def _parse_dt(value: Optional[str]) -> Optional[datetime]:
     if not value:
         return None
     try:
-        return datetime.fromisoformat(value.replace("Z", "+00:00"))
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
     except (ValueError, TypeError):
         return None
+    # La columna answers.next_review es TIMESTAMP WITHOUT TIME ZONE y created_at
+    # se genera con datetime.utcnow() (naive). algorithm-svc devuelve el next_review
+    # tz-aware (UTC): lo normalizamos a naive-UTC para no mezclar naive/aware, que
+    # asyncpg rechaza con DataError.
+    if dt.tzinfo is not None:
+        dt = dt.astimezone(timezone.utc).replace(tzinfo=None)
+    return dt
 
 
 @router.post("/exam/create", response_model=ExamOut, status_code=201)

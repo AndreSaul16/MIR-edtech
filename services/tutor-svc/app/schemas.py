@@ -36,6 +36,23 @@ class MessageCreate(BaseModel):
     p_mastery_context: Optional[Dict[str, float]] = None
 
 
+class DocumentChunkIn(BaseModel):
+    title: str = Field(min_length=1)
+    content: str = Field(min_length=1)
+
+
+class DocumentIngest(BaseModel):
+    title: str = Field(min_length=1)
+    source_type: str = "guideline"
+    chunks: List[DocumentChunkIn] = Field(min_length=1)
+
+
+class DocumentIngestOut(BaseModel):
+    chunk_ids: List[str]
+    chunks_ingested: int
+    vector_backend: str
+
+
 class FeedbackCreate(BaseModel):
     rating: int
     comment: Optional[str] = None

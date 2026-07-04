@@ -59,7 +59,8 @@ services_up() {
   start_svc gamification-svc 8009 DATABASE_URL="$PG_DSN_SA" REDIS_URL="$REDIS_BASE/5"
   start_svc session-svc 8002 MONGODB_URL="$MONGODB_URL" REDIS_URL="$REDIS_BASE/0"
   start_svc study-svc 8015 DATABASE_URL="$PG_DSN_SA" REDIS_URL="$REDIS_BASE/5" ALGORITHM_SVC_URL="http://localhost:8004"
-  start_svc tutor-svc 8016 DATABASE_URL="$PG_DSN_SA" REDIS_URL="$REDIS_BASE/6" EMBEDDINGS_BACKEND="${EMBEDDINGS_BACKEND:-pgvector}"
+  start_svc tutor-svc 8016 DATABASE_URL="$PG_DSN_SA" REDIS_URL="$REDIS_BASE/6" \
+    EMBEDDINGS_BACKEND="${EMBEDDINGS_BACKEND:-hash}" VECTOR_BACKEND="${VECTOR_BACKEND:-pgvector}"
   # Gateway al final: rutea a los servicios por localhost
   start_svc gateway 8000 \
     AUTH_SVC_URL="http://localhost:8001" \

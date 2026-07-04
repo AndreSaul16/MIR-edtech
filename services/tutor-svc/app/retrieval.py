@@ -9,9 +9,12 @@ from __future__ import annotations
 
 import math
 from dataclasses import dataclass, field
-from typing import Dict, List, Sequence
+from typing import Awaitable, Callable, Dict, List, Optional, Sequence, Tuple
 
 from app.embeddings import get_embedding_provider, tokenize
+
+# Un buscador vectorial recibe el vector de consulta y devuelve [(chunk_id, sim)].
+VectorSearcher = Callable[[Sequence[float], int], Awaitable[List[Tuple[str, float]]]]
 
 
 @dataclass
@@ -118,9 +121,12 @@ class HybridRetriever:
     Each chunk dict must expose: id, source_id, title, content, embedding (opt).
     """
 
-    def __init__(self, rrf_k: int = 60):
+    def __init__(self, rrf_k: int = 60, vector_searcher: Optional[VectorSearcher] = None):
         self.rrf_k = rrf_k
         self.embedder = get_embedding_provider()
+        # Si se inyecta, la pierna vectorial se resuelve en el store real
+        # (pgvector) en vez del coseno en memoria.
+        self.vector_searcher = vector_searcher
 
     @staticmethod
     def _snippet(content: str, limit: int = 240) -> str:
@@ -135,23 +141,30 @@ class HybridRetriever:
         bm25 = BM25(corpus_tokens)
         bm25_ranking = bm25.rank(tokenize(query))
 
-        # Vector leg: use stored embedding if present, else compute on the fly.
-        doc_vecs: List[List[float]] = []
-        missing_idx: List[int] = []
-        for i, c in enumerate(chunks):
-            emb = c.get("embedding")
-            if emb:
-                doc_vecs.append(list(emb))
-            else:
-                doc_vecs.append([])
-                missing_idx.append(i)
-        if missing_idx:
-            computed = await self.embedder.embed([chunks[i]["content"] for i in missing_idx])
-            for j, i in enumerate(missing_idx):
-                doc_vecs[i] = computed[j]
-
         query_vec = (await self.embedder.embed([query]))[0]
-        vec_ranking = vector_rank(query_vec, doc_vecs)
+
+        if self.vector_searcher is not None:
+            # Pierna vectorial real (pgvector): el ranking viene de la BD por
+            # similitud coseno. Mapeamos chunk_id -> índice local del corpus.
+            id_to_idx = {c["id"]: i for i, c in enumerate(chunks)}
+            hits = await self.vector_searcher(query_vec, max(top_k, len(chunks)))
+            vec_ranking = [id_to_idx[cid] for cid, _sim in hits if cid in id_to_idx]
+        else:
+            # Coseno en memoria: usa embedding almacenado o lo calcula al vuelo.
+            doc_vecs: List[List[float]] = []
+            missing_idx: List[int] = []
+            for i, c in enumerate(chunks):
+                emb = c.get("embedding")
+                if emb:
+                    doc_vecs.append(list(emb))
+                else:
+                    doc_vecs.append([])
+                    missing_idx.append(i)
+            if missing_idx:
+                computed = await self.embedder.embed([chunks[i]["content"] for i in missing_idx])
+                for j, i in enumerate(missing_idx):
+                    doc_vecs[i] = computed[j]
+            vec_ranking = vector_rank(query_vec, doc_vecs)
 
         fused = rrf_fuse([bm25_ranking, vec_ranking], k=self.rrf_k)
 

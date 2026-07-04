@@ -7,9 +7,12 @@ queries.
 
 from __future__ import annotations
 
+from typing import List, Sequence, Tuple
+
 from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from app import pgvector_store
 from app.embeddings import get_embedding_provider
 from app.models import RagChunk, RagSource
 
@@ -99,3 +102,52 @@ async def seed_rag_chunks(session: AsyncSession) -> int:
             inserted += 1
     await session.commit()
     return inserted
+
+
+async def sync_pgvector_embeddings(session: AsyncSession) -> int:
+    """Sincroniza los embeddings de todos los rag_chunks a la tabla pgvector.
+
+    Solo hace algo sobre PostgreSQL con pgvector disponible; devuelve el nº de
+    filas upsertadas (0 si no aplica).
+    """
+    if not pgvector_store.is_postgres(session.bind):
+        return 0
+    rows = (await session.execute(select(RagChunk))).scalars().all()
+    payload: List[Tuple[str, Sequence[float]]] = [
+        (c.id, c.embedding) for c in rows if c.embedding
+    ]
+    return await pgvector_store.upsert_embeddings(session, payload)
+
+
+async def ingest_document(
+    session: AsyncSession,
+    title: str,
+    source_type: str,
+    chunks: Sequence[Tuple[str, str]],
+) -> List[str]:
+    """Ingesta un documento (fuente + pasajes), calcula embeddings y los indexa.
+
+    Almacena el embedding en la columna JSON (fallback en memoria) y, si hay
+    pgvector, también en la tabla vectorial. Devuelve los IDs de chunk creados.
+    """
+    embedder = get_embedding_provider()
+    source = RagSource(title=title, source_type=source_type, publisher=title)
+    session.add(source)
+    await session.flush()
+    contents = [content for _t, content in chunks]
+    vectors = await embedder.embed(contents)
+    created: List[str] = []
+    pg_rows: List[Tuple[str, Sequence[float]]] = []
+    for idx, ((ctitle, content), vec) in enumerate(zip(chunks, vectors)):
+        chunk = RagChunk(
+            source_id=source.id, title=ctitle, content=content,
+            chunk_index=idx, embedding=vec,
+        )
+        session.add(chunk)
+        await session.flush()
+        created.append(chunk.id)
+        pg_rows.append((chunk.id, vec))
+    await session.commit()
+    if pgvector_store.is_postgres(session.bind):
+        await pgvector_store.upsert_embeddings(session, pg_rows)
+    return created

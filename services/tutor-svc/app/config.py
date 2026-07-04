@@ -18,6 +18,9 @@ class Settings(BaseSettings):
     EMBEDDINGS_BACKEND: str = "hash"
     EMBEDDING_DIM: int = 768
     HF_EMBEDDING_MODEL: str = "pritamdeka/S-BioBert-snli-multinli-stsb"
+    # Almacén/recuperación vectorial: "memory" (coseno en Python, dev/test) o
+    # "pgvector" (búsqueda coseno real en PostgreSQL con la extensión pgvector).
+    VECTOR_BACKEND: str = "memory"
 
     # LLM: "auto" resolves to first real provider with a key, else "echo" fallback.
     # Explicit values: openai | anthropic | google | echo

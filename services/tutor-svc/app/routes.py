@@ -6,18 +6,24 @@ from fastapi.responses import StreamingResponse
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from app import pgvector_store
+from app.config import settings
 from app.database import get_db
 from app.graph import run_tutor_graph
 from app.llm import get_llm_provider
 from app.models import RagChunk, TutorConversation, TutorFeedback, TutorMessage
+from app.retrieval import HybridRetriever
 from app.schemas import (
     ConversationCreate,
     ConversationOut,
+    DocumentIngest,
+    DocumentIngestOut,
     FeedbackCreate,
     FeedbackOut,
     MessageCreate,
     MessageOut,
 )
+from app.seed import ingest_document
 
 router = APIRouter()
 
@@ -97,10 +103,21 @@ async def send_message(
 
     provider_name = get_llm_provider().name
 
+    # Pierna vectorial: usa pgvector real si está activo y disponible; si no,
+    # el retriever cae al coseno en memoria sobre los chunks cargados.
+    retriever: HybridRetriever
+    if settings.VECTOR_BACKEND == "pgvector" and pgvector_store.READY:
+        async def _pg_search(query_vec, k):
+            return await pgvector_store.search(db, query_vec, k)
+
+        retriever = HybridRetriever(rrf_k=settings.RRF_K, vector_searcher=_pg_search)
+    else:
+        retriever = HybridRetriever(rrf_k=settings.RRF_K)
+
     async def event_stream():
         final: dict = {}
         async for ev in run_tutor_graph(
-            body.content, history, body.p_mastery_context, chunks
+            body.content, history, body.p_mastery_context, chunks, retriever=retriever
         ):
             if ev.get("type") == "final":
                 final = ev
@@ -135,6 +152,26 @@ async def send_message(
         )
 
     return StreamingResponse(event_stream(), media_type="text/event-stream")
+
+
+@router.post("/rag/documents", response_model=DocumentIngestOut, status_code=201)
+async def ingest_rag_document(body: DocumentIngest, db: AsyncSession = Depends(get_db)):
+    """Ingesta un documento clínico (fuente + pasajes) al índice RAG.
+
+    Calcula embeddings y los indexa en la columna JSON y, si pgvector está
+    activo, también en la tabla vectorial `rag_embeddings`.
+    """
+    chunk_ids = await ingest_document(
+        db,
+        title=body.title,
+        source_type=body.source_type,
+        chunks=[(c.title, c.content) for c in body.chunks],
+    )
+    return DocumentIngestOut(
+        chunk_ids=chunk_ids,
+        chunks_ingested=len(chunk_ids),
+        vector_backend="pgvector" if (settings.VECTOR_BACKEND == "pgvector" and pgvector_store.READY) else "memory",
+    )
 
 
 @router.post("/messages/{message_id}/feedback", response_model=FeedbackOut, status_code=201)

@@ -94,6 +94,17 @@ else
   ko "tutor SSE incompleto"
 fi
 
+# 8b. Tutor RAG ingest (pgvector si está activo)
+ING=$(curl -s -X POST "$GW/api/v1/tutor/rag/documents" -H 'Content-Type: application/json' \
+  -d '{"title":"Guía smoke IC","source_type":"guideline","chunks":[{"title":"IC-FEr smoke","content":"En la insuficiencia cardíaca con fracción de eyección reducida los IECA/ARNI, betabloqueantes, ARM e iSGLT2 reducen mortalidad."}]}')
+VBACK=$(echo "$ING" | jq_py "d['vector_backend']")
+NING=$(echo "$ING" | jq_py "d['chunks_ingested']")
+if [ "$NING" = "1" ]; then
+  ok "tutor RAG ingest (backend=$VBACK)"
+else
+  ko "tutor RAG ingest falló: $ING"
+fi
+
 # 9. Session room (Mongo rs0 + outbox)
 ROOM=$(curl -s -X POST "$SESSION_DIRECT/api/v1/sessions/rooms?title=Sala%20smoke&creator_id=$USER_ID")
 ROOM_ID=$(echo "$ROOM" | jq_py "d['_id']")

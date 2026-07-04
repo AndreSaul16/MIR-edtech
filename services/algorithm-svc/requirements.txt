@@ -2,7 +2,9 @@ fastapi>=0.115.0
 uvicorn[standard]>=0.30.0
 pydantic>=2.9.0
 pydantic-settings>=2.5.0
-py-fsrs>=4.0.0
+# FSRS-5 real: la 5.x expone `Scheduler` + `DEFAULT_PARAMETERS` (19 pesos canónicos).
+# La 6.x cambia a FSRS-6 (21 pesos); fijamos 5.x para conservar FSRS-5.
+fsrs>=5.1,<6.0
 pytest>=8.0.0
 httpx>=0.27.0
 prometheus-client>=0.20.0

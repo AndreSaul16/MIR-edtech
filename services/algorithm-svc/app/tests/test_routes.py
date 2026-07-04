@@ -56,7 +56,9 @@ def test_submit_incorrect_answer_is_again_and_lowers_ability():
         "item_discrimination": 1.5,
     })
     assert body["rating"] == 1
-    assert body["state"] == "relearning"
+    # Con FSRS-5 real, un "again" sobre una tarjeta nueva la deja en 'learning'
+    # (el estado 'relearning' solo se alcanza desde 'review').
+    assert body["state"] == "learning"
     assert body["recommended_ease"] == "needs_foundation"
     assert body["updated_ability"] < 0.0
     assert "incorrecta" in body["message"]

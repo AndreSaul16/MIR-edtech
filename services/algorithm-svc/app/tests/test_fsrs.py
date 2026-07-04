@@ -1,66 +1,177 @@
 """
-Business-logic tests for FSRS-5 spaced repetition (app/spaced_repetition.py).
+Tests de FSRS-5 (app/spaced_repetition.py) validados contra el ALGORITMO REAL.
 
-The installed `fsrs` package exposes `Scheduler` (not `FSRS`), so the library
-import fails and the engine uses the pure-Python fallback `_review_pure`.
-These tests assert on that fallback path, which is what runs in this environment.
+El servicio delega en `py-fsrs` (>=5), que expone `Scheduler` y `DEFAULT_PARAMETERS`
+(los 19 pesos canónicos de FSRS-5). Estos tests fijan valores esperados del
+algoritmo real, no de un fallback de juguete:
 
-The module ships *placeholder* default weights (not the real FSRS-5 optimized
-weights). Directional / monotonic properties therefore only hold for a
-well-behaved weight vector, so those tests build an engine with sane weights.
-Structural invariants and calculate_quality are tested against the default engine.
+  - La estabilidad inicial tras la primera revisión es exactamente w[rating-1]
+    (ancla canónica de FSRS-5).
+  - Orden de dificultad inicial: again > good > easy.
+  - El estado transiciona como en FSRS real (learning/review/relearning).
+  - Revisiones "good" sucesivas hacen crecer estabilidad e intervalos.
 """
+from datetime import datetime, timezone
+
 import pytest
 
 from app.spaced_repetition import (
     FSRS5Card,
     FSRS5Engine,
+    FSRS5_DEFAULT_WEIGHTS,
     calculate_quality,
     fsrs_engine,
     _HAS_FSRS_LIB,
 )
 
-
-# Sane, monotonic weight vector for the pure-Python formula.
-# Layout (index -> role):
-#   0-3   hard:  coef, D^-pow, (S+1)^pow, R-coef      -> multiplies S by ~0.8
-#   4,5   difficulty deltas (again / hard-good-easy)
-#   6-9   again: coef, D^-pow, (S+1)^pow, D-coef      -> multiplies S by ~0.3
-#   10-13 good:  coef, D^-pow, (S+1)^pow, R-coef      -> multiplies S by ~1.5
-#   14    good difficulty delta
-#   15-18 easy:  coef, D^-pow, (S+1)^pow, R-coef      -> multiplies S by ~2.5
-SANE_WEIGHTS = (
-    0.8, 0.0, 1.0, 0.0,
-    1.0, 0.5,
-    0.3, 0.0, 1.0, 0.0,
-    1.5, 0.0, 1.0, 0.0,
-    0.0,
-    2.5, 0.0, 1.0, 0.0,
-)
-
-
-def _seasoned_card(stability=10.0, difficulty=5.0):
-    """A card already in the review state with real accumulated stability."""
-    return FSRS5Card(
-        card_id="c",
-        stability=stability,
-        difficulty=difficulty,
-        retrievability=0.9,
-        state="review",
-        elapsed_days=5.0,
-        scheduled_days=stability,
-        reps=3,
-    )
-
-
-def test_using_pure_fallback_branch():
-    # Documents which branch the tests actually exercise in this environment.
-    assert _HAS_FSRS_LIB is False
-    assert fsrs_engine._fsrs is None
+T0 = datetime(2026, 1, 1, tzinfo=timezone.utc)
 
 
 # --------------------------------------------------------------------------- #
-# calculate_quality: correctness + response time -> rating 1..4
+# La librería real está instalada y con los 19 pesos canónicos
+# --------------------------------------------------------------------------- #
+def test_real_fsrs_library_is_active():
+    assert _HAS_FSRS_LIB is True
+    assert fsrs_engine._scheduler is not None
+
+
+def test_default_weights_are_the_19_canonical_fsrs5():
+    assert len(FSRS5_DEFAULT_WEIGHTS) == 19
+    # Ancla canónica FSRS-5 (open-spaced-repetition DEFAULT_PARAMETERS).
+    assert FSRS5_DEFAULT_WEIGHTS[0] == pytest.approx(0.40255)
+    assert FSRS5_DEFAULT_WEIGHTS[3] == pytest.approx(15.69105)
+    assert FSRS5_DEFAULT_WEIGHTS[18] == pytest.approx(0.6621)
+
+
+# --------------------------------------------------------------------------- #
+# Estabilidad inicial = w[rating-1] (comportamiento del algoritmo real)
+# --------------------------------------------------------------------------- #
+@pytest.mark.parametrize("rating,idx", [(1, 0), (2, 1), (3, 2), (4, 3)])
+def test_initial_stability_equals_canonical_weight(rating, idx):
+    card = fsrs_engine.create_card("c")
+    reviewed = fsrs_engine.review_card(card, rating, now=T0)
+    assert reviewed.stability == pytest.approx(FSRS5_DEFAULT_WEIGHTS[idx], rel=1e-4)
+    assert reviewed.reps == 1
+    assert reviewed.last_review is not None
+    assert reviewed.next_review is not None
+
+
+def test_initial_difficulty_ordering_again_gt_good_gt_easy():
+    again = fsrs_engine.review_card(fsrs_engine.create_card("c"), 1, now=T0)
+    good = fsrs_engine.review_card(fsrs_engine.create_card("c"), 3, now=T0)
+    easy = fsrs_engine.review_card(fsrs_engine.create_card("c"), 4, now=T0)
+    assert again.difficulty > good.difficulty > easy.difficulty
+    for c in (again, good, easy):
+        assert 1.0 <= c.difficulty <= 10.0
+
+
+# --------------------------------------------------------------------------- #
+# Transiciones de estado del algoritmo real
+# --------------------------------------------------------------------------- #
+def test_new_easy_promotes_to_review():
+    # Con los pasos de aprendizaje por defecto, un "easy" desde nueva salta a review.
+    reviewed = fsrs_engine.review_card(fsrs_engine.create_card("c"), 4, now=T0)
+    assert reviewed.state == "review"
+    assert reviewed.scheduled_days > 1.0
+
+
+def test_new_again_stays_in_learning():
+    reviewed = fsrs_engine.review_card(fsrs_engine.create_card("c"), 1, now=T0)
+    assert reviewed.state == "learning"
+
+
+def _to_review_card(engine: FSRS5Engine) -> FSRS5Card:
+    """Lleva una tarjeta hasta el estado 'review' con un easy inicial."""
+    return engine.review_card(engine.create_card("c"), 4, now=T0)
+
+
+def test_again_on_review_card_moves_to_relearning():
+    engine = FSRS5Engine()
+    card = _to_review_card(engine)
+    when = datetime.fromisoformat(card.next_review)
+    relearn = engine.review_card(card, 1, when)
+    assert relearn.state == "relearning"
+
+
+@pytest.mark.parametrize("rating", [2, 3, 4])
+def test_pass_ratings_keep_review_card_in_review(rating):
+    engine = FSRS5Engine()
+    card = _to_review_card(engine)
+    when = datetime.fromisoformat(card.next_review)
+    reviewed = engine.review_card(card, rating, when)
+    assert reviewed.state == "review"
+
+
+# --------------------------------------------------------------------------- #
+# Crecimiento monótono de estabilidad e intervalos con "good" sucesivos
+# --------------------------------------------------------------------------- #
+def test_consecutive_good_reviews_grow_stability_and_intervals():
+    engine = FSRS5Engine()
+    card = _to_review_card(engine)
+    stabilities, intervals = [], []
+    for _ in range(4):
+        when = datetime.fromisoformat(card.next_review)
+        card = engine.review_card(card, 3, when)
+        stabilities.append(card.stability)
+        intervals.append(card.scheduled_days)
+    assert stabilities == sorted(stabilities)
+    assert all(b > a for a, b in zip(stabilities, stabilities[1:]))
+    assert all(b > a for a, b in zip(intervals, intervals[1:]))
+
+
+def test_again_shortens_stability_vs_good_on_same_card():
+    engine = FSRS5Engine()
+    card = _to_review_card(engine)
+    when = datetime.fromisoformat(card.next_review)
+    again = engine.review_card(card, 1, when)
+    good = engine.review_card(card, 3, when)
+    easy = engine.review_card(card, 4, when)
+    assert easy.stability > good.stability > again.stability
+
+
+# --------------------------------------------------------------------------- #
+# Invariantes estructurales
+# --------------------------------------------------------------------------- #
+@pytest.mark.parametrize("rating", [1, 2, 3, 4])
+def test_state_variables_stay_in_bounds(rating):
+    engine = FSRS5Engine()
+    card = _to_review_card(engine)
+    when = datetime.fromisoformat(card.next_review)
+    reviewed = engine.review_card(card, rating, when)
+    assert 0.01 <= reviewed.stability <= 36500.0
+    assert 1.0 <= reviewed.difficulty <= 10.0
+    assert 0.0 <= reviewed.retrievability <= 1.0
+
+
+def test_retrievability_near_desired_retention_when_reviewed_at_due():
+    # Al revisar justo en la fecha "due", R debe rondar la retención deseada (0.9).
+    engine = FSRS5Engine(desired_retention=0.9)
+    card = _to_review_card(engine)
+    for _ in range(3):
+        when = datetime.fromisoformat(card.next_review)
+        card = engine.review_card(card, 3, when)
+    assert 0.80 <= card.retrievability <= 0.95
+
+
+def test_new_card_defaults():
+    card = fsrs_engine.create_card("card-1")
+    assert card.state == "new"
+    assert card.stability == 0.0
+    assert card.reps == 0
+
+
+def test_reps_increment_on_every_review():
+    engine = FSRS5Engine()
+    card = fsrs_engine.create_card("c")
+    when = T0
+    for expected in range(1, 4):
+        card = engine.review_card(card, 3, when)
+        when = datetime.fromisoformat(card.next_review)
+        assert card.reps == expected
+
+
+# --------------------------------------------------------------------------- #
+# calculate_quality: correctness + tiempo de respuesta -> rating 1..4
 # --------------------------------------------------------------------------- #
 def test_calculate_quality_incorrect_is_again():
     assert calculate_quality(False, 3000) == 1
@@ -70,13 +181,8 @@ def test_calculate_quality_incorrect_is_again():
 @pytest.mark.parametrize(
     "response_time_ms,expected",
     [
-        (5000, 4),   # ratio 3.0  -> easy
-        (10000, 4),  # ratio 1.5  -> easy (boundary)
-        (15000, 3),  # ratio 1.0  -> good
-        (20000, 3),  # ratio 0.75 -> good (boundary)
-        (30000, 2),  # ratio 0.5  -> hard
-        (50000, 2),  # ratio 0.3  -> hard (boundary)
-        (60000, 1),  # ratio 0.25 -> again (too slow)
+        (5000, 4), (10000, 4), (15000, 3), (20000, 3),
+        (30000, 2), (50000, 2), (60000, 1),
     ],
 )
 def test_calculate_quality_correct_time_mapping(response_time_ms, expected):
@@ -84,107 +190,5 @@ def test_calculate_quality_correct_time_mapping(response_time_ms, expected):
 
 
 def test_calculate_quality_clamps_tiny_response_time():
-    # response_time_ms <= 100 is floored to 100, giving a huge ratio -> easy
     assert calculate_quality(True, 0) == 4
     assert calculate_quality(True, 50) == 4
-
-
-# --------------------------------------------------------------------------- #
-# review_card structural invariants (default engine, placeholder weights)
-# --------------------------------------------------------------------------- #
-def test_new_card_defaults():
-    card = fsrs_engine.create_card("card-1")
-    assert card.state == "new"
-    assert card.stability == 0.0
-    assert card.reps == 0
-    assert card.difficulty == 1.0
-
-
-def test_new_card_progresses_out_of_new_state():
-    card = fsrs_engine.create_card("card-1")
-    reviewed = fsrs_engine.review_card(card, 3)
-    assert reviewed.state == "review"        # good -> review
-    assert reviewed.reps == 1
-    assert reviewed.last_review is not None
-    assert reviewed.next_review is not None
-
-
-def test_again_moves_card_to_relearning():
-    card = _seasoned_card()
-    reviewed = fsrs_engine.review_card(card, 1)
-    assert reviewed.state == "relearning"
-
-
-@pytest.mark.parametrize("rating", [2, 3, 4])
-def test_pass_ratings_land_in_review(rating):
-    card = _seasoned_card()
-    reviewed = fsrs_engine.review_card(card, rating)
-    assert reviewed.state == "review"
-
-
-@pytest.mark.parametrize("rating", [1, 2, 3, 4])
-def test_stability_and_difficulty_stay_in_bounds(rating):
-    card = _seasoned_card(stability=200.0, difficulty=9.5)
-    reviewed = fsrs_engine.review_card(card, rating)
-    assert 0.01 <= reviewed.stability <= 36500.0
-    assert 1.0 <= reviewed.difficulty <= 10.0
-    assert 0.0 <= reviewed.retrievability <= 1.0
-    # scheduled interval mirrors the new stability
-    assert reviewed.scheduled_days == pytest.approx(reviewed.stability)
-
-
-def test_difficulty_clamped_at_upper_bound():
-    card = _seasoned_card(difficulty=10.0)
-    # again adds w[4]=+1 to difficulty in the default weights -> must clamp at 10
-    reviewed = fsrs_engine.review_card(card, 1)
-    assert reviewed.difficulty <= 10.0
-
-
-# --------------------------------------------------------------------------- #
-# Directional & monotonic behavior (sane weights)
-# --------------------------------------------------------------------------- #
-def test_again_shortens_and_easy_lengthens_relative_to_good():
-    engine = FSRS5Engine(weights=SANE_WEIGHTS)
-    base = _seasoned_card(stability=10.0, difficulty=5.0)
-
-    again = engine.review_card(base, 1)
-    hard = engine.review_card(base, 2)
-    good = engine.review_card(base, 3)
-    easy = engine.review_card(base, 4)
-
-    # again reduces stability below the prior value (short next review)
-    assert again.stability < base.stability
-    # easy grows stability well beyond good, which beats hard
-    assert easy.stability > good.stability > hard.stability
-    # and the scheduled interval tracks stability
-    assert again.scheduled_days < good.scheduled_days < easy.scheduled_days
-
-
-def test_consecutive_good_reviews_grow_intervals_monotonically():
-    engine = FSRS5Engine(weights=SANE_WEIGHTS)
-    card = FSRS5Card(
-        card_id="c", stability=1.0, difficulty=5.0, retrievability=0.9,
-        state="review", elapsed_days=1.0, scheduled_days=1.0, reps=1,
-    )
-    intervals = []
-    for _ in range(5):
-        card = engine.review_card(card, 3)
-        intervals.append(card.scheduled_days)
-        card.elapsed_days = card.scheduled_days  # simulate reviewing when due
-
-    assert intervals == sorted(intervals)
-    assert all(b > a for a, b in zip(intervals, intervals[1:]))
-
-
-def test_easy_beats_again_in_stability():
-    engine = FSRS5Engine(weights=SANE_WEIGHTS)
-    base = _seasoned_card()
-    assert engine.review_card(base, 4).stability > engine.review_card(base, 1).stability
-
-
-def test_reps_increment_on_every_review():
-    engine = FSRS5Engine(weights=SANE_WEIGHTS)
-    card = fsrs_engine.create_card("c")
-    for expected in range(1, 4):
-        card = engine.review_card(card, 3)
-        assert card.reps == expected

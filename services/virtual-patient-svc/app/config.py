@@ -8,6 +8,13 @@ class Settings(BaseSettings):
     LLM_API_KEY: str = ""
     GLTF_DATA_DIR: str = "/data/gltf"
 
+    # Redis (opcional — el servicio degrada si no está disponible)
+    REDIS_URL: str = "redis://redis:6379/0"
+
+    # Backends de voz. "fallback" = modo texto determinista sin modelos reales.
+    STT_BACKEND: str = "fallback"
+    TTS_BACKEND: str = "fallback"
+
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
 

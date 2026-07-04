@@ -21,3 +21,4 @@ class GamificationProfile(BaseModel):
     perfect_sessions: int
     speed_answers: int
     last_activity_date: Optional[str]
+    model_config = {"from_attributes": True}

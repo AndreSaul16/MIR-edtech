@@ -8,6 +8,11 @@ from app.schemas import QuestionCreate, QuestionOut
 
 router = APIRouter()
 
+# /health antes de las rutas parametricas para que /{question_id} no lo intercepte.
+@router.get("/health")
+async def health():
+    return {"status": "ok", "service": "question-bank-svc"}
+
 @router.post("/", response_model=QuestionOut, status_code=201)
 async def create_question(question: QuestionCreate, db: AsyncSession = Depends(get_db)):
     db_question = Question(**question.model_dump())
@@ -90,7 +95,3 @@ async def recommend_questions(
     )
     result = await db.execute(query)
     return list(result.scalars().all())
-
-@router.get("/health")
-async def health():
-    return {"status": "ok", "service": "question-bank-svc"}

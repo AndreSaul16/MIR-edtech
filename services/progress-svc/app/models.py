@@ -20,7 +20,9 @@ class UserProgress(Base):
     mastery_probability = Column(Float, default=0.0)  # BKT p_learned
     streak_count = Column(Integer, default=0)
     last_activity_at = Column(DateTime, default=datetime.utcnow)
-    metadata = Column(JSON, default=dict)
+    # 'metadata' es un atributo reservado en la API Declarative de SQLAlchemy:
+    # se expone como atributo Python 'extra' mapeado a la columna DB 'metadata'.
+    extra = Column("metadata", JSON, default=dict)
     created_at = Column(DateTime, default=datetime.utcnow)
     updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
 

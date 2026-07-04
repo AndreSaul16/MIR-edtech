@@ -4,10 +4,16 @@ from datetime import datetime
 from uuid import uuid4, UUID
 import json
 
-from app.database import get_database
+from app.database import get_database, db_instance
 from app.redis_pubsub import redis_pubsub
+from app.outbox import enqueue_event
 
 router = APIRouter()
+
+
+@router.get("/health")
+async def health():
+    return {"status": "ok", "service": "session-svc"}
 
 # Gestor local de conexiones WebSocket activas en esta instancia
 class ConnectionManager:
@@ -50,6 +56,35 @@ class ConnectionManager:
         await redis_pubsub.publish(f"session_{session_id}", message)
 
 manager = ConnectionManager()
+
+
+async def _persist_answer_with_outbox(db, session_id: str, user_id: str, is_correct: bool, payload: dict):
+    """
+    Escribe el cambio de puntuación y el evento de outbox de forma atómica (ADR-012).
+    Usa una transacción de MongoDB (replica set rs0) cuando está disponible; si no,
+    degrada a escrituras secuenciales sin romper el flujo.
+    """
+    async def _writes(session=None):
+        if is_correct:
+            await db.rooms.update_one(
+                {"_id": session_id},
+                {"$inc": {f"scores.{user_id}": payload["points"]}},
+                session=session,
+            )
+        await enqueue_event(db, "session.answer_recorded", session_id, payload, session=session)
+
+    client = getattr(db_instance, "client", None)
+    if client is not None:
+        try:
+            async with await client.start_session() as mongo_session:
+                async with mongo_session.start_transaction():
+                    await _writes(session=mongo_session)
+            return
+        except Exception:
+            # Sin replica set / transacciones no disponibles → fallback secuencial.
+            pass
+    await _writes(session=None)
+
 
 @router.post("/rooms", status_code=status.HTTP_201_CREATED)
 async def create_room(title: str, creator_id: str, db = Depends(get_database)):
@@ -100,13 +135,18 @@ async def websocket_endpoint(websocket: WebSocket, session_id: str, user_id: str
             # Procesar eventos (ej. respuesta enviada)
             if message.get("type") == "submit_answer":
                 is_correct = message.get("is_correct", False)
-                # Actualizar puntuación en MongoDB
-                if is_correct:
-                    await db.rooms.update_one(
-                        {"_id": session_id},
-                        {"$inc": {f"scores.{user_id}": 10}}
-                    )
-                
+                # Actualizar puntuación + evento de outbox de forma atómica (ADR-012).
+                # El outbox propaga el progreso a gamification/dkt vía relay Redis idempotente.
+                progress_payload = {
+                    "user_id": user_id,
+                    "session_id": session_id,
+                    "is_correct": is_correct,
+                    "skill_id": message.get("skill_id"),
+                    "item_id": message.get("item_id"),
+                    "points": 10 if is_correct else 0,
+                }
+                await _persist_answer_with_outbox(db, session_id, user_id, is_correct, progress_payload)
+
                 # Difundir respuesta
                 answer_event = {
                     "type": "user_answered",

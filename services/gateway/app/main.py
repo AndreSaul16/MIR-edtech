@@ -51,6 +51,8 @@ _ROUTES: dict[str, tuple[str, str]] = {
     "recommendations": ("RECOMMENDATION_SVC_URL", "http://recommendation-svc:8020"),
     "paths": ("PATH_SVC_URL", "http://path-svc:8021"),
     "calibration": ("CALIBRATION_SVC_URL", "http://calibration-svc:8022"),
+    "anatomy": ("ANATOMY_SVC_URL", "http://anatomy-svc:8023"),
+    "ai": ("AI_GEN_SVC_URL", "http://ai-gen-svc:8024"),
 }
 
 

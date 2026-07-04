@@ -12,6 +12,8 @@ SVCS=(
   "gamification-svc|8009|/api/v1/gamification/health"
   "study-svc|8015|/api/v1/study/health"
   "tutor-svc|8016|/api/v1/tutor/health"
+  "anatomy-svc|8023|/api/v1/anatomy/health"
+  "ai-gen-svc|8024|/api/v1/ai/health"
 )
 fail=0
 for row in "${SVCS[@]}"; do

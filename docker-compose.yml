@@ -402,6 +402,36 @@ services:
       - mir-network
     restart: unless-stopped
 
+  anatomy-svc:
+    build: ./services/anatomy-svc
+    container_name: mir-anatomy-svc
+    ports:
+      - "8023:8023"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
+    depends_on:
+      - postgres
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  ai-gen-svc:
+    build: ./services/ai-gen-svc
+    container_name: mir-ai-gen-svc
+    ports:
+      - "8024:8024"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
+      - LLM_PROVIDER=${LLM_PROVIDER:-auto}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY:-}
+    depends_on:
+      - postgres
+    networks:
+      - mir-network
+    restart: unless-stopped
+
   # BFF Next.js
   web:
     build: ./apps/web

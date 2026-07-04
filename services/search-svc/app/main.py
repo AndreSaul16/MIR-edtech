@@ -21,3 +21,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(title="MIR Search Service", version="0.1.0", lifespan=lifespan)
 app.include_router(router, prefix="/api/v1/search", tags=["search"])
+
+from app.observability import instrument
+
+instrument(app, "search-svc")

@@ -4,11 +4,17 @@ from fastapi.responses import StreamingResponse
 import httpx
 import os
 
+from app.observability import instrument
+
 app = FastAPI(
     title="MIR API Gateway",
     version="1.0.0",
     description="Punto de entrada unificado y enrutador asíncrono para los microservicios MIR.",
 )
+
+# Instrumentación Prometheus: registra /metrics ANTES del proxy catch-all
+# para que "/{path:path}" no lo intercepte.
+instrument(app, "gateway")
 
 # CORS — en producción, limitar a dominios específicos vía ALLOWED_ORIGINS
 _origins = os.getenv("ALLOWED_ORIGINS", "*").split(",")

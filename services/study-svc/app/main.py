@@ -19,3 +19,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(title="MIR Study Service", version="0.1.0", lifespan=lifespan)
 app.include_router(router, prefix="/api/v1/study", tags=["study"])
+
+from app.observability import instrument
+
+instrument(app, "study-svc")

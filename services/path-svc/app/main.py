@@ -21,3 +21,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(title="MIR Path Service", version="0.1.0", lifespan=lifespan)
 app.include_router(router, prefix="/api/v1/paths", tags=["paths"])
+
+from app.observability import instrument
+
+instrument(app, "path-svc")

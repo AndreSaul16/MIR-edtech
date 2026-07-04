@@ -17,3 +17,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(title="MIR Notification Service", version="0.1.0", lifespan=lifespan)
 app.include_router(router, prefix="/api/v1/notifications", tags=["notifications"])
+
+from app.observability import instrument
+
+instrument(app, "notification-svc")

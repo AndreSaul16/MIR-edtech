@@ -13,3 +13,4 @@ websockets>=12.0
 # Opcional: LangGraph para el grafo de agentes con LLM real.
 # Si no está instalado, el servicio usa la máquina de estados propia (fallback).
 # langgraph>=0.2.0
+prometheus-client>=0.20.0

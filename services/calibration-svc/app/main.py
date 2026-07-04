@@ -21,3 +21,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(title="MIR Calibration Service", version="0.1.0", lifespan=lifespan)
 app.include_router(router, prefix="/api/v1/calibration", tags=["calibration"])
+
+from app.observability import instrument
+
+instrument(app, "calibration-svc")

@@ -43,3 +43,7 @@ async def health_check():
         "service": settings.PROJECT_NAME,
         "database": "connected" # En un check real, haríamos un ping a la DB
     }
+
+from app.observability import instrument
+
+instrument(app, "auth-svc")

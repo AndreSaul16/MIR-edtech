@@ -26,12 +26,15 @@ class IRTItem(BaseModel):
 
 def irt_probability(theta: float, item: IRTItem) -> float:
     """
-    4PL model: P(correct | θ) = d + (1 - d) * (c + (1 - c) / (1 + exp(-a * (θ - b))))
+    4PL model: P(correct | θ) = c + (1 - d - c) / (1 + exp(-a * (θ - b)))
+
+    Asymptotes: as θ→-∞, P→c (guessing); as θ→+∞, P→1-d (1 minus inattention).
     """
+    c = item.guessing
+    d = item.inattention
     exp_arg = -item.discrimination * (theta - item.difficulty)
     logistic = 1 / (1 + math.exp(exp_arg))
-    inner = item.guessing + (1 - item.guessing) * logistic
-    return item.inattention + (1 - item.inattention) * inner
+    return c + (1 - d - c) * logistic
 
 
 def information(theta: float, item: IRTItem) -> float:
@@ -46,18 +49,18 @@ def information(theta: float, item: IRTItem) -> float:
     exp_arg = -a * (theta - item.difficulty)
     exp_val = math.exp(exp_arg)
 
-    # P(θ) = d + (1-d) * (c + (1-c) / (1 + exp))
+    # P(θ) = c + (1 - d - c) / (1 + exp)
     logistic = 1 / (1 + exp_val)
-    p = d + (1 - d) * (c + (1 - c) * logistic)
+    p = c + (1 - d - c) * logistic
 
     if p <= 1e-10 or p >= 1 - 1e-10:
         return 0.0
 
     q = 1 - p
 
-    # P'(θ) = (1-d) * (1-c) * a * exp(-a*(θ-b)) / (1 + exp(-a*(θ-b)))²
-    #       = (1-d) * (1-c) * a * logistic * (1 - logistic)
-    derivative = (1 - d) * (1 - c) * a * logistic * (1 - logistic)
+    # P'(θ) = (1 - d - c) * a * exp(-a*(θ-b)) / (1 + exp(-a*(θ-b)))²
+    #       = (1 - d - c) * a * logistic * (1 - logistic)
+    derivative = (1 - d - c) * a * logistic * (1 - logistic)
 
     return (derivative ** 2) / (p * q)
 
@@ -89,7 +92,7 @@ def update_ability(theta: float, item: IRTItem, correct: bool, learning_rate: fl
     exp_arg = -a * (theta - item.difficulty)
     exp_val = math.exp(exp_arg)
     logistic = 1 / (1 + exp_val)
-    p = d + (1 - d) * (c + (1 - c) * logistic)
+    p = c + (1 - d - c) * logistic
 
     if p <= 1e-10 or p >= 1 - 1e-10:
         return theta
@@ -97,7 +100,7 @@ def update_ability(theta: float, item: IRTItem, correct: bool, learning_rate: fl
     score = 1.0 if correct else 0.0
 
     # Gradient of log P(θ): P'(θ) / P(θ)
-    derivative = (1 - d) * (1 - c) * a * logistic * (1 - logistic)
+    derivative = (1 - d - c) * a * logistic * (1 - logistic)
     gradient = derivative / p if p > 1e-10 else 0.0
 
     delta = learning_rate * (score - p) * gradient

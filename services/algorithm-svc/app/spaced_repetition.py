@@ -15,7 +15,7 @@ Ratings (1-4 scale):
 
 Uses the `py-fsrs` library for the core algorithm.
 """
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from pydantic import BaseModel
 
 # Try to import py-fsrs for native FSRS-5, with fallback to pure Python implementation
@@ -111,7 +111,7 @@ class FSRS5Engine:
 
         updated = self._fsrs.review(fsrs_card, fsrs_rating)
 
-        next_review_dt = now + datetime.timedelta(days=updated.scheduled_days)
+        next_review_dt = now + timedelta(days=updated.scheduled_days)
 
         return FSRS5Card(
             card_id=card.card_id,
@@ -156,7 +156,7 @@ class FSRS5Engine:
         # Clamp stability
         new_stability = max(0.01, min(36500.0, new_stability))
 
-        next_review_dt = now + datetime.timedelta(days=new_stability)
+        next_review_dt = now + timedelta(days=new_stability)
 
         return FSRS5Card(
             card_id=card.card_id,

@@ -78,30 +78,36 @@ async def _pg_available(engine) -> bool:
 async def test_pgvector_roundtrip_live():
     from sqlalchemy.ext.asyncio import async_sessionmaker, create_async_engine
 
+    from app.config import settings
+
     engine = create_async_engine(PG_DSN)
     if not await _pg_available(engine):
         pytest.skip("PostgreSQL no disponible en localhost:5432")
 
-    dim = 8
+    # Usa la MISMA dimensión que el servicio (EMBEDDING_DIM) para ser compatible
+    # con una tabla rag_embeddings ya existente y no dejar deriva de dimensión.
+    dim = settings.EMBEDDING_DIM
     ready = await pgvector_store.ensure_schema(engine, dim)
     assert ready is True
+
+    def _vec(*nonzero):
+        v = [0.0] * dim
+        for i, val in nonzero:
+            v[i] = val
+        return v
 
     Session = async_sessionmaker(engine, expire_on_commit=False)
     async with Session() as session:
         # Dos vectores ortogonales; la consulta se parece más al primero.
         await pgvector_store.upsert_embeddings(
             session,
-            [
-                ("live-x", [1, 0, 0, 0, 0, 0, 0, 0]),
-                ("live-y", [0, 1, 0, 0, 0, 0, 0, 0]),
-            ],
+            [("live-x", _vec((0, 1.0))), ("live-y", _vec((1, 1.0)))],
         )
-        hits = await pgvector_store.search(session, [0.9, 0.1, 0, 0, 0, 0, 0, 0], top_k=2)
+        hits = await pgvector_store.search(session, _vec((0, 0.9), (1, 0.1)), top_k=2)
         assert hits[0][0] == "live-x"
         assert hits[0][1] > hits[1][1]  # mayor similitud coseno
-        # Limpieza: elimina la tabla de dim=8 para no dejar deriva de dimensión
-        # frente al servicio real (que la recrea a EMBEDDING_DIM al arrancar).
+        # Limpieza: solo las filas de prueba (no toca la tabla del servicio).
         from sqlalchemy import text
-        await session.execute(text("DROP TABLE IF EXISTS rag_embeddings CASCADE"))
+        await session.execute(text("DELETE FROM rag_embeddings WHERE chunk_id LIKE 'live-%'"))
         await session.commit()
     await engine.dispose()

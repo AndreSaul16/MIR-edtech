@@ -105,6 +105,7 @@ services:
       - SOCIAL_SVC_URL=http://social-svc:8019
       - RECOMMENDATION_SVC_URL=http://recommendation-svc:8020
       - PATH_SVC_URL=http://path-svc:8021
+      - CALIBRATION_SVC_URL=http://calibration-svc:8022
     depends_on:
       - auth-svc
     networks:
@@ -274,6 +275,110 @@ services:
       - STRIPE_SECRET_KEY=${STRIPE_SECRET_KEY:-sk_test_placeholder}
       - STRIPE_WEBHOOK_SECRET=${STRIPE_WEBHOOK_SECRET:-whsec_placeholder}
       - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
+    depends_on:
+      - postgres
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  tutor-svc:
+    build: ./services/tutor-svc
+    container_name: mir-tutor-svc
+    ports:
+      - "8016:8016"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
+      - REDIS_URL=redis://redis:6379/6
+      - LLM_PROVIDER=${LLM_PROVIDER:-auto}
+      - NLI_THRESHOLD=${NLI_THRESHOLD:-0.7}
+      - EMBEDDINGS_BACKEND=${EMBEDDINGS_BACKEND:-hash}
+    depends_on:
+      - postgres
+      - redis
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  search-svc:
+    build: ./services/search-svc
+    container_name: mir-search-svc
+    ports:
+      - "8017:8017"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
+      - REDIS_URL=redis://redis:6379/6
+    depends_on:
+      - postgres
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  media-svc:
+    build: ./services/media-svc
+    container_name: mir-media-svc
+    ports:
+      - "8018:8018"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
+      - REDIS_URL=redis://redis:6379/7
+    depends_on:
+      - postgres
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  social-svc:
+    build: ./services/social-svc
+    container_name: mir-social-svc
+    ports:
+      - "8019:8019"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
+      - REDIS_URL=redis://redis:6379/8
+    depends_on:
+      - postgres
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  recommendation-svc:
+    build: ./services/recommendation-svc
+    container_name: mir-recommendation-svc
+    ports:
+      - "8020:8020"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
+      - REDIS_URL=redis://redis:6379/6
+      - ALGORITHM_SVC_URL=http://algorithm-svc:8004
+    depends_on:
+      - postgres
+      - redis
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  path-svc:
+    build: ./services/path-svc
+    container_name: mir-path-svc
+    ports:
+      - "8021:8021"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
+      - REDIS_URL=redis://redis:6379/7
+    depends_on:
+      - postgres
+    networks:
+      - mir-network
+    restart: unless-stopped
+
+  calibration-svc:
+    build: ./services/calibration-svc
+    container_name: mir-calibration-svc
+    ports:
+      - "8022:8022"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://mir:mirpass@postgres:5432/mir
+      - REDIS_URL=redis://redis:6379/8
     depends_on:
       - postgres
     networks:

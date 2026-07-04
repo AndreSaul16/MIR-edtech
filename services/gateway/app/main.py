@@ -44,6 +44,7 @@ _ROUTES: dict[str, tuple[str, str]] = {
     "social": ("SOCIAL_SVC_URL", "http://social-svc:8019"),
     "recommendations": ("RECOMMENDATION_SVC_URL", "http://recommendation-svc:8020"),
     "paths": ("PATH_SVC_URL", "http://path-svc:8021"),
+    "calibration": ("CALIBRATION_SVC_URL", "http://calibration-svc:8022"),
 }
 
 

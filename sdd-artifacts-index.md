@@ -7,8 +7,32 @@
 ## Estado del ciclo SDD
 
 ```
-explore ✅ → propose ✅ → spec ✅ (v1+v2+v3) → design ✅ → tasks ✅ → apply ⏳ → verify 🔲 → archive 🔲
+explore ✅ → propose ✅ → spec ✅ (v1+v2+v3) → design ✅ → tasks ✅ → apply ⏳ (avanzada) → verify 🔲 → archive 🔲
 ```
+
+## Progreso de apply (actualización 2026-07-04, sesión agente autónomo)
+
+**Suite global: 235 tests, 0 fallos, en 23 servicios. Frontend `tsc --noEmit` limpio.**
+Detalle honesto de lo pendiente en `sdd-verify-2.md`.
+
+### P0 — Producto mínimo funcional
+- [x] Gateway: routing corregido (bug env vars AUTH_SERVICE_URL vs AUTH_SVC_URL) + mapa de segmentos coherente con compose
+- [x] study-svc (TICKET-010): servicio orquestador 8015, persistencia PostgreSQL, integra algorithm-svc + eventos Redis, 13 tests
+- [x] Persistencia real: gamification/notification/analytics/billing → PostgreSQL (38 tests). progress-svc reparado (bug `metadata`)
+- [x] gateway/main.py stale duplicado: ya no existe (verificado)
+- [x] Frontend PWA (TICKET-011): scaffold + login/registro/today/repaso FSRS/examen tutor-simulacro/personal-best + offline-first (Dexie+SW). *Muchas rutas del diseño aún sin construir — ver verify-2*
+
+### P1 — Diferenciadores IA
+- [x] tutor-svc RAG (TICKET-014): BM25+denso+RRF + LLM multi-proveedor + NLI + SSE, con fallbacks deterministas env-swappable (21 tests)
+- [x] virtual-patient-svc (TICKET-015): FSM de consulta + WebSocket + hooks STT/TTS (11 tests). *Sin LangGraph/STT/TTS reales (fallbacks)*
+- [x] Servicios faltantes: search/media/social/recommendation/path/calibration (89 tests). *ai-gen-svc y anatomy-svc backend NO implementados*
+- [x] Tests reales: algorithm-svc 62 (FSRS/IRT convergencia/BKT) + lógica de negocio por servicio. *Encontró y corrigió bugs de runtime*
+
+### P2 — Producción
+- [x] K8s: manifests Deployment+Service para los 21 servicios (deploy/k8s/)
+- [x] Outbox pattern (ADR-012) en session-svc con relay Redis idempotente, 8 tests
+- [x] Observabilidad: /metrics Prometheus en los 23 servicios (diseño §6.4)
+- [x] WebXR frontend (TICKET-017, ADR-011): R3F + Draco + XR store, dispose correcto, typecheck limpio
 
 ## Artefactos en disco
 

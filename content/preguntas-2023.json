@@ -64,8 +64,8 @@
     "correcta": 1,
     "reserva": false,
     "imagen": "img/2023-img4.webp",
-    "asignatura": "Nefrología",
-    "tema": "Diálisis y trasplante"
+    "asignatura": "Cardiología",
+    "tema": "Cardiopatía isquémica"
   },
   {
     "num": 5,
@@ -82,7 +82,7 @@
     "reserva": false,
     "imagen": "img/2023-img5.webp",
     "asignatura": "Cardiología",
-    "tema": "Insuficiencia cardíaca"
+    "tema": "Miocardiopatías"
   },
   {
     "num": 6,
@@ -116,7 +116,7 @@
     "reserva": false,
     "imagen": "img/2023-img7.webp",
     "asignatura": "Neumología",
-    "tema": "Cáncer de pulmón"
+    "tema": "General"
   },
   {
     "num": 8,
@@ -485,8 +485,8 @@
     "anio": 2023,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Psiquiatría",
-    "tema": "Trastornos de personalidad"
+    "asignatura": "Fisiología",
+    "tema": "Fisiología respiratoria"
   },
   {
     "num": 30,
@@ -517,8 +517,8 @@
     "anio": 2023,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Nefrología",
-    "tema": "Equilibrio ácido-base"
+    "asignatura": "Fisiología",
+    "tema": "Homeostasis"
   },
   {
     "num": 32,
@@ -533,8 +533,8 @@
     "anio": 2023,
     "correcta": 1,
     "reserva": false,
-    "asignatura": "Nefrología",
-    "tema": "Trastornos hidroelectrolíticos"
+    "asignatura": "Fisiología",
+    "tema": "Fisiología renal"
   },
   {
     "num": 33,
@@ -709,8 +709,8 @@
     "anio": 2023,
     "correcta": 1,
     "reserva": false,
-    "asignatura": "Geriatría",
-    "tema": "Fragilidad"
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "Diseños epidemiológicos"
   },
   {
     "num": 44,
@@ -725,8 +725,8 @@
     "anio": 2023,
     "correcta": 2,
     "reserva": false,
-    "asignatura": "Bioquímica",
-    "tema": "Errores congénitos del metabolismo"
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "Sesgos y confusión"
   },
   {
     "num": 45,
@@ -773,8 +773,8 @@
     "anio": 2023,
     "correcta": 4,
     "reserva": false,
-    "asignatura": "Infecciosas",
-    "tema": "Tuberculosis"
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "General"
   },
   {
     "num": 48,
@@ -838,7 +838,7 @@
     "correcta": 4,
     "reserva": false,
     "asignatura": "Inmunología",
-    "tema": "Inmunología del trasplante"
+    "tema": "Inmunidad innata y adaptativa"
   },
   {
     "num": 52,
@@ -853,8 +853,8 @@
     "anio": 2023,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Radiología",
-    "tema": "Radiología intervencionista"
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "Ensayos clínicos"
   },
   {
     "num": 53,
@@ -1013,8 +1013,8 @@
     "anio": 2023,
     "correcta": 4,
     "reserva": false,
-    "asignatura": "Alergología",
-    "tema": "General"
+    "asignatura": "Oftalmología",
+    "tema": "Córnea y conjuntiva"
   },
   {
     "num": 63,
@@ -1029,8 +1029,8 @@
     "anio": 2023,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Neumología",
-    "tema": "EPOC"
+    "asignatura": "Oftalmología",
+    "tema": "Retina"
   },
   {
     "num": 64,
@@ -1078,7 +1078,7 @@
     "correcta": 3,
     "reserva": false,
     "asignatura": "ORL",
-    "tema": "Hipoacusia"
+    "tema": "Vértigo"
   },
   {
     "num": 67,
@@ -1173,8 +1173,8 @@
     "anio": 2023,
     "correcta": 4,
     "reserva": false,
-    "asignatura": "Gestión",
-    "tema": "Calidad asistencial"
+    "asignatura": "Ginecología y Obstetricia",
+    "tema": "Control del embarazo"
   },
   {
     "num": 73,
@@ -1244,7 +1244,7 @@
     "num": 77,
     "enunciado": "¿Cuál de las siguientes vacunas NO debe administrarse a un lactante de 9 meses que tiene una inmunodeficiencia primaria combinada?:",
     "opciones": [
-      "Vacuna antineumocócica conjugada 13valente.",
+      "Vacuna antineumocócica conjugada 13-valente.",
       "Vacuna antigripal.",
       "Vacuna frente al rotavirus.",
       "Vacuna antimeningocócica tipo B."
@@ -1333,8 +1333,8 @@
     "anio": 2023,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Cardiología",
-    "tema": "Miocardiopatías"
+    "asignatura": "Pediatría",
+    "tema": "Digestivo pediátrico"
   },
   {
     "num": 83,
@@ -1509,8 +1509,8 @@
     "anio": 2023,
     "correcta": 1,
     "reserva": false,
-    "asignatura": "Nefrología",
-    "tema": "Hipertensión secundaria"
+    "asignatura": "Psiquiatría",
+    "tema": "Psicofarmacología"
   },
   {
     "num": 94,
@@ -1637,8 +1637,8 @@
     "anio": 2023,
     "correcta": 2,
     "reserva": false,
-    "asignatura": "Vascular",
-    "tema": "Disección aórtica"
+    "asignatura": "Neurología",
+    "tema": "Enfermedad cerebrovascular"
   },
   {
     "num": 102,
@@ -1733,8 +1733,8 @@
     "anio": 2023,
     "correcta": 4,
     "reserva": false,
-    "asignatura": "Neumología",
-    "tema": "Infecciones respiratorias"
+    "asignatura": "Neurología",
+    "tema": "Unión neuromuscular y miopatías"
   },
   {
     "num": 108,
@@ -1750,7 +1750,7 @@
     "correcta": 3,
     "reserva": false,
     "asignatura": "Traumatología",
-    "tema": "Miembro inferior"
+    "tema": "Columna vertebral"
   },
   {
     "num": 109,
@@ -1781,8 +1781,8 @@
     "anio": 2023,
     "correcta": 1,
     "reserva": false,
-    "asignatura": "Cardiología",
-    "tema": "Insuficiencia cardíaca"
+    "asignatura": "Traumatología",
+    "tema": "Fracturas y luxaciones"
   },
   {
     "num": 111,
@@ -1797,8 +1797,8 @@
     "anio": 2023,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Epidemiología y Preventiva",
-    "tema": "Pruebas diagnósticas"
+    "asignatura": "Traumatología",
+    "tema": "Miembro superior"
   },
   {
     "num": 112,
@@ -1861,8 +1861,8 @@
     "anio": 2023,
     "correcta": 1,
     "reserva": false,
-    "asignatura": "Oftalmología",
-    "tema": "Córnea y conjuntiva"
+    "asignatura": "Reumatología",
+    "tema": "Espondiloartritis"
   },
   {
     "num": 116,
@@ -2015,7 +2015,7 @@
       "El eco-Doppler color es de gran valor como primera prueba diagnóstica.",
       "Debe realizarse una radiografía simple de tórax para detectar anomalías óseas.",
       "La angio-TC permite el diagnóstico de confirmación.",
-      "Debe realizarse una flebografía para confirmar la presencia de trombosis venosa axilosubclavia."
+      "Debe realizarse una flebografía para confirmar la presencia de trombosis venosa axilo-subclavia."
     ],
     "id": "2023-125",
     "anio": 2023,
@@ -2038,7 +2038,7 @@
     "correcta": 3,
     "reserva": false,
     "asignatura": "Neumología",
-    "tema": "Tromboembolia pulmonar"
+    "tema": "Infecciones respiratorias"
   },
   {
     "num": 127,
@@ -2086,7 +2086,7 @@
     "correcta": 4,
     "reserva": false,
     "asignatura": "Neumología",
-    "tema": "Cáncer de pulmón"
+    "tema": "Tromboembolia pulmonar"
   },
   {
     "num": 130,
@@ -2102,7 +2102,7 @@
     "correcta": 3,
     "reserva": false,
     "asignatura": "Digestivo",
-    "tema": "Vía biliar"
+    "tema": "Páncreas"
   },
   {
     "num": 131,
@@ -2133,8 +2133,8 @@
     "anio": 2023,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Vascular",
-    "tema": "Isquemia arterial aguda"
+    "asignatura": "Cirugía General",
+    "tema": "Abdomen agudo"
   },
   {
     "num": 133,
@@ -2214,7 +2214,7 @@
     "correcta": 3,
     "reserva": false,
     "asignatura": "Nefrología",
-    "tema": "Función renal y sedimento"
+    "tema": "Trastornos tubulointersticiales"
   },
   {
     "num": 138,
@@ -2725,8 +2725,8 @@
     "anio": 2023,
     "correcta": 1,
     "reserva": false,
-    "asignatura": "Cardiología",
-    "tema": "Hipertensión arterial"
+    "asignatura": "Infecciosas",
+    "tema": "Endocarditis"
   },
   {
     "num": 170,
@@ -2773,12 +2773,12 @@
     "anio": 2023,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Epidemiología y Preventiva",
-    "tema": "Pruebas diagnósticas"
+    "asignatura": "Reumatología",
+    "tema": "Lupus y conectivopatías"
   },
   {
     "num": 173,
-    "enunciado": "Varón de 23 años, de raza caucásica y natural de Zaragoza, sin antecedentes patológicos ni familiares destacables. Desde los cinco años presenta episodios autolimitados de fiebre hasta 39 ºC, dolor abdominal difuso, mialgias generalizadas y lesiones eritematosas en la parte inferior de las piernas. A la edad de 10 años fue apendicectomizado, aunque en el apéndice no se evidenciaron signos inflamatorios. Los episodios duran unos 23 días, mejoran con AINE y se repiten cada 1 o 2 meses. Durante los brotes febriles, en la exploración física destaca un dolor abdominal difuso con defensa a la palpación superficial y lesiones erisipeloides en la cara antero-lateral y distal de las piernas, y en los análisis una elevación de la proteína C reactiva de hasta 6 mg/dL (N <1 mg/dL), que se normalizan en periodos sin fiebre. ¿Cuál es el diagnóstico inicial más probable?:",
+    "enunciado": "Varón de 23 años, de raza caucásica y natural de Zaragoza, sin antecedentes patológicos ni familiares destacables. Desde los cinco años presenta episodios autolimitados de fiebre hasta 39 ºC, dolor abdominal difuso, mialgias generalizadas y lesiones eritematosas en la parte inferior de las piernas. A la edad de 10 años fue apendicectomizado, aunque en el apéndice no se evidenciaron signos inflamatorios. Los episodios duran unos 2-3 días, mejoran con AINE y se repiten cada 1 o 2 meses. Durante los brotes febriles, en la exploración física destaca un dolor abdominal difuso con defensa a la palpación superficial y lesiones erisipeloides en la cara antero-lateral y distal de las piernas, y en los análisis una elevación de la proteína C reactiva de hasta 6 mg/dL (N <1 mg/dL), que se normalizan en periodos sin fiebre. ¿Cuál es el diagnóstico inicial más probable?:",
     "opciones": [
       "Síndrome de Muckle-Wells (síndrome periódico asociado a criopirina).",
       "Fiebre mediterránea familiar.",
@@ -2794,7 +2794,7 @@
   },
   {
     "num": 174,
-    "enunciado": "Mujer de 41 años con antecedentes de retraso del crecimiento durante la infancia sin alteración en los estadios del desarrollo. Refiere intolerancia al ejercicio desde la juventud que describe como falta de habilidad para los deportes. En los últimos 4 años refiere aumento del perímetro abdominal; una ecografía evidenció hepatomegalia leve, uniforme, sin datos ecográficos de cirrosis. Tras una infección leve por COVID-19 hace 8 meses desarrolla inestabilidad y debilidad simétrica generalizada y progresiva que le impide realizar las actividades de la vida diaria, con episodios de sudoración. Exploración física: fuerza muscular globalmente disminuida de forma simétrica. Discreta hepatomegalia no dolorosa. Análisis: pH arterial 7,38, PaO2 99 mmHg, PaCO2 39 mmHg, glucemia 49 mg/dL, ASAT/ALAT 63/71 U/L, lactato 14 mg/dL (N: 520), amonio 25 µmol/L (N: 9-33), TSH: 4,6 mUI/L (N: 0,37-4,7), creatincinasa 500 U/L (N: <300), cetonuria ++. Un ecocardiograma evidenció ligera hipertrofia y dilatación del ventrículo izquierdo. ¿Cuál de los siguientes es el diagnóstico más probable?:",
+    "enunciado": "Mujer de 41 años con antecedentes de retraso del crecimiento durante la infancia sin alteración en los estadios del desarrollo. Refiere intolerancia al ejercicio desde la juventud que describe como falta de habilidad para los deportes. En los últimos 4 años refiere aumento del perímetro abdominal; una ecografía evidenció hepatomegalia leve, uniforme, sin datos ecográficos de cirrosis. Tras una infección leve por COVID-19 hace 8 meses desarrolla inestabilidad y debilidad simétrica generalizada y progresiva que le impide realizar las actividades de la vida diaria, con episodios de sudoración. Exploración física: fuerza muscular globalmente disminuida de forma simétrica. Discreta hepatomegalia no dolorosa. Análisis: pH arterial 7,38, PaO2 99 mmHg, PaCO2 39 mmHg, glucemia 49 mg/dL, ASAT/ALAT 63/71 U/L, lactato 14 mg/dL (N: 5-20), amonio 25 µmol/L (N: 9-33), TSH: 4,6 mUI/L (N: 0,37-4,7), creatincinasa 500 U/L (N: <300), cetonuria ++. Un ecocardiograma evidenció ligera hipertrofia y dilatación del ventrículo izquierdo. ¿Cuál de los siguientes es el diagnóstico más probable?:",
     "opciones": [
       "Glucogenosis tipo III.",
       "Síndrome post COVID-19.",
@@ -2805,8 +2805,8 @@
     "anio": 2023,
     "correcta": 1,
     "reserva": false,
-    "asignatura": "Pediatría",
-    "tema": "Crecimiento y desarrollo"
+    "asignatura": "Bioquímica",
+    "tema": "Errores congénitos del metabolismo"
   },
   {
     "num": 175,
@@ -2837,8 +2837,8 @@
     "anio": 2023,
     "correcta": 4,
     "reserva": false,
-    "asignatura": "Pediatría",
-    "tema": "Crecimiento y desarrollo"
+    "asignatura": "Reumatología",
+    "tema": "Lupus y conectivopatías"
   },
   {
     "num": 177,
@@ -2846,19 +2846,19 @@
     "opciones": [
       "Dermatomiositis asociada al autoanticuerpo anti-TIF1-gamma (transcription intermediary factor 1-gamma).",
       "Miopatía inflamatoria idiopática asociada al autoanticuerpo anti-FHL-1 (Four and a half LIM domains 1).",
-      "Dermatomiositis asociada al autoanticuerpo anti-MDA-5 (melanoma diﬀerentiationassociated gen 5).",
+      "Dermatomiositis asociada al autoanticuerpo anti-MDA-5 (melanoma differentiation-associated gen 5).",
       "Miopatía miofibrilar asociada al anticuerpo anti-desmina."
     ],
     "id": "2023-177",
     "anio": 2023,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Neumología",
-    "tema": "EPOC"
+    "asignatura": "Reumatología",
+    "tema": "Miopatías inflamatorias"
   },
   {
     "num": 178,
-    "enunciado": "Varón de 56 años, que acude para control de su diabetes mellitus tipo 2. En tratamiento con metformina 850 mg dos veces al día desde hace ocho semanas. Refiere encontrarse bien, sin poliuria ni polidipsia, con controles glucémicos entre 140180 mg/dL. Su última HbA1c fue 7,7 %. Exploración física: tensión arterial 137/86 mmHg y pulso 74 lpm. El fondo de ojo revela retinopatía proliferativa leve. En el sedimento urinario se observa microalbuminuria de 180 mg/g creatinina. ¿Cuál es el siguiente paso más adecuado?:",
+    "enunciado": "Varón de 56 años, que acude para control de su diabetes mellitus tipo 2. En tratamiento con metformina 850 mg dos veces al día desde hace ocho semanas. Refiere encontrarse bien, sin poliuria ni polidipsia, con controles glucémicos entre 140-180 mg/dL. Su última HbA1c fue 7,7 %. Exploración física: tensión arterial 137/86 mmHg y pulso 74 lpm. El fondo de ojo revela retinopatía proliferativa leve. En el sedimento urinario se observa microalbuminuria de 180 mg/g creatinina. ¿Cuál es el siguiente paso más adecuado?:",
     "opciones": [
       "Estudio de orina de 24 horas para determinación de proteínas y creatinina.",
       "Indicar una ecografía renal.",
@@ -2917,8 +2917,8 @@
     "anio": 2023,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Neurología",
-    "tema": "Deterioro cognitivo"
+    "asignatura": "Bioética/Legal",
+    "tema": "Final de la vida"
   },
   {
     "num": 182,
@@ -3141,8 +3141,8 @@
     "anio": 2023,
     "correcta": 4,
     "reserva": false,
-    "asignatura": "Digestivo",
-    "tema": "General"
+    "asignatura": "Urgencias",
+    "tema": "Intoxicaciones"
   },
   {
     "num": 196,
@@ -3189,8 +3189,8 @@
     "anio": 2023,
     "correcta": 1,
     "reserva": false,
-    "asignatura": "Cardiología",
-    "tema": "Insuficiencia cardíaca"
+    "asignatura": "Urgencias",
+    "tema": "Sepsis"
   },
   {
     "num": 199,
@@ -3290,7 +3290,7 @@
   },
   {
     "num": 205,
-    "enunciado": "Varón de 35 años que presenta desde hace 3 meses dolor e inflamación en la 2ª y 3ª articulaciones metacarpofalángicas derecha y en la 3ª y 4ª interfalángicas de la mano izquierda. En la exploración física se observan lesiones cutáneas descamativas en las zonas extensoras de los codos y en la rodilla derecha. Los primeros análisis muestran VSG 34 mm , PCR 1,8 mg/dL (N: 00,5), factor reumatoide y anticuerpos anti péptidos cíclicos citrulinados negativos. Radiografías de manos: aumento de partes blandas sin erosiones. ¿Cuál de los siguientes diagnósticos es el más probable?:",
+    "enunciado": "Varón de 35 años que presenta desde hace 3 meses dolor e inflamación en la 2ª y 3ª articulaciones metacarpofalángicas derecha y en la 3ª y 4ª interfalángicas de la mano izquierda. En la exploración física se observan lesiones cutáneas descamativas en las zonas extensoras de los codos y en la rodilla derecha. Los primeros análisis muestran VSG 34 mm , PCR 1,8 mg/dL (N: 0-0,5), factor reumatoide y anticuerpos anti péptidos cíclicos citrulinados negativos. Radiografías de manos: aumento de partes blandas sin erosiones. ¿Cuál de los siguientes diagnósticos es el más probable?:",
     "opciones": [
       "Artritis reumatoide.",
       "Lupus eritematoso sistémico.",
@@ -3302,7 +3302,7 @@
     "correcta": 3,
     "reserva": true,
     "asignatura": "Reumatología",
-    "tema": "Artritis reumatoide"
+    "tema": "Espondiloartritis"
   },
   {
     "num": 206,
@@ -3366,7 +3366,7 @@
     "correcta": 1,
     "reserva": true,
     "asignatura": "Neumología",
-    "tema": "EPOC"
+    "tema": "Enfermedad intersticial"
   },
   {
     "num": 210,

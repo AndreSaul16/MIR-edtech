@@ -33,6 +33,12 @@ def load_blocks(year: int, paths: Paths, taxonomy: dict) -> dict[int, str]:
     return mapping
 
 
+def load_reviewed_tags(year: int, paths: Paths) -> dict[str, dict]:
+    """Correcciones leídas pregunta a pregunta y versionadas en el repositorio (work/ no lo está)."""
+    path = paths.pipeline / "overrides" / f"tags-{year}.json"
+    return read_json(path) if path.exists() else {}
+
+
 def tag_prompt(q: dict, taxonomy: dict, subject: str | None) -> tuple[str, dict]:
     choices = {subject: taxonomy[subject]} if subject else taxonomy
     schema = {"type": "object", "additionalProperties": False,
@@ -54,7 +60,8 @@ def tag_year(year: int, *, paths: Paths = Paths(), client: Any = None,
     taxonomy = load_taxonomy(paths.content / "taxonomia.json")
     blocks = load_blocks(year, paths, taxonomy)
     manual_path = paths.work(year) / "tags.json"
-    manual = read_json(manual_path) if manual_path.exists() else {}
+    reviewed = load_reviewed_tags(year, paths)
+    manual = {**reviewed, **(read_json(manual_path) if manual_path.exists() else {})}
     keywords_path = paths.pipeline / "keywords.json"
     classifier = KeywordClassifier(taxonomy, read_json(keywords_path) if keywords_path.exists() else {})
     audit = {}
@@ -81,9 +88,11 @@ def tag_year(year: int, *, paths: Paths = Paths(), client: Any = None,
             tag = structured_call(client, prompt=prompt, schema=schema, stage="tag", item=q["id"],
                                   model=model, log_path=paths.pipeline / "work" / "costs.jsonl")
             details = {"method": "llm", "confidence": None, "needs_review": True}
+        # Los bloques son rangos inferidos: una corrección revisada puede contradecirlos; la taxonomía, nunca.
+        block = None if tag == reviewed.get(str(q["num"])) else blocks.get(q["num"])
         if (tag.get("asignatura") not in taxonomy
                 or tag.get("tema") not in taxonomy.get(tag.get("asignatura"), [])
-                or (q["num"] in blocks and tag.get("asignatura") != blocks[q["num"]])):
+                or (block and tag.get("asignatura") != block)):
             raise ValueError(f"{q['id']}: clasificación fuera de taxonomía o bloque")
         if not no_llm:
             write_json(cache, tag)

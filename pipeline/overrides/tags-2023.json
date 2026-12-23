@@ -1,0 +1,154 @@
+{
+  "4": {
+    "asignatura": "Cardiología",
+    "tema": "Cardiopatía isquémica"
+  },
+  "5": {
+    "asignatura": "Cardiología",
+    "tema": "Miocardiopatías"
+  },
+  "7": {
+    "asignatura": "Neumología",
+    "tema": "General"
+  },
+  "29": {
+    "asignatura": "Fisiología",
+    "tema": "Fisiología respiratoria"
+  },
+  "31": {
+    "asignatura": "Fisiología",
+    "tema": "Homeostasis"
+  },
+  "32": {
+    "asignatura": "Fisiología",
+    "tema": "Fisiología renal"
+  },
+  "43": {
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "Diseños epidemiológicos"
+  },
+  "44": {
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "Sesgos y confusión"
+  },
+  "47": {
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "General"
+  },
+  "51": {
+    "asignatura": "Inmunología",
+    "tema": "Inmunidad innata y adaptativa"
+  },
+  "52": {
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "Ensayos clínicos"
+  },
+  "62": {
+    "asignatura": "Oftalmología",
+    "tema": "Córnea y conjuntiva"
+  },
+  "63": {
+    "asignatura": "Oftalmología",
+    "tema": "Retina"
+  },
+  "66": {
+    "asignatura": "ORL",
+    "tema": "Vértigo"
+  },
+  "72": {
+    "asignatura": "Ginecología y Obstetricia",
+    "tema": "Control del embarazo"
+  },
+  "82": {
+    "asignatura": "Pediatría",
+    "tema": "Digestivo pediátrico"
+  },
+  "93": {
+    "asignatura": "Psiquiatría",
+    "tema": "Psicofarmacología"
+  },
+  "101": {
+    "asignatura": "Neurología",
+    "tema": "Enfermedad cerebrovascular"
+  },
+  "107": {
+    "asignatura": "Neurología",
+    "tema": "Unión neuromuscular y miopatías"
+  },
+  "108": {
+    "asignatura": "Traumatología",
+    "tema": "Columna vertebral"
+  },
+  "110": {
+    "asignatura": "Traumatología",
+    "tema": "Fracturas y luxaciones"
+  },
+  "111": {
+    "asignatura": "Traumatología",
+    "tema": "Miembro superior"
+  },
+  "115": {
+    "asignatura": "Reumatología",
+    "tema": "Espondiloartritis"
+  },
+  "126": {
+    "asignatura": "Neumología",
+    "tema": "Infecciones respiratorias"
+  },
+  "129": {
+    "asignatura": "Neumología",
+    "tema": "Tromboembolia pulmonar"
+  },
+  "130": {
+    "asignatura": "Digestivo",
+    "tema": "Páncreas"
+  },
+  "132": {
+    "asignatura": "Cirugía General",
+    "tema": "Abdomen agudo"
+  },
+  "137": {
+    "asignatura": "Nefrología",
+    "tema": "Trastornos tubulointersticiales"
+  },
+  "169": {
+    "asignatura": "Infecciosas",
+    "tema": "Endocarditis"
+  },
+  "172": {
+    "asignatura": "Reumatología",
+    "tema": "Lupus y conectivopatías"
+  },
+  "174": {
+    "asignatura": "Bioquímica",
+    "tema": "Errores congénitos del metabolismo"
+  },
+  "176": {
+    "asignatura": "Reumatología",
+    "tema": "Lupus y conectivopatías"
+  },
+  "177": {
+    "asignatura": "Reumatología",
+    "tema": "Miopatías inflamatorias"
+  },
+  "181": {
+    "asignatura": "Bioética/Legal",
+    "tema": "Final de la vida"
+  },
+  "195": {
+    "asignatura": "Urgencias",
+    "tema": "Intoxicaciones"
+  },
+  "198": {
+    "asignatura": "Urgencias",
+    "tema": "Sepsis"
+  },
+  "205": {
+    "asignatura": "Reumatología",
+    "tema": "Espondiloartritis"
+  },
+  "209": {
+    "asignatura": "Neumología",
+    "tema": "Enfermedad intersticial"
+  }
+}

@@ -9,6 +9,7 @@ if __package__ in (None, ""):
 
 import argparse
 import re
+import unicodedata
 from pathlib import Path
 from typing import Any
 
@@ -47,10 +48,37 @@ def page_text(page: fitz.Page) -> str:
     return "\n".join(b[4] for b in sorted(usable, key=lambda b: (b[1], b[0])))
 
 
+# Compuestos cuyo guion es ortográfico aunque el PDF parta la línea justo ahí. Lista cotejada
+# con los cinco cuadernos; el resto de los guiones a final de línea separan sílabas.
+COMPOUNDS = {
+    "fc-épsilon", "alanina-aminotransferasa", "aspartato-aminotransferasa", "ckd-epi", "bi-rads",
+    "axilo-subclavia", "angiotensina-aldosterona", "timo-independiente", "anti-centrómero",
+    "anti-desmogleína", "moderada-grave", "moderado-grave", "ventilación-perfusión",
+    "post-tiroidectomía", "post-esplenectomía", "inguino-crural", "anatomo-patológico",
+    "amoxicilina-clavulánico", "enalapril-hidroclorotiazida", "líquido-aire",
+    "differentiation-associated",
+}
+LINE_HYPHEN = re.compile(r"(\w+)([-\u00ad])[^\S\n]*\n\s*(\w+)")
+
+
+def join_line_hyphen(match: re.Match) -> str:
+    """Une la palabra partida; conserva el guion de rangos (2-3), siglas (anti-TNF) y compuestos."""
+    left, hyphen, right = match.groups()
+    real = hyphen == "-" and (
+        left[-1].isdigit() or right[0].isdigit()
+        or (right[0].isupper() and not left.isupper())
+        or (left.isupper() and right[0].isupper() and right[-1].isdigit())
+        or f"{left}-{right}".lower() in COMPOUNDS)
+    return f"{left}{'-' if real else ''}{right}"
+
+
 def clean_text(value: str) -> str:
+    value = re.sub(r"[\ufb00-\ufb06]", lambda m: unicodedata.normalize("NFKC", m[0]), value)
     value = re.sub(r"(?m)^\s*P[aá]gina:\s*\d+(?:\s+de\s+\d+)?\s*$", "", value, flags=re.I)
     value = re.sub(r"(?m)^.*(?:PROHIBIDA LA REPRODUCCI[ÓO]N|--MEDICINA-|MEDICINA \d{4}).*$", "", value)
-    value = re.sub(r"(?<=\w)[-\u00ad]\s*\n\s*(?=\w)", "", value)
+    # Folios sueltos en su propia línea: «- 8 -» (2022) y «32 de 34» (2024).
+    value = re.sub(r"(?m)^[^\S\n]*(?:-\s*\d{1,3}\s*-|\d{1,3} de \d{1,3})[^\S\n]*$", "", value)
+    value = LINE_HYPHEN.sub(join_line_hyphen, value)
     return re.sub(r"\s+", " ", value).strip()
 
 

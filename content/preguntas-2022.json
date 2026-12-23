@@ -48,7 +48,7 @@
     "reserva": false,
     "imagen": "img/2022-img3.webp",
     "asignatura": "Digestivo",
-    "tema": "Vía biliar"
+    "tema": "Páncreas"
   },
   {
     "num": 4,
@@ -74,7 +74,7 @@
       "Carcinoma de células escamosas cutáneo invasivo.",
       "Carcinoma basocelular esclerodermiforme.",
       "Sarcoma de Kaposi.",
-      "Lupus vulgar. - 1 -"
+      "Lupus vulgar."
     ],
     "id": "2022-005",
     "anio": 2022,
@@ -176,7 +176,7 @@
       "Retinopatía hipertensiva aguda con estrella macular.",
       "Retinopatía diabética proliferativa con afectación de cuatro cuadrantes.",
       "Retinitis por citomegalovirus.",
-      "Trombosis de vena central de la retina. - 2 -"
+      "Trombosis de vena central de la retina."
     ],
     "id": "2022-011",
     "anio": 2022,
@@ -278,7 +278,7 @@
       "Obstrucción gástrica por neoplasia antropilórica.",
       "Gastritis enfisematosa.",
       "Gastroparesia diabética.",
-      "Úlcera péptica con signos de perforación contenida. - 3 -"
+      "Úlcera péptica con signos de perforación contenida."
     ],
     "id": "2022-017",
     "anio": 2022,
@@ -337,7 +337,7 @@
     "reserva": false,
     "imagen": "img/2022-img20.webp",
     "asignatura": "Infecciosas",
-    "tema": "Antimicrobianos"
+    "tema": "Endocarditis"
   },
   {
     "num": 21,
@@ -371,7 +371,7 @@
     "reserva": false,
     "imagen": "img/2022-img22.webp",
     "asignatura": "Cardiología",
-    "tema": "Hipertensión arterial"
+    "tema": "Cardiopatía isquémica"
   },
   {
     "num": 23,
@@ -380,7 +380,7 @@
       "La fracción de eyección del ventrículo izquierdo muy frecuentemente es inferior al 55 %.",
       "Esta entidad es debida a una hipertrofia del tabique con obstrucción dinámica en el tracto de salida del ventrículo izquierdo.",
       "No se asocia a disfunción diastólica.",
-      "El grosor de la pared del ventrículo izquierdo es normal o esta disminuido. - 4 -"
+      "El grosor de la pared del ventrículo izquierdo es normal o esta disminuido."
     ],
     "id": "2022-023",
     "anio": 2022,
@@ -447,7 +447,7 @@
       "El acetato producido en el metabolismo hepático del etanol es oxidado en este tejido para obtener energía.",
       "El incremento en la relación NADH/NAD+ en el metabolismo hepático del etanol inhibe la gluconeogénesis.",
       "El ácido úrico compite con el lactato en la excreción urinaria, contribuyendo a la hiperlactacidemia.",
-      "Los principales marcadores bioquímicos de ingesta habitual de etanol son las transaminasas, especialmente la alaninaaminotransferasa sobre la aspartatoaminotransferasa."
+      "Los principales marcadores bioquímicos de ingesta habitual de etanol son las transaminasas, especialmente la alanina-aminotransferasa sobre la aspartato-aminotransferasa."
     ],
     "id": "2022-027",
     "anio": 2022,
@@ -485,8 +485,8 @@
     "anio": 2022,
     "correcta": 1,
     "reserva": false,
-    "asignatura": "Nefrología",
-    "tema": "Glomerulopatías"
+    "asignatura": "Fisiología",
+    "tema": "Fisiología renal"
   },
   {
     "num": 30,
@@ -511,14 +511,14 @@
       "En la espiración forzada se puede generar trasvase de sangre de la circulación pulmonar a la circulación sistémica.",
       "Cuando disminuye la concentración de oxígeno en los alvéolos, los vasos adyacentes se dilatan.",
       "El ejercicio aumenta el flujo sanguíneo en todas las zonas pulmonares.",
-      "El aumento del gasto cardiaco durante el ejercicio intenso es asumido normalmente sin grandes aumentos en la presión arterial pulmonar. - 5 -"
+      "El aumento del gasto cardiaco durante el ejercicio intenso es asumido normalmente sin grandes aumentos en la presión arterial pulmonar."
     ],
     "id": "2022-031",
     "anio": 2022,
     "correcta": 2,
     "reserva": false,
-    "asignatura": "Neumología",
-    "tema": "Tromboembolia pulmonar"
+    "asignatura": "Fisiología",
+    "tema": "Fisiología respiratoria"
   },
   {
     "num": 32,
@@ -543,7 +543,7 @@
       "La IgA se une al receptor poli-Ig (pIgR) para atravesar la placenta y participar en la defensa del neonato.",
       "La IgG se une al receptor III para Fc-gamma (Fc-gamma-RIII) de los fagocitos activando el proceso de opsonización.",
       "La IgM se une a C1q y activa la vía clásica del complemento contribuyendo a la eliminación de bacterias extracelulares.",
-      "La IgE se une al receptor para Fc-épsilon (Fcépsilon-R) y activa a eosinófilos y mastocitos participando en la defensa frente a los helmintos."
+      "La IgE se une al receptor para Fc-épsilon (Fc-épsilon-R) y activa a eosinófilos y mastocitos participando en la defensa frente a los helmintos."
     ],
     "id": "2022-033",
     "anio": 2022,
@@ -607,7 +607,7 @@
       "Colaboran en la eliminación de células tumorales.",
       "Expresan el correceptor inhibidor CTLA-4.",
       "Coexpresan tanto CD4 como CD8.",
-      "Liberan citoquinas como IL-17 o IL-22. - 6 -"
+      "Liberan citoquinas como IL-17 o IL-22."
     ],
     "id": "2022-037",
     "anio": 2022,
@@ -646,7 +646,7 @@
     "correcta": 3,
     "reserva": false,
     "asignatura": "Alergología",
-    "tema": "Alergia a fármacos"
+    "tema": "Alergia alimentaria"
   },
   {
     "num": 40,
@@ -694,7 +694,7 @@
     "correcta": 4,
     "reserva": false,
     "asignatura": "Epidemiología y Preventiva",
-    "tema": "Medidas de asociación"
+    "tema": "General"
   },
   {
     "num": 43,
@@ -719,7 +719,7 @@
       "De cada 100 resultados negativos, 94 corresponden a pacientes sanos.",
       "De cada 100 pacientes sanos, en 94 el resultado de la prueba será negativo.",
       "De cada 100 pacientes enfermos, en 6 el resultado de la prueba será negativo.",
-      "De cada 100 resultados positivos, 6 corresponden a pacientes enfermos. - 7 -"
+      "De cada 100 resultados positivos, 6 corresponden a pacientes enfermos."
     ],
     "id": "2022-044",
     "anio": 2022,
@@ -789,8 +789,8 @@
     "anio": 2022,
     "correcta": 4,
     "reserva": false,
-    "asignatura": "Nefrología",
-    "tema": "Equilibrio ácido-base"
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "Diseños epidemiológicos"
   },
   {
     "num": 49,
@@ -863,7 +863,7 @@
       "Naloxona.",
       "Flumazenilo.",
       "Ciproheptadina.",
-      "Atropina. - 8 -"
+      "Atropina."
     ],
     "id": "2022-053",
     "anio": 2022,
@@ -1023,7 +1023,7 @@
       "Conjuntivitis adenovírica.",
       "Conjuntivitis alérgica.",
       "Síndrome oculoglandular de Parinaud.",
-      "Conjuntivitis por Chlamydia. - 9 -"
+      "Conjuntivitis por Chlamydia."
     ],
     "id": "2022-063",
     "anio": 2022,
@@ -1062,7 +1062,7 @@
     "correcta": 1,
     "reserva": false,
     "asignatura": "Oftalmología",
-    "tema": "Catarata"
+    "tema": "Retina"
   },
   {
     "num": 66,
@@ -1078,7 +1078,7 @@
     "correcta": 2,
     "reserva": false,
     "asignatura": "ORL",
-    "tema": "Hipoacusia"
+    "tema": "Vértigo"
   },
   {
     "num": 67,
@@ -1119,7 +1119,7 @@
       "Longitud cráneo-caudal.",
       "Grosor placentario.",
       "Índice de pulsatilidad de las arterias uterinas.",
-      "Índice de pulsatilidad de la arteria central de la retina materna. - 10 -"
+      "Índice de pulsatilidad de la arteria central de la retina materna."
     ],
     "id": "2022-069",
     "anio": 2022,
@@ -1231,7 +1231,7 @@
       "Tranquilizarle, puesto que ya se ha hecho una prueba de imagen y se ha descartado malignidad.",
       "Esa clasificación implica probablemente cirugía dado que la probabilidad de cáncer es mayor del 10 %. Se lo explica y le deriva de forma preferente a la Unidad de Mama.",
       "Se trata de un hallazgo probablemente benigno, dado que hay menos de un 2 % de probabilidad de cáncer. Le explica que requiere de un seguimiento cada 6-12 meses hasta los 24 meses o una biopsia.",
-      "Los hallazgos son de baja sospecha de cáncer (entre un 2 y un 10 %) pero es necesario hacer una biopsia. - 11 -"
+      "Los hallazgos son de baja sospecha de cáncer (entre un 2 y un 10 %) pero es necesario hacer una biopsia."
     ],
     "id": "2022-076",
     "anio": 2022,
@@ -1301,8 +1301,8 @@
     "anio": 2022,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Neumología",
-    "tema": "Tromboembolia pulmonar"
+    "asignatura": "Pediatría",
+    "tema": "Neumología pediátrica"
   },
   {
     "num": 81,
@@ -1333,8 +1333,8 @@
     "anio": 2022,
     "correcta": 2,
     "reserva": false,
-    "asignatura": "Fisiología",
-    "tema": "Fisiología respiratoria"
+    "asignatura": "Pediatría",
+    "tema": "Neonatología"
   },
   {
     "num": 83,
@@ -1359,7 +1359,7 @@
       "Atrofia muscular espinal.",
       "Distrofia muscular de Duchenne.",
       "Enfermedad de Parkinson.",
-      "Distrofia miotónica de Steinert. - 12 -"
+      "Distrofia miotónica de Steinert."
     ],
     "id": "2022-084",
     "anio": 2022,
@@ -1462,7 +1462,7 @@
     "correcta": 2,
     "reserva": false,
     "asignatura": "Cardiología",
-    "tema": "Cardiopatía isquémica"
+    "tema": "Cardiopatías congénitas"
   },
   {
     "num": 91,
@@ -1487,7 +1487,7 @@
       "Cambios de humor, síntomas conductuales, déficit cognitivo.",
       "Síntomas conductuales, síntomas motores, declive de la independencia funcional.",
       "Cambios de humor, déficit cognitivo, declive de la independencia funcional.",
-      "Síntomas conductuales, cambios de humor, síntomas motores. - 13 -"
+      "Síntomas conductuales, cambios de humor, síntomas motores."
     ],
     "id": "2022-092",
     "anio": 2022,
@@ -1573,8 +1573,8 @@
     "anio": 2022,
     "correcta": 4,
     "reserva": false,
-    "asignatura": "Cardiología",
-    "tema": "General"
+    "asignatura": "Psiquiatría",
+    "tema": "Trastornos del ánimo"
   },
   {
     "num": 98,
@@ -1599,7 +1599,7 @@
       "La presencia de desorientación, apatía y pérdida de memoria orienta hacia el diagnóstico de demencia.",
       "La presencia de temblor de reposo, marcha sin balanceo y amimia facial orienta el diagnóstico hacia enfermedad de Parkinson.",
       "La presencia de hipercolesterolemia, bradipsiquia, bradicardia y estreñimiento orienta hacia el diagnóstico de hipotiroidismo.",
-      "El inicio reciente de tratamiento con betabloqueantes y antiinflamatorios no esteroideos puede justificar la aparición de un síndrome depresivo. - 14 -"
+      "El inicio reciente de tratamiento con betabloqueantes y antiinflamatorios no esteroideos puede justificar la aparición de un síndrome depresivo."
     ],
     "id": "2022-099",
     "anio": 2022,
@@ -1621,8 +1621,8 @@
     "anio": 2022,
     "correcta": 4,
     "reserva": false,
-    "asignatura": "Cardiología",
-    "tema": "Hipertensión arterial"
+    "asignatura": "Neurología",
+    "tema": "Enfermedad cerebrovascular"
   },
   {
     "num": 101,
@@ -1658,7 +1658,7 @@
   },
   {
     "num": 103,
-    "enunciado": "Varón de 30 años que consulta por cefaleas perioculares unilaterales que progresan rápidamente hasta hacerse muy intensas. Las crisis de dolor duran entre 30-60 minutos, ocurren 23 veces al día y se acompañan de lagrimeo en el ojo que le duele y rinorrea unilateral. ¿Cuál es el tratamiento preventivo más adecuado?:",
+    "enunciado": "Varón de 30 años que consulta por cefaleas perioculares unilaterales que progresan rápidamente hasta hacerse muy intensas. Las crisis de dolor duran entre 30-60 minutos, ocurren 2-3 veces al día y se acompañan de lagrimeo en el ojo que le duele y rinorrea unilateral. ¿Cuál es el tratamiento preventivo más adecuado?:",
     "opciones": [
       "Prednisona oral con retirada en 2-3 meses.",
       "Prednisona oral con retirada en un mes, asociada a verapamilo oral a dosis de 80-180 mg cada 8 horas.",
@@ -1685,8 +1685,8 @@
     "anio": 2022,
     "correcta": 2,
     "reserva": false,
-    "asignatura": "Vascular",
-    "tema": "Arteriopatía periférica"
+    "asignatura": "Neurología",
+    "tema": "Neuropatías"
   },
   {
     "num": 105,
@@ -1717,8 +1717,8 @@
     "anio": 2022,
     "correcta": 2,
     "reserva": false,
-    "asignatura": "Cardiología",
-    "tema": "Hipertensión arterial"
+    "asignatura": "Urgencias",
+    "tema": "Urgencias neurológicas"
   },
   {
     "num": 107,
@@ -1727,14 +1727,14 @@
       "Se encuentra en el momento de la evolución en el que es más frecuente el vasoespasmo.",
       "Probablemente este deterioro progresivo sea secundario al resangrado del aneurisma.",
       "El deterioro subagudo que presenta con mayor probabilidad se debe a hidrocefalia.",
-      "La técnica diagnóstica de elección es la angiografía cerebral. - 15 -"
+      "La técnica diagnóstica de elección es la angiografía cerebral."
     ],
     "id": "2022-107",
     "anio": 2022,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Vascular",
-    "tema": "Aneurismas"
+    "asignatura": "Neurología",
+    "tema": "Enfermedad cerebrovascular"
   },
   {
     "num": 108,
@@ -1749,8 +1749,8 @@
     "anio": 2022,
     "correcta": 4,
     "reserva": false,
-    "asignatura": "Digestivo",
-    "tema": "Hemorragia digestiva"
+    "asignatura": "Urgencias",
+    "tema": "Urgencias neurológicas"
   },
   {
     "num": 109,
@@ -1839,7 +1839,7 @@
       "Es frecuente que se produzca por un traumatismo sobre la cara anterior de la tibia con la rodilla en flexión.",
       "Raramente cursa con hemartros.",
       "La maniobra de Lachman es negativa.",
-      "El tratamiento con fisioterapia con potenciación del cuádriceps y los isquiotibiales puede evitar la cirugía. - 16 -"
+      "El tratamiento con fisioterapia con potenciación del cuádriceps y los isquiotibiales puede evitar la cirugía."
     ],
     "id": "2022-114",
     "anio": 2022,
@@ -1877,8 +1877,8 @@
     "anio": 2022,
     "correcta": 1,
     "reserva": false,
-    "asignatura": "Neurología",
-    "tema": "Deterioro cognitivo"
+    "asignatura": "Traumatología",
+    "tema": "Fracturas y luxaciones"
   },
   {
     "num": 117,
@@ -1925,8 +1925,8 @@
     "anio": 2022,
     "correcta": 2,
     "reserva": false,
-    "asignatura": "Pediatría",
-    "tema": "General"
+    "asignatura": "Traumatología",
+    "tema": "Columna vertebral"
   },
   {
     "num": 120,
@@ -1967,7 +1967,7 @@
       "Insuficiencia mitral.",
       "Estenosis aórtica.",
       "Insuficiencia aórtica.",
-      "Miocardiopatía dilatada de origen isquémico. - 17 -"
+      "Miocardiopatía dilatada de origen isquémico."
     ],
     "id": "2022-122",
     "anio": 2022,
@@ -2063,7 +2063,7 @@
       "Añadir sacubitrilo/valsartan.",
       "Añadir ivabradina.",
       "Suspender el lisinopril e iniciar sacubitrilo/valsartan.",
-      "Suspender el carvedilol e iniciar ivabradina. - 18 -"
+      "Suspender el carvedilol e iniciar ivabradina."
     ],
     "id": "2022-128",
     "anio": 2022,
@@ -2074,7 +2074,7 @@
   },
   {
     "num": 129,
-    "enunciado": "Varón de 65 años que acude a urgencias por aparición de lesiones moteadas cianóticas en los dedos de ambos pies. Antecedentes personales: tabaquismo, hipertensión arterial y dislipemia. Rx tórax: ensanchamiento mediastínico. AngioTC tóraco-abdómino-pélvica: aneurisma de aorta torácica descendente de 7 cm de diámetro, distal a arteria subclavia izquierda y con trombo mural. De las siguientes, señale la opción correcta:",
+    "enunciado": "Varón de 65 años que acude a urgencias por aparición de lesiones moteadas cianóticas en los dedos de ambos pies. Antecedentes personales: tabaquismo, hipertensión arterial y dislipemia. Rx tórax: ensanchamiento mediastínico. Angio-TC tóraco-abdómino-pélvica: aneurisma de aorta torácica descendente de 7 cm de diámetro, distal a arteria subclavia izquierda y con trombo mural. De las siguientes, señale la opción correcta:",
     "opciones": [
       "Está indicado el tratamiento con estatinas para estabilizar el trombo.",
       "Es necesaria la realización de una aortografía diagnóstica urgente.",
@@ -2101,8 +2101,8 @@
     "anio": 2022,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Cardiología",
-    "tema": "Arritmias"
+    "asignatura": "Vascular",
+    "tema": "Isquemia arterial aguda"
   },
   {
     "num": 131,
@@ -2118,7 +2118,7 @@
     "correcta": 3,
     "reserva": false,
     "asignatura": "Neumología",
-    "tema": "Tromboembolia pulmonar"
+    "tema": "Pleura"
   },
   {
     "num": 132,
@@ -2159,7 +2159,7 @@
       "Presión positiva continua en la vía aérea (CPAP).",
       "Oxigenoterapia nocturna domiciliaria.",
       "Presión positiva de doble nivel en la vía aérea.",
-      "Medidas higiénico-dietéticas generales. - 19 -"
+      "Medidas higiénico-dietéticas generales."
     ],
     "id": "2022-134",
     "anio": 2022,
@@ -2182,7 +2182,7 @@
     "correcta": 1,
     "reserva": false,
     "asignatura": "Neumología",
-    "tema": "EPOC"
+    "tema": "Enfermedad intersticial"
   },
   {
     "num": 136,
@@ -2198,7 +2198,7 @@
     "correcta": 3,
     "reserva": false,
     "asignatura": "Neumología",
-    "tema": "EPOC"
+    "tema": "Pleura"
   },
   {
     "num": 137,
@@ -2229,8 +2229,8 @@
     "anio": 2022,
     "correcta": 1,
     "reserva": false,
-    "asignatura": "Anatomía",
-    "tema": "Miembro inferior"
+    "asignatura": "Digestivo",
+    "tema": "Esófago"
   },
   {
     "num": 139,
@@ -2255,7 +2255,7 @@
       "Herida sucia (clase IV).",
       "Herida contaminada (clase III).",
       "Herida limpia/contaminada (clase II).",
-      "Herida limpia (clase I). - 20 -"
+      "Herida limpia (clase I)."
     ],
     "id": "2022-140",
     "anio": 2022,
@@ -2293,8 +2293,8 @@
     "anio": 2022,
     "correcta": 2,
     "reserva": false,
-    "asignatura": "Oftalmología",
-    "tema": "Urgencias oftalmológicas"
+    "asignatura": "Endocrinología",
+    "tema": "Tiroides"
   },
   {
     "num": 143,
@@ -2357,8 +2357,8 @@
     "anio": 2022,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Radiología",
-    "tema": "Ecografía"
+    "asignatura": "Endocrinología",
+    "tema": "Neoplasias endocrinas"
   },
   {
     "num": 147,
@@ -2399,18 +2399,18 @@
       "Presenta una enfermedad renal crónica estadio 3 y debe iniciar quelantes del fósforo.",
       "Presenta una enfermedad renal crónica estadio 5 y debe considerarse el tratamiento renal sustitutivo.",
       "Un buen control glucémico puede revertir la insuficiencia renal.",
-      "Es poco probable que presente una proteinuria superior a 500 mg/24h. - 21 -"
+      "Es poco probable que presente una proteinuria superior a 500 mg/24h."
     ],
     "id": "2022-149",
     "anio": 2022,
     "correcta": 2,
     "reserva": false,
     "asignatura": "Nefrología",
-    "tema": "Función renal y sedimento"
+    "tema": "Enfermedad renal crónica"
   },
   {
     "num": 150,
-    "enunciado": "Mujer de 47 años que consulta por síndrome miccional. Se le diagnostica de infección urinaria no complicada y se le trata con ciprofloxacino durante 5 días. A la semana vuelve a consultar por mal estado general, artralgias y aparición de un rash cutáneo. En la analítica destaca un filtrado glomerular de 45 ml/min (CKDEPI), siendo el de hace 6 meses de 100 ml/min. En el sedimento se identifican leucocitos, siendo negativo para nitritos. ¿De las siguientes, cuál es la causa más probable de su insuficiencia renal?:",
+    "enunciado": "Mujer de 47 años que consulta por síndrome miccional. Se le diagnostica de infección urinaria no complicada y se le trata con ciprofloxacino durante 5 días. A la semana vuelve a consultar por mal estado general, artralgias y aparición de un rash cutáneo. En la analítica destaca un filtrado glomerular de 45 ml/min (CKD-EPI), siendo el de hace 6 meses de 100 ml/min. En el sedimento se identifican leucocitos, siendo negativo para nitritos. ¿De las siguientes, cuál es la causa más probable de su insuficiencia renal?:",
     "opciones": [
       "Glomerulonefritis postinfecciosa.",
       "Nefrotoxicidad por ciprofloxacino.",
@@ -2422,7 +2422,7 @@
     "correcta": 4,
     "reserva": false,
     "asignatura": "Nefrología",
-    "tema": "Función renal y sedimento"
+    "tema": "Trastornos tubulointersticiales"
   },
   {
     "num": 151,
@@ -2438,11 +2438,11 @@
     "correcta": 3,
     "reserva": false,
     "asignatura": "Nefrología",
-    "tema": "Función renal y sedimento"
+    "tema": "Glomerulopatías"
   },
   {
     "num": 152,
-    "enunciado": "Varón de 24 años que presenta microhematuria dismórfica, proteinuria de 3 g/24 h, FGe (CKDEPI) 85 ml/min e hipoacusia neurosensorial. Refiere que su abuela materna precisó diálisis a los 70 años y tanto su madre como su hermana pequeña presentan microhematuria aislada. ¿Cuál de las siguientes enfermedades es más probable?:",
+    "enunciado": "Varón de 24 años que presenta microhematuria dismórfica, proteinuria de 3 g/24 h, FGe (CKD-EPI) 85 ml/min e hipoacusia neurosensorial. Refiere que su abuela materna precisó diálisis a los 70 años y tanto su madre como su hermana pequeña presentan microhematuria aislada. ¿Cuál de las siguientes enfermedades es más probable?:",
     "opciones": [
       "Síndrome de Alport.",
       "Nefropatía IgA.",
@@ -2454,7 +2454,7 @@
     "correcta": 1,
     "reserva": false,
     "asignatura": "Nefrología",
-    "tema": "Diálisis y trasplante"
+    "tema": "Glomerulopatías"
   },
   {
     "num": 153,
@@ -2511,7 +2511,7 @@
       "La laminectomía quirúrgica y la radioterapia, sola o complementaria a la cirugía, consiguen una recuperación neurológica inferior al 20 %.",
       "El tratamiento precoz con corticoides reduce el edema vasogénico y limita la progresión de la lesión medular.",
       "Los síntomas más frecuentes son la paraparesia y la reducción de la sensibilidad distal al segmento medular comprimido.",
-      "La resonancia magnética es la prueba diagnóstica de elección para la confirmación diagnóstica y la identificación del nivel de compresión. - 22 -"
+      "La resonancia magnética es la prueba diagnóstica de elección para la confirmación diagnóstica y la identificación del nivel de compresión."
     ],
     "id": "2022-156",
     "anio": 2022,
@@ -2639,7 +2639,7 @@
       "Iniciar tratamiento con oxibutinina.",
       "Colocar una sonda urinaria.",
       "Retirar el tratamiento con finasterida.",
-      "Iniciar medidas higiénicas miccionales con terapia conductual vesical. - 23 -"
+      "Iniciar medidas higiénicas miccionales con terapia conductual vesical."
     ],
     "id": "2022-164",
     "anio": 2022,
@@ -2677,8 +2677,8 @@
     "anio": 2022,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Nefrología",
-    "tema": "Enfermedad renal crónica"
+    "asignatura": "Geriatría",
+    "tema": "Polifarmacia"
   },
   {
     "num": 167,
@@ -2741,8 +2741,8 @@
     "anio": 2022,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Neurología",
-    "tema": "Cefaleas"
+    "asignatura": "Nefrología",
+    "tema": "Trastornos hidroelectrolíticos"
   },
   {
     "num": 171,
@@ -2751,7 +2751,7 @@
       "Debe solicitarse test de estimulación con ACTH con la sospecha de insuficiencia suprarrenal primaria.",
       "Se trata de un síndrome de resistencia a la ACTH y debe solicitarse consejo genético.",
       "Debe descartarse tumor hipofisario secretor de ACTH.",
-      "Se trata de una secreción ectópica de ACTH y debe buscarse una neoplasia. - 24 -"
+      "Se trata de una secreción ectópica de ACTH y debe buscarse una neoplasia."
     ],
     "id": "2022-171",
     "anio": 2022,
@@ -2773,8 +2773,8 @@
     "anio": 2022,
     "correcta": 4,
     "reserva": false,
-    "asignatura": "Dermatología",
-    "tema": "Dermatosis inflamatorias"
+    "asignatura": "Endocrinología",
+    "tema": "Endocrinología reproductiva"
   },
   {
     "num": 173,
@@ -2863,7 +2863,7 @@
       "Realizar un ECG.",
       "Realizar un enema opaco.",
       "Realizar un ecocardiograma.",
-      "Preguntar por el país de procedencia. - 25 -"
+      "Preguntar por el país de procedencia."
     ],
     "id": "2022-178",
     "anio": 2022,
@@ -2885,8 +2885,8 @@
     "anio": 2022,
     "correcta": 1,
     "reserva": false,
-    "asignatura": "Anatomía",
-    "tema": "Tórax"
+    "asignatura": "Neumología",
+    "tema": "Infecciones respiratorias"
   },
   {
     "num": 180,
@@ -2917,8 +2917,8 @@
     "anio": 2022,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Nefrología",
-    "tema": "Función renal y sedimento"
+    "asignatura": "Reumatología",
+    "tema": "Vasculitis"
   },
   {
     "num": 182,
@@ -2934,7 +2934,7 @@
     "correcta": 4,
     "reserva": false,
     "asignatura": "Reumatología",
-    "tema": "General"
+    "tema": "Lupus y conectivopatías"
   },
   {
     "num": 183,
@@ -2965,7 +2965,7 @@
     "anio": 2022,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Anatomía",
+    "asignatura": "Reumatología",
     "tema": "General"
   },
   {
@@ -2991,7 +2991,7 @@
       "Autonomía.",
       "Beneficencia.",
       "No maleficencia.",
-      "Justicia. - 26 -"
+      "Justicia."
     ],
     "id": "2022-186",
     "anio": 2022,
@@ -3119,7 +3119,7 @@
       "Es de causa multifactorial.",
       "Se observa galope S1- S2 y edemas periférico y pulmonar.",
       "Su presencia empeora notablemente el pronóstico y los síntomas de la insuficiencia cardiaca y dificulta su tratamiento.",
-      "La anemia asociada a la insuficiencia renal puede agravar los síntomas de la insuficiencia cardiaca. - 27 -"
+      "La anemia asociada a la insuficiencia renal puede agravar los síntomas de la insuficiencia cardiaca."
     ],
     "id": "2022-194",
     "anio": 2022,
@@ -3157,8 +3157,8 @@
     "anio": 2022,
     "correcta": 1,
     "reserva": false,
-    "asignatura": "Dermatología",
-    "tema": "Infecciones cutáneas"
+    "asignatura": "Endocrinología",
+    "tema": "Dislipidemias"
   },
   {
     "num": 197,
@@ -3215,7 +3215,7 @@
       "Incrementa la capacidad residual funcional de sistema respiratorio.",
       "Es especialmente eficaz en el paciente con hipotensión y alteraciones del ritmo cardiaco.",
       "Produce un aumento de la presión intratorácica que aumenta la precarga cardiaca.",
-      "Ocasiona un aumento de la presión transmural del ventrículo izquierdo. - 28 -"
+      "Ocasiona un aumento de la presión transmural del ventrículo izquierdo."
     ],
     "id": "2022-200",
     "anio": 2022,
@@ -3301,8 +3301,8 @@
     "anio": 2022,
     "correcta": 2,
     "reserva": true,
-    "asignatura": "Cardiología",
-    "tema": "Hipertensión arterial"
+    "asignatura": "Neurología",
+    "tema": "Enfermedad cerebrovascular"
   },
   {
     "num": 206,
@@ -3317,8 +3317,8 @@
     "anio": 2022,
     "correcta": 3,
     "reserva": true,
-    "asignatura": "Cardiología",
-    "tema": "Pericardio"
+    "asignatura": "Neumología",
+    "tema": "Pleura"
   },
   {
     "num": 207,
@@ -3343,7 +3343,7 @@
       "Hernia discal L2-L3 derecha.",
       "Hernia discal L3-L4 derecha.",
       "Hernia discal L4-L5 derecha.",
-      "Hernia discal L5-S1 derecha. - 29 -"
+      "Hernia discal L5-S1 derecha."
     ],
     "id": "2022-208",
     "anio": 2022,
@@ -3354,7 +3354,7 @@
   },
   {
     "num": 209,
-    "enunciado": "En la endoscopia oral de un paciente con pirosis de larga evolución se aprecia una mucosa rosada ascendente en llamas, sin erosiones ni úlceras. Se toman biopsias esofágicas que demuestran la presencia de epitelio metaplásico, con 34 eosinófilos por campo y sin displasia. El diagnóstico más probable es:",
+    "enunciado": "En la endoscopia oral de un paciente con pirosis de larga evolución se aprecia una mucosa rosada ascendente en llamas, sin erosiones ni úlceras. Se toman biopsias esofágicas que demuestran la presencia de epitelio metaplásico, con 3-4 eosinófilos por campo y sin displasia. El diagnóstico más probable es:",
     "opciones": [
       "Esófago de Barrett.",
       "Esofagitis eosinofílica.",
@@ -3375,7 +3375,7 @@
       "Radiculopatía cervical.",
       "Hemiparesia.",
       "Neuropatía de pares craneales.",
-      "Encefalopatía por hidrocefalia. - 30 - - 31 - - 32 -"
+      "Encefalopatía por hidrocefalia."
     ],
     "id": "2022-210",
     "anio": 2022,

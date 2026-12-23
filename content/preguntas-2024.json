@@ -132,8 +132,8 @@
     "correcta": 3,
     "reserva": false,
     "imagen": "img/2024-img8.webp",
-    "asignatura": "Cardiología",
-    "tema": "Hipertensión arterial"
+    "asignatura": "Neurología",
+    "tema": "Enfermedad cerebrovascular"
   },
   {
     "num": 9,
@@ -166,8 +166,8 @@
     "correcta": 4,
     "reserva": false,
     "imagen": "img/2024-img10.webp",
-    "asignatura": "Oncología",
-    "tema": "Urgencias oncológicas"
+    "asignatura": "Infecciosas",
+    "tema": "Infecciones en inmunodeprimidos"
   },
   {
     "num": 11,
@@ -183,8 +183,8 @@
     "correcta": 4,
     "reserva": false,
     "imagen": "img/2024-img11.webp",
-    "asignatura": "Cardiología",
-    "tema": "Insuficiencia cardíaca"
+    "asignatura": "Vascular",
+    "tema": "Disección aórtica"
   },
   {
     "num": 12,
@@ -286,7 +286,7 @@
     "reserva": false,
     "imagen": "img/2024-img17.webp",
     "asignatura": "Nefrología",
-    "tema": "Función renal y sedimento"
+    "tema": "Hipertensión secundaria"
   },
   {
     "num": 18,
@@ -412,8 +412,8 @@
     "enunciado": "Pregunta asociada a la imagen 25. Mujer de 57 años sin antecedentes de interés que consulta por presentar desde hace 2 meses sensación disneica, que en la última semana se ha hecho de mínimos esfuerzos. No presenta fenómeno de Raynaud, fiebre ni ortopnea. A la exploración física destacan las lesiones cutáneas que se observan en la imagen. No presenta edemas, la auscultación cardíaca es normal y la auscultación respiratoria muestra crepitantes secos en ambas bases pulmonares. La radiografía de tórax muestra un índice cardiotorácico normal y un discreto patrón intersticial basal derecho. En la analítica destaca únicamente una VSG de 75 mm, hemograma normal, AST, ALT, CK, creatinina y ionograma con valores normales. ¿Cuál de las siguientes actitudes diagnósticas es la más apropiada?:",
     "opciones": [
       "Determinar la presencia de anticuerpos anti-PL7, anti-PL12 y anti-Jo1.",
-      "Determinar la presencia de anticuerpos anticentrómero.",
-      "Determinar la presencia de anticuerpos antiMDA5.",
+      "Determinar la presencia de anticuerpos anti-centrómero.",
+      "Determinar la presencia de anticuerpos anti-MDA5.",
       "Solicitar una TC torácica de alta resolución."
     ],
     "id": "2024-025",
@@ -458,7 +458,7 @@
   },
   {
     "num": 28,
-    "enunciado": "Una persona sana sufre una deshidratación tras realizar ejercicio físico intenso a altas temperaturas sin ingerir líquidos. Respecto a la activación del sistema renina-angiotensinaaldosterona en esas condiciones, señale la respuesta INCORRECTA:",
+    "enunciado": "Una persona sana sufre una deshidratación tras realizar ejercicio físico intenso a altas temperaturas sin ingerir líquidos. Respecto a la activación del sistema renina-angiotensina-aldosterona en esas condiciones, señale la respuesta INCORRECTA:",
     "opciones": [
       "Los cambios de presión arterial se acompañan de cambios proporcionales en la filtración glomerular.",
       "Se produce vasoconstricción de las arteriolas eferentes.",
@@ -518,7 +518,7 @@
     "correcta": 4,
     "reserva": false,
     "asignatura": "Fisiología",
-    "tema": "Fisiología del ejercicio"
+    "tema": "Fisiología respiratoria"
   },
   {
     "num": 32,
@@ -604,7 +604,7 @@
     "num": 37,
     "enunciado": "La vacunación utilizando ARN mensajero de la proteína S (Spike) del SARS-CoV-2 va dirigida a la protección de la población frente a la COVID-19. En relación con la respuesta a esta vacuna señale la afirmación INCORRECTA:",
     "opciones": [
-      "La respuesta no requiere la colaboración de los linfocitos T, al ser un antígeno timoindependiente.",
+      "La respuesta no requiere la colaboración de los linfocitos T, al ser un antígeno timo-independiente.",
       "Un elevado porcentaje de pacientes inmunodeprimidos, como aquellos con trasplante de órganos o con inmunodeficiencia, tienen un defecto en la respuesta a esta vacuna.",
       "Es una forma de inmunización activa cuyo resultado se asocia al cambio de isotipo de los anticuerpos.",
       "Induce memoria inmunológica basada en la activación de linfocitos B."
@@ -621,7 +621,7 @@
     "enunciado": "En relación con las enfermedades asociadas al mecanismo de hipersensibilidad tipo II, señale la respuesta INCORRECTA:",
     "opciones": [
       "La presencia de anticuerpos frente al receptor de las hormonas tiroideas T3 y T4 se asocia a la enfermedad de Graves.",
-      "La presencia de autoanticuerpos antidesmogleína se asocia al pénfigo vulgar.",
+      "La presencia de autoanticuerpos anti-desmogleína se asocia al pénfigo vulgar.",
       "La miastenia gravis se asocia a la presencia de anticuerpos frente al receptor de la acetilcolina.",
       "El síndrome de Goodpasture se asocia a la presencia de anticuerpos frente a la membrana basal glomerular renal y pulmonar."
     ],
@@ -950,7 +950,7 @@
     "correcta": 1,
     "reserva": false,
     "asignatura": "Oftalmología",
-    "tema": "Glaucoma"
+    "tema": "Uveítis"
   },
   {
     "num": 59,
@@ -966,7 +966,7 @@
     "correcta": 1,
     "reserva": false,
     "asignatura": "Oftalmología",
-    "tema": "Urgencias oftalmológicas"
+    "tema": "Exploración ocular"
   },
   {
     "num": 60,
@@ -998,7 +998,7 @@
     "correcta": 1,
     "reserva": false,
     "asignatura": "ORL",
-    "tema": "Hipoacusia"
+    "tema": "Vértigo"
   },
   {
     "num": 62,
@@ -1318,7 +1318,7 @@
     "correcta": 3,
     "reserva": false,
     "asignatura": "Pediatría",
-    "tema": "Infecciones pediátricas"
+    "tema": "Nefrología pediátrica"
   },
   {
     "num": 82,
@@ -1525,8 +1525,8 @@
     "anio": 2024,
     "correcta": 2,
     "reserva": false,
-    "asignatura": "Neurología",
-    "tema": "Deterioro cognitivo"
+    "asignatura": "Endocrinología",
+    "tema": "Hipófisis e hipotálamo"
   },
   {
     "num": 95,
@@ -1750,7 +1750,7 @@
     "correcta": 2,
     "reserva": false,
     "asignatura": "Reumatología",
-    "tema": "Artritis reumatoide"
+    "tema": "Lupus y conectivopatías"
   },
   {
     "num": 109,
@@ -1813,8 +1813,8 @@
     "anio": 2024,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Cardiología",
-    "tema": "Cardiopatías congénitas"
+    "asignatura": "Infecciosas",
+    "tema": "Endocarditis"
   },
   {
     "num": 113,
@@ -1855,14 +1855,14 @@
       "Paciente de 82 años con EI por S. mitis sobre prótesis aórtica biológica, con buena evolución clínica, sin dehiscencia valvular, con un pseudoaneurisma de raíz aórtica a la 4º semana de tratamiento antibiótico.",
       "Paciente de 70 años con EI mitral por E. faecalis en el que se evidencia una insuficiencia valvular moderada.",
       "Paciente de 75 años con EI aórtica con regurgitación valvular moderada y sin compromiso hemódinámico, con aislamientos repetidos en hemocultivos de Candida albicans sensible a azoles.",
-      "Paciente de 68 años con EI aórtica por S. aureus con insuficiencia valvular aórtica moderadagrave y episodio de fracaso ventricular izquierdo con insuficiencia cardiaca grado III de la NYHA durante la primera semana de tratamiento antibiótico."
+      "Paciente de 68 años con EI aórtica por S. aureus con insuficiencia valvular aórtica moderada-grave y episodio de fracaso ventricular izquierdo con insuficiencia cardiaca grado III de la NYHA durante la primera semana de tratamiento antibiótico."
     ],
     "id": "2024-115",
     "anio": 2024,
     "correcta": 4,
     "reserva": false,
-    "asignatura": "Cardiología",
-    "tema": "Insuficiencia cardíaca"
+    "asignatura": "Infecciosas",
+    "tema": "Endocarditis"
   },
   {
     "num": 116,
@@ -1894,7 +1894,7 @@
     "correcta": 4,
     "reserva": false,
     "asignatura": "Cardiología",
-    "tema": "Arritmias"
+    "tema": "Insuficiencia cardíaca"
   },
   {
     "num": 118,
@@ -1926,7 +1926,7 @@
     "correcta": 1,
     "reserva": false,
     "asignatura": "Cardiología",
-    "tema": "Miocardiopatías"
+    "tema": "Cardiopatías congénitas"
   },
   {
     "num": 120,
@@ -1942,7 +1942,7 @@
     "correcta": 3,
     "reserva": false,
     "asignatura": "Cardiología",
-    "tema": "Arritmias"
+    "tema": "Pericardio"
   },
   {
     "num": 121,
@@ -1958,7 +1958,7 @@
     "correcta": 1,
     "reserva": false,
     "asignatura": "Neumología",
-    "tema": "EPOC"
+    "tema": "Asma"
   },
   {
     "num": 122,
@@ -2031,7 +2031,7 @@
       "Hipoventilación alveolar.",
       "Trastornos de la difusión alveolocapilar de oxígeno.",
       "Cortocircuito intrapulmonar de derecha a izquierda.",
-      "Desequilibrio en la relación ventilaciónperfusión."
+      "Desequilibrio en la relación ventilación-perfusión."
     ],
     "id": "2024-126",
     "anio": 2024,
@@ -2138,7 +2138,7 @@
   },
   {
     "num": 133,
-    "enunciado": "Hombre de 57 años con cirrosis hepática metabólica que consulta por un cuadro recidivante de confusión y desorientación a pesar del tratamiento con rifaximina y lactulosa. En la angio-CT se aprecia una comunicación portosistémica de gran calibre. La función hepática está alterada con MELD 17p y ChildPugh B8. ¿Cuál de los siguientes tratamientos es más apropiado?:",
+    "enunciado": "Hombre de 57 años con cirrosis hepática metabólica que consulta por un cuadro recidivante de confusión y desorientación a pesar del tratamiento con rifaximina y lactulosa. En la angio-CT se aprecia una comunicación portosistémica de gran calibre. La función hepática está alterada con MELD 17p y Child-Pugh B8. ¿Cuál de los siguientes tratamientos es más apropiado?:",
     "opciones": [
       "Trasplante hepático.",
       "Oclusión de la comunicación portosistémica.",
@@ -2310,7 +2310,7 @@
     "correcta": 1,
     "reserva": false,
     "asignatura": "Nefrología",
-    "tema": "Función renal y sedimento"
+    "tema": "Glomerulopatías"
   },
   {
     "num": 144,
@@ -2326,7 +2326,7 @@
     "correcta": 4,
     "reserva": false,
     "asignatura": "Nefrología",
-    "tema": "Glomerulopatías"
+    "tema": "Trastornos tubulointersticiales"
   },
   {
     "num": 145,
@@ -2438,7 +2438,7 @@
     "correcta": 1,
     "reserva": false,
     "asignatura": "Oncología",
-    "tema": "Cáncer de mama"
+    "tema": "Tumores torácicos"
   },
   {
     "num": 152,
@@ -2454,7 +2454,7 @@
     "correcta": 1,
     "reserva": false,
     "asignatura": "Oncología",
-    "tema": "Cáncer de mama"
+    "tema": "Síndromes paraneoplásicos"
   },
   {
     "num": 153,
@@ -2621,7 +2621,7 @@
     "enunciado": "Señale la respuesta correcta en relación con el tratamiento con yodo radiactivo en los pacientes con cáncer diferenciado de tiroides:",
     "opciones": [
       "Se debe administrar antes de la tiroidectomía para disminuir el tamaño tumoral.",
-      "Administrado con carácter ablativo posttiroidectomía facilita el seguimiento con la determinación de tiroglobulina sérica.",
+      "Administrado con carácter ablativo post-tiroidectomía facilita el seguimiento con la determinación de tiroglobulina sérica.",
       "Está indicado únicamente cuando existen metástasis a distancia.",
       "En pacientes de bajo riesgo o muy bajo riesgo reduce las recurrencias y prolonga la supervivencia."
     ],
@@ -2837,8 +2837,8 @@
     "anio": 2024,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Cardiología",
-    "tema": "Cardiopatía isquémica"
+    "asignatura": "Endocrinología",
+    "tema": "Dislipidemias"
   },
   {
     "num": 177,
@@ -2869,8 +2869,8 @@
     "anio": 2024,
     "correcta": 2,
     "reserva": false,
-    "asignatura": "Cardiología",
-    "tema": "Hipertensión arterial"
+    "asignatura": "Endocrinología",
+    "tema": "Tiroides"
   },
   {
     "num": 179,
@@ -2885,8 +2885,8 @@
     "anio": 2024,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Vascular",
-    "tema": "Isquemia arterial aguda"
+    "asignatura": "Reumatología",
+    "tema": "Vasculitis"
   },
   {
     "num": 180,
@@ -2957,7 +2957,7 @@
     "enunciado": "En cuidados paliativos se intenta usar el menor número de fármacos posible. En algunos casos esto es factible dado que alguno de los medicamentos con indicación para un determinado síntoma tiene además efecto beneficioso para otro. Señale la respuesta INCORRECTA:",
     "opciones": [
       "La buscapina que se usa para disminuir las secreciones bronquiales al final de la vida se emplea también para evitar o disminuir el estreñimiento.",
-      "La morfina que se pauta para el dolor moderadograve tiene un efecto positivo importante para reducir la sensación de disnea.",
+      "La morfina que se pauta para el dolor moderado-grave tiene un efecto positivo importante para reducir la sensación de disnea.",
       "La dexametasona que se emplea como antiinflamatorio se usa también para mejorar el apetito.",
       "El haloperidol que se utiliza para paliar la agitación del delirium puede ser usado como antiemético, aunque en dosis menores."
     ],
@@ -3014,7 +3014,7 @@
     "correcta": 1,
     "reserva": false,
     "asignatura": "Neurología",
-    "tema": "Unión neuromuscular y miopatías"
+    "tema": "Enfermedades desmielinizantes"
   },
   {
     "num": 188,
@@ -3158,7 +3158,7 @@
     "correcta": 2,
     "reserva": false,
     "asignatura": "Oncología",
-    "tema": "Principios del tratamiento oncológico"
+    "tema": "Urgencias oncológicas"
   },
   {
     "num": 197,
@@ -3375,7 +3375,7 @@
       "En el CMD se hará constar que el cadáver pertenece al grupo I, por presentar enfermedad infecciosa que supone un riesgo relevante para la salud pública.",
       "No se puede cumplimentar el CMD por tratarse de muerte sospechosa de criminalidad.",
       "No se puede cumplimentar el CMD por que sólo se dispone de criterios de presunción y no de confirmación, aunque las circunstancias del fallecimiento y la patobiografía sean compatibles.",
-      "Se hará constar la infección por COVID-19 en el apartado de causa fundamental y no en el apartado de causa inmediata. 32 de 34"
+      "Se hará constar la infección por COVID-19 en el apartado de causa fundamental y no en el apartado de causa inmediata."
     ],
     "id": "2024-210",
     "anio": 2024,

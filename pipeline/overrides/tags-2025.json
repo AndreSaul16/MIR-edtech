@@ -1,0 +1,106 @@
+{
+  "13": {
+    "asignatura": "Cardiología",
+    "tema": "Arritmias"
+  },
+  "14": {
+    "asignatura": "Cardiología",
+    "tema": "Pericardio"
+  },
+  "21": {
+    "asignatura": "Hematología",
+    "tema": "Hemólisis"
+  },
+  "35": {
+    "asignatura": "Inmunología",
+    "tema": "Inmunidad innata y adaptativa"
+  },
+  "80": {
+    "asignatura": "Neurología",
+    "tema": "Neuropatías"
+  },
+  "97": {
+    "asignatura": "Cardiología",
+    "tema": "Cardiopatías congénitas"
+  },
+  "98": {
+    "asignatura": "Cardiología",
+    "tema": "General"
+  },
+  "102": {
+    "asignatura": "Infecciosas",
+    "tema": "Endocarditis"
+  },
+  "103": {
+    "asignatura": "Vascular",
+    "tema": "Disección aórtica"
+  },
+  "108": {
+    "asignatura": "Cardiología",
+    "tema": "Valvulopatías"
+  },
+  "109": {
+    "asignatura": "Inmunología",
+    "tema": "Inmunidad innata y adaptativa"
+  },
+  "110": {
+    "asignatura": "Neumología",
+    "tema": "General"
+  },
+  "115": {
+    "asignatura": "Neumología",
+    "tema": "Cáncer de pulmón"
+  },
+  "126": {
+    "asignatura": "Digestivo",
+    "tema": "Vía biliar"
+  },
+  "133": {
+    "asignatura": "Nefrología",
+    "tema": "Glomerulopatías"
+  },
+  "134": {
+    "asignatura": "Nefrología",
+    "tema": "Trastornos tubulointersticiales"
+  },
+  "135": {
+    "asignatura": "Urología",
+    "tema": "Tumores urológicos"
+  },
+  "136": {
+    "asignatura": "Urología",
+    "tema": "Urgencias urológicas"
+  },
+  "140": {
+    "asignatura": "Oncología",
+    "tema": "Urgencias oncológicas"
+  },
+  "167": {
+    "asignatura": "Endocrinología",
+    "tema": "Dislipidemias"
+  },
+  "173": {
+    "asignatura": "Neurología",
+    "tema": "Unión neuromuscular y miopatías"
+  },
+  "182": {
+    "asignatura": "Geriatría",
+    "tema": "Nutrición en mayores"
+  },
+  "189": {
+    "asignatura": "Paliativos",
+    "tema": "Dolor"
+  },
+  "192": {
+    "asignatura": "Infecciosas",
+    "tema": "Infecciones en inmunodeprimidos"
+  },
+  "193": {
+    "asignatura": "Urgencias",
+    "tema": "Politraumatismo"
+  },
+  "195": {
+    "asignatura": "Nefrología",
+    "tema": "Glomerulopatías"
+  }
+}

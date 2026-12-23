@@ -218,7 +218,7 @@
     "reserva": false,
     "imagen_pendiente": true,
     "asignatura": "Cardiología",
-    "tema": "Hipertensión arterial"
+    "tema": "Arritmias"
   },
   {
     "num": 14,
@@ -234,8 +234,8 @@
     "correcta": 4,
     "reserva": false,
     "imagen_pendiente": true,
-    "asignatura": "Neumología",
-    "tema": "Trastornos del sueño"
+    "asignatura": "Cardiología",
+    "tema": "Pericardio"
   },
   {
     "num": 15,
@@ -353,8 +353,8 @@
     "correcta": 2,
     "reserva": false,
     "imagen_pendiente": true,
-    "asignatura": "Nefrología",
-    "tema": "Enfermedad renal crónica"
+    "asignatura": "Hematología",
+    "tema": "Hemólisis"
   },
   {
     "num": 22,
@@ -582,7 +582,7 @@
     "correcta": 2,
     "reserva": false,
     "asignatura": "Inmunología",
-    "tema": "Inmunología del trasplante"
+    "tema": "Inmunidad innata y adaptativa"
   },
   {
     "num": 36,
@@ -591,7 +591,7 @@
       "Pénfigo vulgar – Anticuerpos antidesmogleina 3.",
       "Bloqueo cardíaco congénito – Anticuerpos anti Ro y anti-La.",
       "Miastenia gravis – Anticuerpos anti receptor de la acetilcolina.",
-      "Lupus eritematoso neonatal – Anticuerpos antiSm."
+      "Lupus eritematoso neonatal – Anticuerpos anti-Sm."
     ],
     "id": "2025-036",
     "anio": 2025,
@@ -1302,7 +1302,7 @@
     "correcta": 3,
     "reserva": false,
     "asignatura": "Neurología",
-    "tema": "Unión neuromuscular y miopatías"
+    "tema": "Neuropatías"
   },
   {
     "num": 81,
@@ -1326,7 +1326,7 @@
     "opciones": [
       "Tratamiento analgésico simple con paracetamol diario, los días que tenga dolor.",
       "Tratamiento con triptanes en el momento agudo de la cefalea los días que sea más intensa.",
-      "Tratamiento preventivo de entrada con betabloqueantes tipo propranolol a dosis entre 40160 mg/d entre 3-6 meses.",
+      "Tratamiento preventivo de entrada con betabloqueantes tipo propranolol a dosis entre 40-160 mg/d entre 3-6 meses.",
       "Tratamiento preventivo de entrada con amitriptilina a dosis bajas entre 25-50 mg/d y mantenerlo entre 3 y 6 meses."
     ],
     "id": "2025-082",
@@ -1574,7 +1574,7 @@
     "correcta": 4,
     "reserva": false,
     "asignatura": "Cardiología",
-    "tema": "Arritmias"
+    "tema": "Cardiopatías congénitas"
   },
   {
     "num": 98,
@@ -1590,7 +1590,7 @@
     "correcta": 3,
     "reserva": false,
     "asignatura": "Cardiología",
-    "tema": "Arritmias"
+    "tema": "General"
   },
   {
     "num": 99,
@@ -1653,8 +1653,8 @@
     "anio": 2025,
     "correcta": 4,
     "reserva": false,
-    "asignatura": "Cardiología",
-    "tema": "Insuficiencia cardíaca"
+    "asignatura": "Infecciosas",
+    "tema": "Endocarditis"
   },
   {
     "num": 103,
@@ -1669,8 +1669,8 @@
     "anio": 2025,
     "correcta": 1,
     "reserva": false,
-    "asignatura": "Cardiología",
-    "tema": "Miocardiopatías"
+    "asignatura": "Vascular",
+    "tema": "Disección aórtica"
   },
   {
     "num": 104,
@@ -1750,7 +1750,7 @@
     "correcta": 4,
     "reserva": false,
     "asignatura": "Cardiología",
-    "tema": "Insuficiencia cardíaca"
+    "tema": "Valvulopatías"
   },
   {
     "num": 109,
@@ -1765,8 +1765,8 @@
     "anio": 2025,
     "correcta": 2,
     "reserva": false,
-    "asignatura": "Neumología",
-    "tema": "Tromboembolia pulmonar"
+    "asignatura": "Inmunología",
+    "tema": "Inmunidad innata y adaptativa"
   },
   {
     "num": 110,
@@ -1782,7 +1782,7 @@
     "correcta": 3,
     "reserva": false,
     "asignatura": "Neumología",
-    "tema": "Asma"
+    "tema": "General"
   },
   {
     "num": 111,
@@ -1862,7 +1862,7 @@
     "correcta": 4,
     "reserva": false,
     "asignatura": "Neumología",
-    "tema": "Tromboembolia pulmonar"
+    "tema": "Cáncer de pulmón"
   },
   {
     "num": 116,
@@ -2010,7 +2010,7 @@
   },
   {
     "num": 125,
-    "enunciado": "Mujer de 60 años que tras un esfuerzo refiere la aparición de una tumoración en la zona inguinocrural derecha no reductible y muy dolorosa. Acude a urgencias con un cuadro de vómitos con dolor y distensión abdominal. ¿Cuál es el diagnóstico más probable?",
+    "enunciado": "Mujer de 60 años que tras un esfuerzo refiere la aparición de una tumoración en la zona inguino-crural derecha no reductible y muy dolorosa. Acude a urgencias con un cuadro de vómitos con dolor y distensión abdominal. ¿Cuál es el diagnóstico más probable?",
     "opciones": [
       "Hernia inguinal directa.",
       "Hernia inguinal indirecta.",
@@ -2026,7 +2026,7 @@
   },
   {
     "num": 126,
-    "enunciado": "Hombre de 77 años que acude a urgencias por prurito, ictericia y síndrome tóxico de un mes de evolución. Refiere ingesta de amoxicilinaclavulánico desde hace 10 días por un resfriado. A su llegada se realiza una ecografía que se informa de dilatación de la vía biliar intra y extrahepática con vesícula biliar distendida. ¿Cuál es la sospecha diagnóstica y la actitud a seguir?:",
+    "enunciado": "Hombre de 77 años que acude a urgencias por prurito, ictericia y síndrome tóxico de un mes de evolución. Refiere ingesta de amoxicilina-clavulánico desde hace 10 días por un resfriado. A su llegada se realiza una ecografía que se informa de dilatación de la vía biliar intra y extrahepática con vesícula biliar distendida. ¿Cuál es la sospecha diagnóstica y la actitud a seguir?:",
     "opciones": [
       "Colecistitis aguda e indicación de colecistectomía urgente.",
       "Coledocolitiasis distal y solicitud de colangiorresonancia magnética.",
@@ -2037,8 +2037,8 @@
     "anio": 2025,
     "correcta": 4,
     "reserva": false,
-    "asignatura": "Cirugía General",
-    "tema": "General"
+    "asignatura": "Digestivo",
+    "tema": "Vía biliar"
   },
   {
     "num": 127,
@@ -2063,7 +2063,7 @@
       "La ligadura temprana de la arteria esplénica es crucial para reducir el riesgo de sangrado intraoperatorio y debe realizarse antes de movilizar el bazo en todos los casos.",
       "La preservación del polo inferior del bazo es recomendable en pacientes con PTI para mantener una función inmunológica parcial.",
       "El abordaje lateral izquierdo es la única opción en esplenectomías laparoscópicas y debe emplearse independientemente del tamaño del bazo.",
-      "La vacunación preoperatoria contra neumococo, meningococo y Haemophilus influenzae es esencial para reducir el riesgo de infección postesplenectomía y debe completarse al menos dos semanas antes de la cirugía, siempre que sea posible."
+      "La vacunación preoperatoria contra neumococo, meningococo y Haemophilus influenzae es esencial para reducir el riesgo de infección post-esplenectomía y debe completarse al menos dos semanas antes de la cirugía, siempre que sea posible."
     ],
     "id": "2025-128",
     "anio": 2025,
@@ -2150,7 +2150,7 @@
     "correcta": 2,
     "reserva": false,
     "asignatura": "Nefrología",
-    "tema": "Función renal y sedimento"
+    "tema": "Glomerulopatías"
   },
   {
     "num": 134,
@@ -2166,7 +2166,7 @@
     "correcta": 3,
     "reserva": false,
     "asignatura": "Nefrología",
-    "tema": "Función renal y sedimento"
+    "tema": "Trastornos tubulointersticiales"
   },
   {
     "num": 135,
@@ -2182,7 +2182,7 @@
     "correcta": 2,
     "reserva": false,
     "asignatura": "Urología",
-    "tema": "Litiasis urinaria"
+    "tema": "Tumores urológicos"
   },
   {
     "num": 136,
@@ -2198,7 +2198,7 @@
     "correcta": 3,
     "reserva": false,
     "asignatura": "Urología",
-    "tema": "Infecciones urinarias"
+    "tema": "Urgencias urológicas"
   },
   {
     "num": 137,
@@ -2262,7 +2262,7 @@
     "correcta": 2,
     "reserva": false,
     "asignatura": "Oncología",
-    "tema": "Cáncer de mama"
+    "tema": "Urgencias oncológicas"
   },
   {
     "num": 141,
@@ -2314,7 +2314,7 @@
   },
   {
     "num": 144,
-    "enunciado": "Hombre de 48 años, exfumador hasta el 2.020, con antecedente de nefrectomía parcial izquierda en el 2.020 por carcinoma de células renales, tipo célula clara, grado 2/4, pT1b, que acude por autopalparse una adenopatía laterocervical alta hace 4 meses. En la ecografía de cuello se identifican 2 lesiones nodulares submaxilares y en el TC de cuello se informa de una lesión nodular de partes blandas derecha que corresponde probablemente a una adenopatía sospechosa. Se indica biopsia de la lesión donde se observa una proliferación neoplásica constituida por células con marcada atipia citológica que se disponen con un patrón de crecimiento difuso. El estudio inmunohistoquímico es positivo para CD20, y negativo para CD3, CD30, CD15 y CKAE1-AE3. En estos casos se completa el estudio con CD10, Bcl6 y MUM1 para indicar el fenotipo de la neoplasia. ¿Cuál es el diagnóstico anatomopatológico?:",
+    "enunciado": "Hombre de 48 años, exfumador hasta el 2.020, con antecedente de nefrectomía parcial izquierda en el 2.020 por carcinoma de células renales, tipo célula clara, grado 2/4, pT1b, que acude por autopalparse una adenopatía laterocervical alta hace 4 meses. En la ecografía de cuello se identifican 2 lesiones nodulares submaxilares y en el TC de cuello se informa de una lesión nodular de partes blandas derecha que corresponde probablemente a una adenopatía sospechosa. Se indica biopsia de la lesión donde se observa una proliferación neoplásica constituida por células con marcada atipia citológica que se disponen con un patrón de crecimiento difuso. El estudio inmunohistoquímico es positivo para CD20, y negativo para CD3, CD30, CD15 y CKAE1-AE3. En estos casos se completa el estudio con CD10, Bcl6 y MUM1 para indicar el fenotipo de la neoplasia. ¿Cuál es el diagnóstico anatomo-patológico?:",
     "opciones": [
       "Linfoma Hodgkin variante clásica.",
       "Linfoma B difuso de célula grande.",
@@ -2693,8 +2693,8 @@
     "anio": 2025,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Cardiología",
-    "tema": "Hipertensión arterial"
+    "asignatura": "Endocrinología",
+    "tema": "Dislipidemias"
   },
   {
     "num": 168,
@@ -2789,8 +2789,8 @@
     "anio": 2025,
     "correcta": 1,
     "reserva": false,
-    "asignatura": "Neumología",
-    "tema": "Cáncer de pulmón"
+    "asignatura": "Neurología",
+    "tema": "Unión neuromuscular y miopatías"
   },
   {
     "num": 174,
@@ -2933,8 +2933,8 @@
     "anio": 2025,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Pediatría",
-    "tema": "Nutrición infantil"
+    "asignatura": "Geriatría",
+    "tema": "Nutrición en mayores"
   },
   {
     "num": 183,
@@ -3045,8 +3045,8 @@
     "anio": 2025,
     "correcta": 4,
     "reserva": false,
-    "asignatura": "Nefrología",
-    "tema": "Función renal y sedimento"
+    "asignatura": "Paliativos",
+    "tema": "Dolor"
   },
   {
     "num": 190,
@@ -3093,8 +3093,8 @@
     "anio": 2025,
     "correcta": 1,
     "reserva": false,
-    "asignatura": "Neumología",
-    "tema": "Enfermedad intersticial"
+    "asignatura": "Infecciosas",
+    "tema": "Infecciones en inmunodeprimidos"
   },
   {
     "num": 193,
@@ -3109,8 +3109,8 @@
     "anio": 2025,
     "correcta": 3,
     "reserva": false,
-    "asignatura": "Cardiología",
-    "tema": "Insuficiencia cardíaca"
+    "asignatura": "Urgencias",
+    "tema": "Politraumatismo"
   },
   {
     "num": 194,
@@ -3142,7 +3142,7 @@
     "correcta": 1,
     "reserva": false,
     "asignatura": "Nefrología",
-    "tema": "Función renal y sedimento"
+    "tema": "Glomerulopatías"
   },
   {
     "num": 196,
@@ -3199,7 +3199,7 @@
       "Fototerapia.",
       "Biológico con mecanismo de acción anti-TNF (factor de necrosis tumoral).",
       "Ciclosporina.",
-      "Biológico con mecanismo de acción antiInterleucina 23."
+      "Biológico con mecanismo de acción anti-Interleucina 23."
     ],
     "id": "2025-199",
     "anio": 2025,

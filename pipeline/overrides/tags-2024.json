@@ -1,0 +1,106 @@
+{
+  "8": {
+    "asignatura": "Neurología",
+    "tema": "Enfermedad cerebrovascular"
+  },
+  "10": {
+    "asignatura": "Infecciosas",
+    "tema": "Infecciones en inmunodeprimidos"
+  },
+  "11": {
+    "asignatura": "Vascular",
+    "tema": "Disección aórtica"
+  },
+  "17": {
+    "asignatura": "Nefrología",
+    "tema": "Hipertensión secundaria"
+  },
+  "31": {
+    "asignatura": "Fisiología",
+    "tema": "Fisiología respiratoria"
+  },
+  "58": {
+    "asignatura": "Oftalmología",
+    "tema": "Uveítis"
+  },
+  "59": {
+    "asignatura": "Oftalmología",
+    "tema": "Exploración ocular"
+  },
+  "61": {
+    "asignatura": "ORL",
+    "tema": "Vértigo"
+  },
+  "81": {
+    "asignatura": "Pediatría",
+    "tema": "Nefrología pediátrica"
+  },
+  "94": {
+    "asignatura": "Endocrinología",
+    "tema": "Hipófisis e hipotálamo"
+  },
+  "108": {
+    "asignatura": "Reumatología",
+    "tema": "Lupus y conectivopatías"
+  },
+  "112": {
+    "asignatura": "Infecciosas",
+    "tema": "Endocarditis"
+  },
+  "115": {
+    "asignatura": "Infecciosas",
+    "tema": "Endocarditis"
+  },
+  "117": {
+    "asignatura": "Cardiología",
+    "tema": "Insuficiencia cardíaca"
+  },
+  "119": {
+    "asignatura": "Cardiología",
+    "tema": "Cardiopatías congénitas"
+  },
+  "120": {
+    "asignatura": "Cardiología",
+    "tema": "Pericardio"
+  },
+  "121": {
+    "asignatura": "Neumología",
+    "tema": "Asma"
+  },
+  "143": {
+    "asignatura": "Nefrología",
+    "tema": "Glomerulopatías"
+  },
+  "144": {
+    "asignatura": "Nefrología",
+    "tema": "Trastornos tubulointersticiales"
+  },
+  "151": {
+    "asignatura": "Oncología",
+    "tema": "Tumores torácicos"
+  },
+  "152": {
+    "asignatura": "Oncología",
+    "tema": "Síndromes paraneoplásicos"
+  },
+  "176": {
+    "asignatura": "Endocrinología",
+    "tema": "Dislipidemias"
+  },
+  "178": {
+    "asignatura": "Endocrinología",
+    "tema": "Tiroides"
+  },
+  "179": {
+    "asignatura": "Reumatología",
+    "tema": "Vasculitis"
+  },
+  "187": {
+    "asignatura": "Neurología",
+    "tema": "Enfermedades desmielinizantes"
+  },
+  "196": {
+    "asignatura": "Oncología",
+    "tema": "Urgencias oncológicas"
+  }
+}

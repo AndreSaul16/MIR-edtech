@@ -81,3 +81,34 @@ def test_image_panels_plural_and_wrapped_labels():
     assert image_refs("IMA- GEN 24") == [24]
     assert image_refs("Imágenes 1 y 2") == [1, 2]
     assert clean_text("radio-\ngrafía (IMA-\nGEN 10a)") == "radiografía (IMAGEN 10a)"
+
+
+def test_loose_folios_do_not_leak_into_the_last_option():
+    from pipeline.extract import clean_text
+    # 2022 numera las páginas «- 8 -»; las tres últimas, casi en blanco, dejan varios seguidos.
+    assert clean_text("Atropina. \n\n \n- 8 - \n") == "Atropina."
+    assert clean_text("Hidrocefalia. \n\n- 30 - \n\f\n \n- 31 - \n\f\n- 32 - \n") == "Hidrocefalia."
+    # 2024 lleva además un segundo folio en la última página.
+    assert clean_text("Causa inmediata. \n \n(--MEDICINA-0--34/36)\n32 de 34\n") == "Causa inmediata."
+    # Dentro de una frase no son folios.
+    assert clean_text("Mejoraron 32 de 34\npacientes; pH 7,2 - 7 - 8") == "Mejoraron 32 de 34 pacientes; pH 7,2 - 7 - 8"
+    parsed = parse_segment(53, "Texto\n1. A\n2. B\n3. C\n4. Atropina. \n \n- 8 - \n")
+    assert parsed["opciones"][3] == "Atropina."
+
+
+def test_line_end_hyphen_is_kept_only_when_it_belongs_to_the_word():
+    from pipeline.extract import clean_text
+    # Perderlo en un rango cambia el dato clínico: «2-3 veces» pasaba a «23 veces».
+    assert clean_text("ocurren 2-\n3 veces") == "ocurren 2-3 veces"
+    assert clean_text("(N: 0-\n0,5), 140-\n180 mg/dL") == "(N: 0-0,5), 140-180 mg/dL"
+    assert clean_text("anti-\nTNF y anti-\nIL12/23, HLA-\nB27") == "anti-TNF y anti-IL12/23, HLA-B27"
+    assert clean_text("(CKD-\nEPI), BI-\nRADS 4A, Child-\nPugh") == "(CKD-EPI), BI-RADS 4A, Child-Pugh"
+    assert clean_text("alanina-\naminotransferasa") == "alanina-aminotransferasa"
+    # Separación silábica normal, también en mayúsculas o con guion blando.
+    assert clean_text("INCO-\nRRECTA, (LA-\nBA), IMA-\nGEN 3") == "INCORRECTA, (LABA), IMAGEN 3"
+    assert clean_text("cardio-\ngrama y diag\u00ad\nnóstico") == "cardiograma y diagnóstico"
+
+
+def test_typographic_ligatures_are_expanded():
+    from pipeline.extract import clean_text
+    assert clean_text("di\ufb00erentiation-\nassociated") == "differentiation-associated"

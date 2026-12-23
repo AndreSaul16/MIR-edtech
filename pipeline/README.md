@@ -107,6 +107,9 @@ inválidas se rechazan aunque ambas palabras existan por separado.
 
 Correcciones manuales opcionales: `work/YYYY/tags.json`, un objeto por número de pregunta:
 `{"1": {"asignatura": "Cardiología", "tema": "Arritmias"}}` y `tag.py YYYY --no-llm`.
+Las que deban sobrevivir a una regeneración van con ese mismo formato en `overrides/tags-YYYY.json`,
+que sí está versionado. Pueden contradecir un bloque de `blocks.json` (son rangos inferidos), pero no
+la taxonomía. Si una pregunta está en los dos sitios, manda `work/YYYY/tags.json`.
 `--no-llm` usa las correcciones o el clasificador local, sin cargar cachés LLM. Tras clasificar se escribe una muestra
 reproducible de 20 preguntas por año en `work/YYYY/revisar.md` (semilla = año).
 La bibliografía puede incorporarse como `work/YYYY/bibliografia.json`, objeto por número.

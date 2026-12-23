@@ -1,0 +1,170 @@
+{
+  "3": {
+    "asignatura": "Digestivo",
+    "tema": "Páncreas"
+  },
+  "20": {
+    "asignatura": "Infecciosas",
+    "tema": "Endocarditis"
+  },
+  "22": {
+    "asignatura": "Cardiología",
+    "tema": "Cardiopatía isquémica"
+  },
+  "29": {
+    "asignatura": "Fisiología",
+    "tema": "Fisiología renal"
+  },
+  "31": {
+    "asignatura": "Fisiología",
+    "tema": "Fisiología respiratoria"
+  },
+  "39": {
+    "asignatura": "Alergología",
+    "tema": "Alergia alimentaria"
+  },
+  "42": {
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "General"
+  },
+  "48": {
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "Diseños epidemiológicos"
+  },
+  "65": {
+    "asignatura": "Oftalmología",
+    "tema": "Retina"
+  },
+  "66": {
+    "asignatura": "ORL",
+    "tema": "Vértigo"
+  },
+  "80": {
+    "asignatura": "Pediatría",
+    "tema": "Neumología pediátrica"
+  },
+  "82": {
+    "asignatura": "Pediatría",
+    "tema": "Neonatología"
+  },
+  "90": {
+    "asignatura": "Cardiología",
+    "tema": "Cardiopatías congénitas"
+  },
+  "97": {
+    "asignatura": "Psiquiatría",
+    "tema": "Trastornos del ánimo"
+  },
+  "100": {
+    "asignatura": "Neurología",
+    "tema": "Enfermedad cerebrovascular"
+  },
+  "104": {
+    "asignatura": "Neurología",
+    "tema": "Neuropatías"
+  },
+  "106": {
+    "asignatura": "Urgencias",
+    "tema": "Urgencias neurológicas"
+  },
+  "107": {
+    "asignatura": "Neurología",
+    "tema": "Enfermedad cerebrovascular"
+  },
+  "108": {
+    "asignatura": "Urgencias",
+    "tema": "Urgencias neurológicas"
+  },
+  "116": {
+    "asignatura": "Traumatología",
+    "tema": "Fracturas y luxaciones"
+  },
+  "119": {
+    "asignatura": "Traumatología",
+    "tema": "Columna vertebral"
+  },
+  "130": {
+    "asignatura": "Vascular",
+    "tema": "Isquemia arterial aguda"
+  },
+  "131": {
+    "asignatura": "Neumología",
+    "tema": "Pleura"
+  },
+  "135": {
+    "asignatura": "Neumología",
+    "tema": "Enfermedad intersticial"
+  },
+  "136": {
+    "asignatura": "Neumología",
+    "tema": "Pleura"
+  },
+  "138": {
+    "asignatura": "Digestivo",
+    "tema": "Esófago"
+  },
+  "142": {
+    "asignatura": "Endocrinología",
+    "tema": "Tiroides"
+  },
+  "146": {
+    "asignatura": "Endocrinología",
+    "tema": "Neoplasias endocrinas"
+  },
+  "149": {
+    "asignatura": "Nefrología",
+    "tema": "Enfermedad renal crónica"
+  },
+  "150": {
+    "asignatura": "Nefrología",
+    "tema": "Trastornos tubulointersticiales"
+  },
+  "151": {
+    "asignatura": "Nefrología",
+    "tema": "Glomerulopatías"
+  },
+  "152": {
+    "asignatura": "Nefrología",
+    "tema": "Glomerulopatías"
+  },
+  "166": {
+    "asignatura": "Geriatría",
+    "tema": "Polifarmacia"
+  },
+  "170": {
+    "asignatura": "Nefrología",
+    "tema": "Trastornos hidroelectrolíticos"
+  },
+  "172": {
+    "asignatura": "Endocrinología",
+    "tema": "Endocrinología reproductiva"
+  },
+  "179": {
+    "asignatura": "Neumología",
+    "tema": "Infecciones respiratorias"
+  },
+  "181": {
+    "asignatura": "Reumatología",
+    "tema": "Vasculitis"
+  },
+  "182": {
+    "asignatura": "Reumatología",
+    "tema": "Lupus y conectivopatías"
+  },
+  "184": {
+    "asignatura": "Reumatología",
+    "tema": "General"
+  },
+  "196": {
+    "asignatura": "Endocrinología",
+    "tema": "Dislipidemias"
+  },
+  "205": {
+    "asignatura": "Neurología",
+    "tema": "Enfermedad cerebrovascular"
+  },
+  "206": {
+    "asignatura": "Neumología",
+    "tema": "Pleura"
+  }
+}

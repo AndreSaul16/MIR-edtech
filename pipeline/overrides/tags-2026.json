@@ -1,0 +1,82 @@
+{
+  "3": {
+    "asignatura": "Vascular",
+    "tema": "Isquemia mesentérica"
+  },
+  "28": {
+    "asignatura": "Gestión",
+    "tema": "Seguridad del paciente"
+  },
+  "45": {
+    "asignatura": "Pediatría",
+    "tema": "Nefrología pediátrica"
+  },
+  "69": {
+    "asignatura": "Farmacología",
+    "tema": "Farmacocinética"
+  },
+  "70": {
+    "asignatura": "Fisiología",
+    "tema": "Neurofisiología"
+  },
+  "81": {
+    "asignatura": "ORL",
+    "tema": "Glándulas salivales"
+  },
+  "84": {
+    "asignatura": "Urología",
+    "tema": "Tumores urológicos"
+  },
+  "136": {
+    "asignatura": "Reumatología",
+    "tema": "General"
+  },
+  "137": {
+    "asignatura": "Nefrología",
+    "tema": "Daño renal agudo"
+  },
+  "142": {
+    "asignatura": "Endocrinología",
+    "tema": "Tiroides"
+  },
+  "143": {
+    "asignatura": "Hematología",
+    "tema": "Hemólisis"
+  },
+  "156": {
+    "asignatura": "Neumología",
+    "tema": "General"
+  },
+  "159": {
+    "asignatura": "Neumología",
+    "tema": "General"
+  },
+  "164": {
+    "asignatura": "Neurología",
+    "tema": "Enfermedades desmielinizantes"
+  },
+  "174": {
+    "asignatura": "Inmunología",
+    "tema": "Inmunodeficiencias"
+  },
+  "179": {
+    "asignatura": "Reumatología",
+    "tema": "Espondiloartritis"
+  },
+  "183": {
+    "asignatura": "Reumatología",
+    "tema": "Espondiloartritis"
+  },
+  "195": {
+    "asignatura": "Nefrología",
+    "tema": "Daño renal agudo"
+  },
+  "204": {
+    "asignatura": "Oftalmología",
+    "tema": "Uveítis"
+  },
+  "210": {
+    "asignatura": "Neurología",
+    "tema": "General"
+  }
+}

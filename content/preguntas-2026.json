@@ -50,8 +50,8 @@
     "reserva": false,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: Tratado de Cirugía Sabiston. Fundamentos Biológicos de la Práctica Quirúrgica Moderna\nAutor/a: M. Towsend; RD. Beauchamp; BM. Evers; K. Mattox.\nEditorial: Elsevier.\nAño edición: 2022\nPáginas referenciadas: 1358\n\nTítulo: Cirugía Colorectal. Guía nº 3 Asociación Española de Cirujanos. 2ª Ed.\nAutor/a: Hector Ortiz Hurtado\nEditorial: Arán\nAño edición: 2018",
     "imagen": "img/2026-img3.webp",
-    "asignatura": "Cardiología",
-    "tema": "Arritmias"
+    "asignatura": "Vascular",
+    "tema": "Isquemia mesentérica"
   },
   {
     "num": 4,
@@ -273,7 +273,7 @@
     "num": 16,
     "enunciado": "Mujer de 63 años de edad con diagnóstico de cáncer de endometrio estadio I. Ha sido intervenida mediante histerectomía radical más linfadenectomía pélvica y para-aórtica, finalizando con radioterapia. En la exploración física se objetiva un signo de Stemmer positivo. Tras visualizar la imagen (IMAGEN 16), ¿cuál de estas opciones considera que es la correcta?:",
     "opciones": [
-      "La paciente presenta una linfangitis, que se tratará mediante pauta de amoxicilinaclavulánico durante 10 días.",
+      "La paciente presenta una linfangitis, que se tratará mediante pauta de amoxicilina-clavulánico durante 10 días.",
       "La paciente tiene un lipedema, que se tratará con actividad física de bajo impacto con el objetivo de mejorar la circulación.",
       "La paciente presenta un linfedema, que se tratará mediante prenda de presoterapia a medida y drenaje linfático manual.",
       "La paciente presenta una sospecha de trombosis venosa profunda en la extremidad, por lo que solicitaremos un estudio de imagen con doppler vascular para confirmar el diagnóstico."
@@ -497,8 +497,8 @@
     "correcta": 4,
     "reserva": false,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: World Health Organization. Conceptual Framework for the International Classification for Patient Safety. Versión 1.1. Final Technical Report\nAutor/a: World Health Organization\nEditorial: World Health Organization\nAño edición: 2009\nPáginas referenciadas: 143\n\nTítulo: La medicina preventiva y la salud pública en la práctica clínica\nAutor/a: Directores: Jesús María Aranaz Andrés, Jorge de Vicente Guijarro. Autores: Yolanda Agra Varela...[et al.]\nEditorial: Fundación MAPFRE\nTomo: 2\nAño edición: 2024\nPáginas referenciadas: 1521-1522",
-    "asignatura": "Neurología",
-    "tema": "Coma y muerte encefálica"
+    "asignatura": "Gestión",
+    "tema": "Seguridad del paciente"
   },
   {
     "num": 29,
@@ -787,7 +787,7 @@
     "reserva": false,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: Nelson. Tratado de Pediatría. 22 Ed\nAutor/a: Kliegman RM, St. Geme III JW, Blum NJ, Tasker RC et al eds.\nEditorial: Elsevier\nAño edición: 2025\nPáginas referenciadas: 3196-3204 (capítulo 560)\n\nTítulo: Protocolo de Microangiopatía Trombótica. Síndrome Hemolítico Urémico. Protocolos diagnósticos y terapéuticos en Pediatría\nAutor/a: Amelia Martínez de Azagra Garde, Mª Isabel Iglesias Bouzas\nEditorial: Sociedad Española de Cuidados Intensivos.\nAño edición: 2020\nPáginas referenciadas: [Consultado 31/10/2025]. Disponible en:",
     "asignatura": "Pediatría",
-    "tema": "Cardiología pediátrica"
+    "tema": "Nefrología pediátrica"
   },
   {
     "num": 46,
@@ -893,7 +893,7 @@
   },
   {
     "num": 52,
-    "enunciado": "Una mujer de 40 años se detectó un nódulo mamario y es remitida tras el estudio de imagen (mamografía y ecografía), calificando el informe hallazgo como nódulo BIRADS 4A. ¿Cuál sería la actitud más correcta?:",
+    "enunciado": "Una mujer de 40 años se detectó un nódulo mamario y es remitida tras el estudio de imagen (mamografía y ecografía), calificando el informe hallazgo como nódulo BI-RADS 4A. ¿Cuál sería la actitud más correcta?:",
     "opciones": [
       "Realizar la exéresis del nódulo mamario.",
       "Realizar pruebas de imagen cada 6 meses para comprobar si existe crecimiento y en ese caso ampliar el estudio con biopsia.",
@@ -1194,8 +1194,8 @@
     "correcta": 2,
     "reserva": false,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: Goodman & Gilman: Las Bases Farmacológicas de la Terapéutica.\nAutor/a: L.L. Brunton, R.H. Dandan, B.C. Knollmann\nEditorial: Ed. McGraw-Hill Interamericana, Nueva York.\nAño edición: 2019. 13ª ed. (español)\nPáginas referenciadas: Capítulo 4\n\nTítulo: Guyton y Hall. Tratado de Fisiología Médica.\nAutor/a: JE Hall, ME Hall\nEditorial: Elsevier.\nAño edición: 2021. 14.ª edición.\nPáginas referenciadas: Capítulos 31 y 28",
-    "asignatura": "Nefrología",
-    "tema": "Equilibrio ácido-base"
+    "asignatura": "Farmacología",
+    "tema": "Farmacocinética"
   },
   {
     "num": 70,
@@ -1211,8 +1211,8 @@
     "correcta": 2,
     "reserva": false,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: Ganong: fisiología médica\nAutor/a: KE Barret, SM Barman, S Boitano, HL Brooks\nEditorial: McGraw-Hill Lange\nAño edición: 2013, 24ª ed.\nPáginas referenciadas: Capítulo 6",
-    "asignatura": "Neurología",
-    "tema": "Unión neuromuscular y miopatías"
+    "asignatura": "Fisiología",
+    "tema": "Neurofisiología"
   },
   {
     "num": 71,
@@ -1398,8 +1398,8 @@
     "correcta": 3,
     "reserva": false,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: Tratado de Cirugía Sabiston. Fundamentos Biológicos de la Práctica Quirúrgica Moderna\nAutor/a: M. Towsend; RD. Beauchamp; BM. Evers; K. Mattox.\nEditorial: Elsevier.\nAño edición: 2022\nPáginas referenciadas: 791\n\nTítulo: Protocolos de la Sociedad Española de Cirugía Oral y Maxilofacial.\nAutor/a: Juan Rey Biel\nTomo: Capítulo 50: Tumores glándula parótida\nPáginas referenciadas: 693 - 708",
-    "asignatura": "Urología",
-    "tema": "Tumores urológicos"
+    "asignatura": "ORL",
+    "tema": "Glándulas salivales"
   },
   {
     "num": 82,
@@ -1450,7 +1450,7 @@
     "reserva": false,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: Tratado de Cirugía Sabiston. Fundamentos Biológicos de la Práctica Quirúrgica Moderna\nAutor/a: M. Towsend; RD. Beauchamp; BM. Evers; K. Mattox.\nEditorial: Elsevier.\nAño edición: 2022\nPáginas referenciadas: 2090\n\nTítulo: Renal mass and Localized Renal Cancer\nAutor/a: Americam Urological Assotiation\nAño edición: 2020",
     "asignatura": "Urología",
-    "tema": "Escroto y testículo"
+    "tema": "Tumores urológicos"
   },
   {
     "num": 85,
@@ -2334,7 +2334,7 @@
     "reserva": false,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: Farreras-Rozman. Medicina Interna, XX edición.\nAutor/a: MC Cid, J Hernández (Vasculitis de vaso grande).\nEditorial: Elsevier\nAño edición: 2024\nPáginas referenciadas: 1115-1118.",
     "asignatura": "Reumatología",
-    "tema": "Artritis reumatoide"
+    "tema": "General"
   },
   {
     "num": 137,
@@ -2350,8 +2350,8 @@
     "correcta": 4,
     "reserva": false,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: Introducción a la Medicina Clínica, fisiopatología y semiología, 5ª edición.\nAutor/a: FJ Laso.\nEditorial: Elsevier\nAño edición: 2025\nPáginas referenciadas: Capítulo 33. Insuficiencia renal.",
-    "asignatura": "Vascular",
-    "tema": "Isquemia arterial aguda"
+    "asignatura": "Nefrología",
+    "tema": "Daño renal agudo"
   },
   {
     "num": 138,
@@ -2389,10 +2389,10 @@
   },
   {
     "num": 140,
-    "enunciado": "Varón de 55 años que tuvo un síndrome coronario agudo hace un año. Acude a consulta de su médico de atención primaria para hacer una revisión, encontrándose asintomático. Su presión arterial es de 135/85 mmHg, sus niveles de colesterolLDL son de 100 mg/dL. En relación con la prevención secundaria de la cardiopatía isquémica, ¿es necesario hacer algún ajuste terapéutico?:",
+    "enunciado": "Varón de 55 años que tuvo un síndrome coronario agudo hace un año. Acude a consulta de su médico de atención primaria para hacer una revisión, encontrándose asintomático. Su presión arterial es de 135/85 mmHg, sus niveles de colesterol-LDL son de 100 mg/dL. En relación con la prevención secundaria de la cardiopatía isquémica, ¿es necesario hacer algún ajuste terapéutico?:",
     "opciones": [
       "Hay que optimizar el tratamiento antihipertensivo porque los niveles de presión arterial están por encima de los niveles objetivo.",
-      "Hay que optimizar el tratamiento hipolipemiante porque los niveles de colesterolLDL están por encima de los niveles objetivo.",
+      "Hay que optimizar el tratamiento hipolipemiante porque los niveles de colesterol-LDL están por encima de los niveles objetivo.",
       "Tanto los niveles de presión arterial como los niveles de colesterol-LDL se encuentran dentro del rango objetivo.",
       "Hay que optimizar el tratamiento de la presión arterial y el tratamiento hipolipemiante."
     ],
@@ -2406,7 +2406,7 @@
   },
   {
     "num": 141,
-    "enunciado": "Acude al servicio de urgencias una mujer de 67 años con astenia, náuseas y cefalea. Tiene antecedentes de hipertensión arterial actualmente en tratamiento con enalaprilhidroclorotiazida (20/12.5mg) y diabetes mellitus tipo 2 en tratamiento con metformina. Su tensión arterial es de 138/88 mmHg y su frecuencia cardíaca 80 latidos por minuto. La exploración física es normal, se encuentra bien hidratada y no tiene edemas. En la analítica realizada en urgencias encontramos: sodio 122 mEq/L, potasio: 4.3mEq/L, creatinina 0.8mg/dL. La osmolalidad plasmática es 257mOsm/kg y el sodio urinario 45 mEq/L. Hace un mes estuvo en la consulta de su médico de familia, quien le cambió el tratamiento antihipertensivo y le hizo una analítica general que fue normal. ¿Cuál es su diagnóstico?:",
+    "enunciado": "Acude al servicio de urgencias una mujer de 67 años con astenia, náuseas y cefalea. Tiene antecedentes de hipertensión arterial actualmente en tratamiento con enalapril-hidroclorotiazida (20/12.5mg) y diabetes mellitus tipo 2 en tratamiento con metformina. Su tensión arterial es de 138/88 mmHg y su frecuencia cardíaca 80 latidos por minuto. La exploración física es normal, se encuentra bien hidratada y no tiene edemas. En la analítica realizada en urgencias encontramos: sodio 122 mEq/L, potasio: 4.3mEq/L, creatinina 0.8mg/dL. La osmolalidad plasmática es 257mOsm/kg y el sodio urinario 45 mEq/L. Hace un mes estuvo en la consulta de su médico de familia, quien le cambió el tratamiento antihipertensivo y le hizo una analítica general que fue normal. ¿Cuál es su diagnóstico?:",
     "opciones": [
       "Hiponatremia inducida por tiazidas.",
       "Insuficiencia suprarrenal.",
@@ -2435,8 +2435,8 @@
     "correcta": null,
     "reserva": false,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: HARRISON´S PRINCIPLES OF INTERNAL MEDICINE\nAutor/a: MULTIAUTOR\nEditorial: MCGRAW HILL\nTomo: 2\nPáginas referenciadas: Hyperthyroidism and other causes of thyrotoxicosis pag: 2938-2946",
-    "asignatura": "Cardiología",
-    "tema": "Insuficiencia cardíaca"
+    "asignatura": "Endocrinología",
+    "tema": "Tiroides"
   },
   {
     "num": 143,
@@ -2452,8 +2452,8 @@
     "correcta": 1,
     "reserva": false,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: HARRISONS´S PRINCIPLES OF INTERNAL MEDICINE\nAutor/a: MULTIAUTOR\nEditorial: MCGRAW HILL\nTomo: 1\nAño edición: 2022\nPáginas referenciadas: Paroxismal nocturnal hemoglobinuria pag 788 - 790",
-    "asignatura": "Vascular",
-    "tema": "Trombosis venosa"
+    "asignatura": "Hematología",
+    "tema": "Hemólisis"
   },
   {
     "num": 144,
@@ -2593,7 +2593,7 @@
   },
   {
     "num": 152,
-    "enunciado": "Paciente con pancreatitis aguda grave por litiasis biliar, necrosis extensa estéril del cuerpo y cola. A las 3 semanas, fiebre, dolor persistente, PCR elevada. En el TAC de abdomen con contraste se observa una colección encapsulada con niveles líquidoaire y necrosis pancreática. ¿Cuál es la conducta MÁS adecuada?:",
+    "enunciado": "Paciente con pancreatitis aguda grave por litiasis biliar, necrosis extensa estéril del cuerpo y cola. A las 3 semanas, fiebre, dolor persistente, PCR elevada. En el TAC de abdomen con contraste se observa una colección encapsulada con niveles líquido-aire y necrosis pancreática. ¿Cuál es la conducta MÁS adecuada?:",
     "opciones": [
       "Laparotomía urgente con necrosectomía abierta.",
       "Mantener tratamiento conservador, la presencia de gas no sugiere infección.",
@@ -2614,7 +2614,7 @@
     "opciones": [
       "El paciente debe hacerse colonoscopias cada 10 años desde los 50 años.",
       "El paciente debe hacerse colonoscopias cada 5 años desde los 40 años o 10 años antes del caso más joven.",
-      "El paciente debe hacerse colonoscopias cada 1-2 años desde los 20-25 años o 25 años antes del caso más joven en la familia.",
+      "El paciente debe hacerse colonoscopias cada 1-2 años desde los 20-25 años o 2-5 años antes del caso más joven en la familia.",
       "El paciente debe hacerse colonoscopias solo si test de sangre oculta en heces es positivo."
     ],
     "id": "2026-153",
@@ -2674,7 +2674,7 @@
     "reserva": false,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: Definition, classification and diagnosis of pulmonary hypertension\nAutor/a: Gabor Kovacs, et al.\nEditorial: Eur Respir J.\nTomo: 64(4)\nAño edición: 2024\nPáginas referenciadas: 2401324.",
     "asignatura": "Neumología",
-    "tema": "Tromboembolia pulmonar"
+    "tema": "General"
   },
   {
     "num": 157,
@@ -2725,7 +2725,7 @@
     "reserva": false,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: HARRISON´S PRINCIPLES OF INTERNAL MEDICINE\nAutor/a: MULTIAUTOR\nEditorial: MCGRAW HILL\nTomo: 2\nAño edición: 2022\nPáginas referenciadas: Pulmonary hypertension pag 2221-2229",
     "asignatura": "Neumología",
-    "tema": "Tromboembolia pulmonar"
+    "tema": "General"
   },
   {
     "num": 160,
@@ -2810,7 +2810,7 @@
     "reserva": false,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: Harrison. Principios de Medicina Interna, 22e. CAPÍTULO 455: Esclerosis múltiple Autores: Bruce A. C. Cree; Stephen L. Hause\nEditorial: McGraw Hill\nTomo: Acceso digital (Access Medicina)\nAño edición: 2025\nPáginas referenciadas: 14-15\n\nTítulo: Título: Adams y Victor. Principios de Neurología, 12e. CAPÍTULO 35: Esclerosis múltiple y otras enfermedades neuroinmunitarias Autores: M. Alberte-Woodward, J. Naveiro Soneira y J.M.O. Prieto Gonzalez\nEditorial: McGraw Hill\nTomo: Acceso digital (Access Medicina)\nAño edición: 2023\nPáginas referenciadas: 15-16",
     "asignatura": "Neurología",
-    "tema": "General"
+    "tema": "Enfermedades desmielinizantes"
   },
   {
     "num": 165,
@@ -2979,8 +2979,8 @@
     "correcta": 3,
     "reserva": false,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: Inmunodeficiencias primarias humorales en Fariñas Guerrero F. Ed.\nAutor/a: Conejo Fernández AJ, Neth O.\nEditorial: Amazing Books\nAño edición: 2021\nPáginas referenciadas: 150-153\n\nTítulo: Diagnóstico y monitorización inmunológica de las inmunodeficiencias primarias y secundarias\nAutor/a: López-Granados E, Regueiro González-Barros JR, Rodríguez Pena R (eds).\nEditorial: Elsevier\nAño edición: 2018",
-    "asignatura": "Pediatría",
-    "tema": "Infecciones pediátricas"
+    "asignatura": "Inmunología",
+    "tema": "Inmunodeficiencias"
   },
   {
     "num": 175,
@@ -3053,10 +3053,10 @@
     "num": 179,
     "enunciado": "Hombre de 60 años con antecedentes personales de fumador de 30 paq/año, hipertensión arterial, dislipemia, hígado graso. Tratamiento con enalapril, simvastatina y 100 mg de ácido acetilsalicílico por ictus hace 5 años. Tiene una artritis psoriásica a tratamiento con metotrexato a dosis de 25 mg/semana a pesar de lo cual presenta mal control de la actividad y precisa cambio de tratamiento. ¿Cuál considera que NO es la mejor opción de tratamiento?:",
     "opciones": [
-      "Biológico con mecanismo de acción antiTNF (Factor de Necrosis Tumoral).",
+      "Biológico con mecanismo de acción anti-TNF (Factor de Necrosis Tumoral).",
       "Sintético con diana específica inhibidor de JAK.",
-      "Biológico con mecanismo de acción antiIL17.",
-      "Biológico con mecanismo de acción antiIL12/23."
+      "Biológico con mecanismo de acción anti-IL17.",
+      "Biológico con mecanismo de acción anti-IL12/23."
     ],
     "id": "2026-179",
     "anio": 2026,
@@ -3064,7 +3064,7 @@
     "reserva": false,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: Expert consensus statement on the treatment of immune-mediated inflammatory diseases with Janus kinase inhibitors: 2024 update\nAutor/a: Peter Nash1, Andreas Kerschbaumer2, Victoria Konzett2,\nEditorial: Ann RheumDis 84 (2025) 664−679\nAño edición: https://doi.org/10.1016/j.ard.2025.01.032\nPáginas referenciadas: 664-679\n\nTítulo: Tratado de enfermedades reumáticas. FAME sintéticos dirigidos. Inhibidores JAK\nAutor/a: José Luis Pablos\nEditorial: panamericana\nAño edición: 2023\nPáginas referenciadas: 327-331",
     "asignatura": "Reumatología",
-    "tema": "Artritis infecciosa"
+    "tema": "Espondiloartritis"
   },
   {
     "num": 180,
@@ -3119,7 +3119,7 @@
   },
   {
     "num": 183,
-    "enunciado": "Una mujer de 50 años acude a consulta por dolor lumbar inflamatorio. La exploración denota limitación de la movilidad lumbar y tumefacción global del segundo y tercero dedo de pie derecho y cuarto dedo de pie izquierdo. No tiene lesiones cutáneas. La analítica demuestra elevación de reactantes de fase aguda. El Factor reumatoide (FR) y los anticuerpos contra péptido cíclico citrulinado (ACPA) son negativos. Los anticuerpos antinucleares (ANA) y el HLAB27 también son negativos. Los estudios de imagen de ambos pies evidencian la presencia de erosión junto a neoformación ósea yuxta-articular. ¿Cuál sería su diagnóstico?:",
+    "enunciado": "Una mujer de 50 años acude a consulta por dolor lumbar inflamatorio. La exploración denota limitación de la movilidad lumbar y tumefacción global del segundo y tercero dedo de pie derecho y cuarto dedo de pie izquierdo. No tiene lesiones cutáneas. La analítica demuestra elevación de reactantes de fase aguda. El Factor reumatoide (FR) y los anticuerpos contra péptido cíclico citrulinado (ACPA) son negativos. Los anticuerpos antinucleares (ANA) y el HLA-B27 también son negativos. Los estudios de imagen de ambos pies evidencian la presencia de erosión junto a neoformación ósea yuxta-articular. ¿Cuál sería su diagnóstico?:",
     "opciones": [
       "Artritis reumatoide.",
       "Enfermedad mixta del tejido conectivo.",
@@ -3132,7 +3132,7 @@
     "reserva": false,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: Tratado de enfermedades reumáticas. Artritis psoriásica\nAutor/a: Juan D Cañete. Julio Ramírez\nEditorial: Panamericana\nAño edición: 2022\nPáginas referenciadas: 429-436\n\nTítulo: Classification criteria for psoriatic arthritis: development of new criteria from a large international study\nAutor/a: William Taylor 1 , DafnaGladman, Philip Helliwell, Antonio Marchesoni, Philip Mease, Herman Mielants; CASPAR Study Group\nEditorial: Arthritis Rheum 2006 Aug;54(8):2665-73.doi: 10.1002/art.21972.\nAño edición: 2006",
     "asignatura": "Reumatología",
-    "tema": "Artritis reumatoide"
+    "tema": "Espondiloartritis"
   },
   {
     "num": 184,
@@ -3336,7 +3336,7 @@
     "reserva": false,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: Insuficiencia renal aguda. Nefrología al día\nAutor/a: Patrocinio Rodríguez, Natalia Ramos, Esteban Poch\nEditorial: Grupo editorial Nefrología\nAño edición: 2025\nPáginas referenciadas: 6",
     "asignatura": "Nefrología",
-    "tema": "Función renal y sedimento"
+    "tema": "Daño renal agudo"
   },
   {
     "num": 196,
@@ -3489,7 +3489,7 @@
     "reserva": true,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: KANSKI Oftalmología clínica\nAutor/a: John F. Salmon\nEditorial: Elsevier\nTomo: - Año edición: 2023 (Novena edición)\nPáginas referenciadas: 443",
     "asignatura": "Oftalmología",
-    "tema": "General"
+    "tema": "Uveítis"
   },
   {
     "num": 205,
@@ -3590,7 +3590,7 @@
     "correcta": 3,
     "reserva": true,
     "bibliografia": "Bibliografía del formulario de Sanidad previo a impugnaciones:\n\nTítulo: Adams y Victor. Principios de Neurología, 12e. CAPÍTULO 29: Trastornos del líquido cefalorraquídeo, incluidos hidrocefalia, seudotumor cerebral y síndromes de presión baja Autores: Allan H. Ropper, Martin A. Samuels, Joshua P. Klein, Sashank Prasad\nEditorial: McGraw Hill\nTomo: Acceso digital (Access Medicina)\nAño edición: 2023\nPáginas referenciadas: 16-21\n\nTítulo: Medicine: Patología del líquido cefalorraquídeo. Hidrocefalia, pseudotumor cerebral y síndrome de presión baja Autores: J. Villamor Rodriguez, D.E. Barbero Jimenez y M. Mas Serrano\nEditorial: Elsevier\nTomo: Vol. 13(73): 4285-95\nAño edición: 2023\nPáginas referenciadas: 4289-91",
-    "asignatura": "Cardiología",
-    "tema": "Hipertensión arterial"
+    "asignatura": "Neurología",
+    "tema": "General"
   }
 ]

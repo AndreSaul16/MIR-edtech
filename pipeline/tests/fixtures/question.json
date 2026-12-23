@@ -1,0 +1,12 @@
+{
+  "id": "2026-001",
+  "anio": 2026,
+  "num": 1,
+  "enunciado": "Texto de prueba para comprobar el procesamiento.",
+  "opciones": ["Texto A", "Texto B", "Texto C", "Texto D"],
+  "correcta": 2,
+  "reserva": false,
+  "asignatura": "Cardiología",
+  "tema": "Arritmias",
+  "bibliografia": "Referencia oficial de prueba"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Explicacion MIR",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "clave", "por_que_correcta", "por_que_no", "perla", "visual", "que_mirar", "posible_desactualizada", "confianza"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^20[0-9]{2}-[0-9]{3}$"},
+    "clave": {"type": "string", "minLength": 1},
+    "por_que_correcta": {"type": "string", "minLength": 1},
+    "por_que_no": {"type": "object", "additionalProperties": {"type": "string", "minLength": 1}},
+    "perla": {"type": "string", "minLength": 1},
+    "visual": {
+      "type": "object", "additionalProperties": false, "required": ["tipo", "contenido"],
+      "properties": {"tipo": {"enum": ["mermaid", "tabla", "ninguno"]}, "contenido": {"type": "string"}}
+    },
+    "que_mirar": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "posible_desactualizada": {
+      "type": "object", "additionalProperties": false, "required": ["marca", "motivo"],
+      "properties": {"marca": {"type": "boolean"}, "motivo": {"type": "string"}}
+    },
+    "confianza": {"enum": ["alta", "media", "baja"]}
+  }
+}

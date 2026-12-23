@@ -1,0 +1,58 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "preguntas": {
+      "type": "array",
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "num": {
+            "maximum": 210,
+            "minimum": 1,
+            "title": "Num",
+            "type": "integer"
+          },
+          "enunciado": {
+            "minLength": 1,
+            "title": "Enunciado",
+            "type": "string"
+          },
+          "opciones": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "maxItems": 4,
+            "minItems": 4,
+            "title": "Opciones",
+            "type": "array"
+          },
+          "imagen_ref": {
+            "anyOf": [
+              {
+                "minimum": 1,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Imagen Ref"
+          }
+        },
+        "required": [
+          "num",
+          "enunciado",
+          "opciones",
+          "imagen_ref"
+        ],
+        "title": "ExtractedQuestion",
+        "type": "object"
+      }
+    }
+  },
+  "required": [
+    "preguntas"
+  ]
+}

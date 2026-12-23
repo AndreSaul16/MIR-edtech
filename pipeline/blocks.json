@@ -1,0 +1,523 @@
+{
+  "method": "Inspección de enunciados y opciones del PDF oficial versión 0 (2026-11-07). Rangos inclusivos inferidos, no etiquetas oficiales de Sanidad. Imágenes, reservas y zonas mixtas quedan al clasificador; requieren revisión humana. 2022–2023 no se fuerzan a bloques recientes.",
+  "years": {
+    "2022": [],
+    "2023": [],
+    "2024": [
+      {
+        "start": 26,
+        "end": 27,
+        "asignatura": "Bioquímica"
+      },
+      {
+        "start": 29,
+        "end": 30,
+        "asignatura": "Anatomía"
+      },
+      {
+        "start": 31,
+        "end": 32,
+        "asignatura": "Fisiología"
+      },
+      {
+        "start": 33,
+        "end": 34,
+        "asignatura": "Genética"
+      },
+      {
+        "start": 35,
+        "end": 39,
+        "asignatura": "Inmunología"
+      },
+      {
+        "start": 40,
+        "end": 41,
+        "asignatura": "Dermatología"
+      },
+      {
+        "start": 43,
+        "end": 47,
+        "asignatura": "Epidemiología y Preventiva"
+      },
+      {
+        "start": 49,
+        "end": 52,
+        "asignatura": "Farmacología"
+      },
+      {
+        "start": 53,
+        "end": 54,
+        "asignatura": "Anestesiología"
+      },
+      {
+        "start": 55,
+        "end": 56,
+        "asignatura": "ORL"
+      },
+      {
+        "start": 58,
+        "end": 60,
+        "asignatura": "Oftalmología"
+      },
+      {
+        "start": 61,
+        "end": 63,
+        "asignatura": "ORL"
+      },
+      {
+        "start": 64,
+        "end": 72,
+        "asignatura": "Ginecología y Obstetricia"
+      },
+      {
+        "start": 73,
+        "end": 81,
+        "asignatura": "Pediatría"
+      },
+      {
+        "start": 82,
+        "end": 89,
+        "asignatura": "Psiquiatría"
+      },
+      {
+        "start": 90,
+        "end": 95,
+        "asignatura": "Neurología"
+      },
+      {
+        "start": 98,
+        "end": 107,
+        "asignatura": "Traumatología"
+      },
+      {
+        "start": 108,
+        "end": 110,
+        "asignatura": "Reumatología"
+      },
+      {
+        "start": 111,
+        "end": 120,
+        "asignatura": "Cardiología"
+      },
+      {
+        "start": 121,
+        "end": 128,
+        "asignatura": "Neumología"
+      },
+      {
+        "start": 129,
+        "end": 133,
+        "asignatura": "Digestivo"
+      },
+      {
+        "start": 134,
+        "end": 140,
+        "asignatura": "Cirugía General"
+      },
+      {
+        "start": 141,
+        "end": 144,
+        "asignatura": "Nefrología"
+      },
+      {
+        "start": 146,
+        "end": 148,
+        "asignatura": "Urología"
+      },
+      {
+        "start": 149,
+        "end": 153,
+        "asignatura": "Oncología"
+      },
+      {
+        "start": 154,
+        "end": 156,
+        "asignatura": "Hematología"
+      },
+      {
+        "start": 157,
+        "end": 162,
+        "asignatura": "Geriatría"
+      },
+      {
+        "start": 163,
+        "end": 166,
+        "asignatura": "Endocrinología"
+      },
+      {
+        "start": 167,
+        "end": 172,
+        "asignatura": "Infecciosas"
+      },
+      {
+        "start": 173,
+        "end": 174,
+        "asignatura": "Reumatología"
+      },
+      {
+        "start": 182,
+        "end": 185,
+        "asignatura": "Paliativos"
+      },
+      {
+        "start": 199,
+        "end": 200,
+        "asignatura": "Dermatología"
+      }
+    ],
+    "2025": [
+      {
+        "start": 26,
+        "end": 27,
+        "asignatura": "Bioquímica"
+      },
+      {
+        "start": 30,
+        "end": 31,
+        "asignatura": "Fisiología"
+      },
+      {
+        "start": 33,
+        "end": 34,
+        "asignatura": "Genética"
+      },
+      {
+        "start": 35,
+        "end": 37,
+        "asignatura": "Inmunología"
+      },
+      {
+        "start": 38,
+        "end": 39,
+        "asignatura": "Alergología"
+      },
+      {
+        "start": 40,
+        "end": 41,
+        "asignatura": "Epidemiología y Preventiva"
+      },
+      {
+        "start": 43,
+        "end": 45,
+        "asignatura": "Epidemiología y Preventiva"
+      },
+      {
+        "start": 46,
+        "end": 47,
+        "asignatura": "Farmacología"
+      },
+      {
+        "start": 49,
+        "end": 51,
+        "asignatura": "Cirugía General"
+      },
+      {
+        "start": 52,
+        "end": 54,
+        "asignatura": "Oftalmología"
+      },
+      {
+        "start": 55,
+        "end": 57,
+        "asignatura": "ORL"
+      },
+      {
+        "start": 58,
+        "end": 63,
+        "asignatura": "Ginecología y Obstetricia"
+      },
+      {
+        "start": 64,
+        "end": 71,
+        "asignatura": "Pediatría"
+      },
+      {
+        "start": 72,
+        "end": 76,
+        "asignatura": "Psiquiatría"
+      },
+      {
+        "start": 77,
+        "end": 85,
+        "asignatura": "Neurología"
+      },
+      {
+        "start": 86,
+        "end": 87,
+        "asignatura": "Urgencias"
+      },
+      {
+        "start": 88,
+        "end": 93,
+        "asignatura": "Traumatología"
+      },
+      {
+        "start": 94,
+        "end": 96,
+        "asignatura": "Reumatología"
+      },
+      {
+        "start": 97,
+        "end": 105,
+        "asignatura": "Cardiología"
+      },
+      {
+        "start": 106,
+        "end": 107,
+        "asignatura": "Vascular"
+      },
+      {
+        "start": 109,
+        "end": 115,
+        "asignatura": "Neumología"
+      },
+      {
+        "start": 116,
+        "end": 118,
+        "asignatura": "Cirugía General"
+      },
+      {
+        "start": 119,
+        "end": 122,
+        "asignatura": "Digestivo"
+      },
+      {
+        "start": 123,
+        "end": 129,
+        "asignatura": "Cirugía General"
+      },
+      {
+        "start": 130,
+        "end": 134,
+        "asignatura": "Nefrología"
+      },
+      {
+        "start": 135,
+        "end": 138,
+        "asignatura": "Urología"
+      },
+      {
+        "start": 139,
+        "end": 143,
+        "asignatura": "Oncología"
+      },
+      {
+        "start": 144,
+        "end": 148,
+        "asignatura": "Hematología"
+      },
+      {
+        "start": 149,
+        "end": 152,
+        "asignatura": "Geriatría"
+      },
+      {
+        "start": 153,
+        "end": 159,
+        "asignatura": "Endocrinología"
+      },
+      {
+        "start": 160,
+        "end": 164,
+        "asignatura": "Infecciosas"
+      },
+      {
+        "start": 174,
+        "end": 176,
+        "asignatura": "Reumatología"
+      },
+      {
+        "start": 177,
+        "end": 178,
+        "asignatura": "Bioética/Legal"
+      },
+      {
+        "start": 196,
+        "end": 199,
+        "asignatura": "Dermatología"
+      }
+    ],
+    "2026": [
+      {
+        "start": 26,
+        "end": 27,
+        "asignatura": "Epidemiología y Preventiva"
+      },
+      {
+        "start": 30,
+        "end": 31,
+        "asignatura": "Epidemiología y Preventiva"
+      },
+      {
+        "start": 33,
+        "end": 34,
+        "asignatura": "Epidemiología y Preventiva"
+      },
+      {
+        "start": 35,
+        "end": 36,
+        "asignatura": "Infecciosas"
+      },
+      {
+        "start": 38,
+        "end": 40,
+        "asignatura": "Infecciosas"
+      },
+      {
+        "start": 41,
+        "end": 49,
+        "asignatura": "Pediatría"
+      },
+      {
+        "start": 50,
+        "end": 57,
+        "asignatura": "Ginecología y Obstetricia"
+      },
+      {
+        "start": 58,
+        "end": 63,
+        "asignatura": "Psiquiatría"
+      },
+      {
+        "start": 65,
+        "end": 66,
+        "asignatura": "Farmacología"
+      },
+      {
+        "start": 67,
+        "end": 68,
+        "asignatura": "Fisiología"
+      },
+      {
+        "start": 72,
+        "end": 75,
+        "asignatura": "Bioética/Legal"
+      },
+      {
+        "start": 76,
+        "end": 77,
+        "asignatura": "Cirugía General"
+      },
+      {
+        "start": 78,
+        "end": 79,
+        "asignatura": "Neurología"
+      },
+      {
+        "start": 84,
+        "end": 88,
+        "asignatura": "Urología"
+      },
+      {
+        "start": 89,
+        "end": 92,
+        "asignatura": "Traumatología"
+      },
+      {
+        "start": 93,
+        "end": 100,
+        "asignatura": "Cirugía General"
+      },
+      {
+        "start": 101,
+        "end": 103,
+        "asignatura": "ORL"
+      },
+      {
+        "start": 104,
+        "end": 105,
+        "asignatura": "Genética"
+      },
+      {
+        "start": 106,
+        "end": 107,
+        "asignatura": "Oftalmología"
+      },
+      {
+        "start": 108,
+        "end": 114,
+        "asignatura": "Medicina Familiar y Comunitaria"
+      },
+      {
+        "start": 115,
+        "end": 124,
+        "asignatura": "Cardiología"
+      },
+      {
+        "start": 125,
+        "end": 127,
+        "asignatura": "Geriatría"
+      },
+      {
+        "start": 128,
+        "end": 129,
+        "asignatura": "Paliativos"
+      },
+      {
+        "start": 131,
+        "end": 133,
+        "asignatura": "Oncología"
+      },
+      {
+        "start": 135,
+        "end": 136,
+        "asignatura": "Reumatología"
+      },
+      {
+        "start": 138,
+        "end": 139,
+        "asignatura": "Hematología"
+      },
+      {
+        "start": 145,
+        "end": 146,
+        "asignatura": "Rehabilitación"
+      },
+      {
+        "start": 147,
+        "end": 155,
+        "asignatura": "Digestivo"
+      },
+      {
+        "start": 156,
+        "end": 163,
+        "asignatura": "Neumología"
+      },
+      {
+        "start": 164,
+        "end": 170,
+        "asignatura": "Neurología"
+      },
+      {
+        "start": 175,
+        "end": 178,
+        "asignatura": "Hematología"
+      },
+      {
+        "start": 179,
+        "end": 184,
+        "asignatura": "Reumatología"
+      },
+      {
+        "start": 185,
+        "end": 189,
+        "asignatura": "Endocrinología"
+      },
+      {
+        "start": 190,
+        "end": 192,
+        "asignatura": "Nefrología"
+      },
+      {
+        "start": 194,
+        "end": 195,
+        "asignatura": "Nefrología"
+      },
+      {
+        "start": 196,
+        "end": 199,
+        "asignatura": "Urgencias"
+      }
+    ]
+  }
+}

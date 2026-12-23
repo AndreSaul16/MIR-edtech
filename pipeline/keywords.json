@@ -1,0 +1,941 @@
+{
+  "subjects": {
+    "Cardiología": [
+      "ecg",
+      "electrocardiograma",
+      "coronario",
+      "miocardio",
+      "cardiaca",
+      "ventricular",
+      "valvula",
+      "sincope",
+      "marcapasos",
+      "infarto",
+      "troponina"
+    ],
+    "Digestivo": [
+      "hepatica",
+      "higado",
+      "esofago",
+      "intestinal",
+      "colonoscopia",
+      "diarrea",
+      "pancreatitis",
+      "crohn",
+      "cirrosis",
+      "digestiva",
+      "celiaca"
+    ],
+    "Neumología": [
+      "pulmonar",
+      "bronquial",
+      "espirometria",
+      "respiratoria",
+      "neumotorax",
+      "bronquiectasias",
+      "cftr",
+      "oxigenoterapia"
+    ],
+    "Nefrología": [
+      "renal",
+      "rinon",
+      "creatinina",
+      "proteinuria",
+      "hematuria",
+      "glomerular",
+      "hiponatremia",
+      "hipopotasemia",
+      "sodio",
+      "dialisis"
+    ],
+    "Neurología": [
+      "cerebral",
+      "neurologica",
+      "ictus",
+      "parkinson",
+      "alzheimer",
+      "miastenia",
+      "diplopia",
+      "cefalea",
+      "hidrocefalia",
+      "epileptica",
+      "espastica",
+      "narcolepsia",
+      "hipocretina",
+      "lcr",
+      "hipertonia"
+    ],
+    "Endocrinología": [
+      "diabetes",
+      "insulina",
+      "tiroidea",
+      "tiroides",
+      "cortisol",
+      "prolactina",
+      "suprarrenal",
+      "hba1c",
+      "obesidad",
+      "dislipemia"
+    ],
+    "Hematología": [
+      "hemoglobina",
+      "hematies",
+      "plaquetas",
+      "linfoma",
+      "leucemia",
+      "hemofilia",
+      "coagulación",
+      "hemograma",
+      "hematopoyetico"
+    ],
+    "Infecciosas": [
+      "vih",
+      "bacteriana",
+      "antibiotico",
+      "tuberculosis",
+      "micobacteria",
+      "fiebre",
+      "infeccion",
+      "neumococo",
+      "herpes",
+      "sifilis",
+      "aranazo",
+      "gato",
+      "bartonella",
+      "azitromicina",
+      "infeccioso",
+      "microorganismo"
+    ],
+    "Reumatología": [
+      "artritis",
+      "lupus",
+      "autoinmune",
+      "vasculitis",
+      "esclerodermia",
+      "espondilitis",
+      "dermatomiositis",
+      "reumatoide",
+      "gota",
+      "anti",
+      "dna",
+      "ana",
+      "articular",
+      "sinovitis",
+      "esclerodermia"
+    ],
+    "Dermatología": [
+      "cutanea",
+      "piel",
+      "lesion",
+      "pigmentada",
+      "psoriasis",
+      "melanoma",
+      "dermatitis",
+      "papulas",
+      "ampollas",
+      "ungueal",
+      "placas",
+      "eritema",
+      "descamacion",
+      "queratosis",
+      "cutaneo",
+      "cuero",
+      "cabelludo",
+      "eritematosa",
+      "prurito"
+    ],
+    "Oftalmología": [
+      "ocular",
+      "ojo",
+      "retina",
+      "agudeza",
+      "visual",
+      "cornea",
+      "pupilar",
+      "glaucomatosa",
+      "coroidea",
+      "vitreο",
+      "parsplanitis",
+      "queratitis",
+      "cataratas",
+      "vision",
+      "ceguera",
+      "retinopatia"
+    ],
+    "ORL": [
+      "oido",
+      "hipoacusia",
+      "vertigo",
+      "otorrea",
+      "otitis",
+      "laringe",
+      "voz",
+      "disfonia",
+      "nasosinusal",
+      "salival"
+    ],
+    "Ginecología y Obstetricia": [
+      "gestante",
+      "embarazo",
+      "parto",
+      "uterina",
+      "ovario",
+      "menstruacion",
+      "amenorrea",
+      "mama",
+      "anticonceptivo",
+      "puerpera"
+    ],
+    "Pediatría": [
+      "nino",
+      "nina",
+      "lactante",
+      "recien",
+      "nacido",
+      "neonato",
+      "pediatrica",
+      "meses",
+      "prematuro",
+      "apgar",
+      "crecimiento"
+    ],
+    "Psiquiatría": [
+      "psiquiatrico",
+      "bipolar",
+      "depresion",
+      "esquizofrenia",
+      "personalidad",
+      "anorexia",
+      "bulimia",
+      "psicotico",
+      "ansiedad",
+      "delirante"
+    ],
+    "Traumatología": [
+      "fractura",
+      "luxacion",
+      "femur",
+      "tibia",
+      "humero",
+      "rodilla",
+      "hombro",
+      "traumatismo",
+      "tendinosis",
+      "osteonecrosis",
+      "osteosarcoma",
+      "osteocondritis",
+      "osteomielitis",
+      "oseo",
+      "hueso",
+      "osteoblastoma",
+      "osteoclastoma"
+    ],
+    "Urología": [
+      "prostata",
+      "psa",
+      "vesical",
+      "vejiga",
+      "testicular",
+      "escroto",
+      "urologico",
+      "cistectomia",
+      "miccion",
+      "litiasis"
+    ],
+    "Cirugía General": [
+      "quirurgica",
+      "laparotomia",
+      "colecistectomia",
+      "hernia",
+      "colgajo",
+      "injerto",
+      "esplenectomia",
+      "duodenopancreatectomia"
+    ],
+    "Vascular": [
+      "arterial",
+      "periferica",
+      "embolia",
+      "embolectomia",
+      "aneurisma",
+      "trombosis",
+      "venosa",
+      "isquemia",
+      "claudicacion",
+      "aorta",
+      "aortica",
+      "marfan",
+      "carotida",
+      "carotidea",
+      "isquemica",
+      "venoso"
+    ],
+    "Anatomía Patológica": [
+      "biopsia",
+      "histologica",
+      "histopatologico",
+      "tincion",
+      "inmunohistoquimica",
+      "necrosis",
+      "histologico",
+      "inmunohistoquimica",
+      "histologia",
+      "macroscopica"
+    ],
+    "Inmunología": [
+      "inmunitaria",
+      "linfocito",
+      "anticuerpo",
+      "hipersensibilidad",
+      "btk",
+      "inmunoglobulina",
+      "inmunodeficiencia",
+      "citocinas"
+    ],
+    "Genética": [
+      "gen",
+      "mutacion",
+      "herencia",
+      "cromosoma",
+      "alelo",
+      "secuenciacion",
+      "penetrancia",
+      "mosaicismo",
+      "metilacion",
+      "genetica",
+      "fanconi",
+      "lynch",
+      "cowden",
+      "hereditario",
+      "hereditaria"
+    ],
+    "Farmacología": [
+      "farmaco",
+      "farmacocinetica",
+      "farmacodinamica",
+      "reacciones",
+      "adversas",
+      "medicamento",
+      "dosis",
+      "metabolismo",
+      "interaccion",
+      "prescripcion",
+      "farmacovigilancia",
+      "nefrotoxica"
+    ],
+    "Bioética/Legal": [
+      "consentimiento",
+      "ley",
+      "juridico",
+      "autonomia",
+      "eutanasia",
+      "defuncion",
+      "parte",
+      "lesiones",
+      "deontologia",
+      "etica"
+    ],
+    "Estadística": [
+      "intervalo",
+      "confianza",
+      "valor",
+      "p",
+      "hipotesis",
+      "muestra",
+      "aleatorizado",
+      "metaanalisis",
+      "regresion",
+      "probabilidad"
+    ],
+    "Epidemiología y Preventiva": [
+      "incidencia",
+      "prevalencia",
+      "riesgo",
+      "relativo",
+      "cribado",
+      "cohorte",
+      "sesgo",
+      "vacuna",
+      "prevencion",
+      "higiene"
+    ],
+    "Gestión": [
+      "calidad",
+      "asistencial",
+      "gestion",
+      "indicador",
+      "costes",
+      "economica",
+      "centinela",
+      "recursos",
+      "sanitario",
+      "donabedian",
+      "estructura",
+      "proceso",
+      "centinela"
+    ],
+    "Geriatría": [
+      "fragilidad",
+      "barthel",
+      "frail",
+      "sarcopenia",
+      "mayor",
+      "anciano",
+      "geriatrica",
+      "dependencia",
+      "polifarmacia",
+      "stopp",
+      "start"
+    ],
+    "Paliativos": [
+      "paliativo",
+      "terminal",
+      "ultimos",
+      "dias",
+      "morfina",
+      "opioide",
+      "sedacion",
+      "haloperidol",
+      "sufrimiento",
+      "subcutanea"
+    ],
+    "Urgencias": [
+      "shock",
+      "reanimacion",
+      "politraumatizado",
+      "exanguinante",
+      "rcp",
+      "intoxicacion",
+      "inconsciente",
+      "quemadura",
+      "sepsis"
+    ],
+    "Radiología": [
+      "radiografia",
+      "radiologica",
+      "resonancia",
+      "tomografia",
+      "ecografia",
+      "contraste",
+      "imagen",
+      "radiacion"
+    ],
+    "Fisiología": [
+      "fisiologica",
+      "fisiologico",
+      "potencial",
+      "accion",
+      "membrana",
+      "respiracion",
+      "contraccion",
+      "homeostasis"
+    ],
+    "Anatomía": [
+      "anatomica",
+      "anatomia",
+      "estructura",
+      "musculo",
+      "ligamento",
+      "nervio",
+      "plexo",
+      "fosa",
+      "torax",
+      "manguito",
+      "esternocleidomastoideo",
+      "mesenterica",
+      "peritoneo",
+      "escapula"
+    ],
+    "Bioquímica": [
+      "enzima",
+      "metabolismo",
+      "metabolico",
+      "aminoacido",
+      "proteina",
+      "glucolisis",
+      "urea",
+      "carnitina",
+      "acil",
+      "coa",
+      "hepcidina",
+      "glucogenolisis",
+      "lipolisis"
+    ],
+    "Oncología": [
+      "neoplasia",
+      "cancer",
+      "metastasico",
+      "quimioterapia",
+      "tumor",
+      "oncológico",
+      "pembrolizumab",
+      "nivolumab",
+      "biomarcador"
+    ],
+    "Anestesiología": [
+      "anestesia",
+      "preanestesica",
+      "anestesico",
+      "asa",
+      "intubacion",
+      "epidural",
+      "perioperatorio"
+    ],
+    "Medicina Familiar y Comunitaria": [
+      "atencion",
+      "primaria",
+      "comunitaria",
+      "familia",
+      "consulta",
+      "domiciliaria",
+      "consejo",
+      "cupo",
+      "continuidad"
+    ],
+    "Alergología": [
+      "alergia",
+      "alergica",
+      "anafilaxia",
+      "adrenalina",
+      "anisakis",
+      "atopia",
+      "urticaria",
+      "rinoconjuntivitis"
+    ],
+    "Rehabilitación": [
+      "rehabilitacion",
+      "ortesis",
+      "espasticidad",
+      "discapacidad",
+      "marcha",
+      "funcional",
+      "baston",
+      "muleta",
+      "fisioterapia",
+      "sermef",
+      "ortopedica",
+      "funcionalidad"
+    ]
+  },
+  "topics": {
+    "Cardiología": {
+      "Cardiopatía isquémica": [
+        "infarto coronario troponina"
+      ],
+      "Valvulopatías": [
+        "aortica mitral tavi"
+      ],
+      "Arritmias": [
+        "fibrilacion bloqueo taquicardia sincope marcapasos"
+      ],
+      "Insuficiencia cardíaca": [
+        "fraccion eyeccion"
+      ],
+      "Miocardiopatías": [
+        "hipertrofica dilatada"
+      ],
+      "Pericardio": [
+        "taponamiento derrame pericarditis"
+      ]
+    },
+    "Digestivo": {
+      "Esófago": [
+        "pirosis barrett zenker reflujo esofagitis"
+      ],
+      "Estómago y duodeno": [
+        "ulcera gastroscopia"
+      ],
+      "Enfermedad inflamatoria intestinal": [
+        "crohn colitis ulcerosa"
+      ],
+      "Intestino delgado y malabsorción": [
+        "celiaca gluten"
+      ],
+      "Colon y recto": [
+        "colorrectal colonoscopia lynch"
+      ],
+      "Vía biliar": [
+        "coledoco litiasis ictericia"
+      ],
+      "Páncreas": [
+        "pancreatitis"
+      ],
+      "Cirrosis y sus complicaciones": [
+        "ascitis hipertension portal tips encefalopatia"
+      ]
+    },
+    "Neurología": {
+      "Enfermedad cerebrovascular": [
+        "ictus trombectomia fibrinolisis"
+      ],
+      "Deterioro cognitivo": [
+        "alzheimer demencia"
+      ],
+      "Trastornos del movimiento": [
+        "parkinson dopaminergico"
+      ],
+      "Unión neuromuscular y miopatías": [
+        "miastenia debilidad fatigabilidad"
+      ],
+      "Epilepsia": [
+        "crisis epileptica anticonvulsivante"
+      ],
+      "Cefaleas": [
+        "migrana trigemino tensional"
+      ]
+    },
+    "Endocrinología": {
+      "Tiroides": [
+        "tsh tiroxina hipertiroidismo"
+      ],
+      "Diabetes mellitus": [
+        "insulina hba1c metformina sglt2 glucemia"
+      ],
+      "Suprarrenal": [
+        "cortisol addison feocromocitoma"
+      ],
+      "Hipófisis e hipotálamo": [
+        "prolactina adenoma"
+      ],
+      "Dislipidemias": [
+        "ldl hdl lipoproteina colesterol estatina"
+      ],
+      "Obesidad y nutrición": [
+        "imc bariatrica"
+      ]
+    },
+    "Nefrología": {
+      "Daño renal agudo": [
+        "rabdomiolisis oliguria prerrenal"
+      ],
+      "Glomerulopatías": [
+        "proteinuria glomerulonefritis"
+      ],
+      "Función renal y sedimento": [
+        "creatinina filtrado hematuria"
+      ],
+      "Trastornos hidroelectrolíticos": [
+        "hipopotasemia hiponatremia sodio siadh"
+      ],
+      "Equilibrio ácido-base": [
+        "acidosis alcalosis"
+      ],
+      "Diálisis y trasplante": [
+        "hemodialisis"
+      ]
+    },
+    "Neumología": {
+      "EPOC": [
+        "fumador tabaco broncodilatador"
+      ],
+      "Trastornos del sueño": [
+        "apnea cpap iah"
+      ],
+      "Enfermedad intersticial": [
+        "fibrosis sarcoidosis broncoalveolar"
+      ],
+      "Pleura": [
+        "neumotorax derrame"
+      ],
+      "Tromboembolia pulmonar": [
+        "tep embolismo"
+      ],
+      "Insuficiencia respiratoria": [
+        "sdra hipoxemia ventilacion"
+      ],
+      "Infecciones respiratorias": [
+        "neumonia"
+      ]
+    },
+    "Hematología": {
+      "Anemias": [
+        "hemoglobina ferritina hierro ferropenica"
+      ],
+      "Hemostasia y trombosis": [
+        "plaquetas factor hemofilia coagulación"
+      ],
+      "Transfusión y trasplante hematopoyético": [
+        "hematopoyetico donante exanguinotransfusion"
+      ],
+      "Síndromes mielodisplásicos": [
+        "monosomia displasia"
+      ],
+      "Hemólisis": [
+        "hemolitica haptoglobina"
+      ]
+    },
+    "Pediatría": {
+      "Neonatología": [
+        "recien nacido apgar prematuro surfactante"
+      ],
+      "Infecciones pediátricas": [
+        "fiebre sarampion varicela kawasaki"
+      ],
+      "Neumología pediátrica": [
+        "bronquiolitis"
+      ],
+      "Nutrición infantil": [
+        "lactancia vitamina"
+      ],
+      "Neurología pediátrica": [
+        "autismo guillain"
+      ],
+      "Maltrato infantil": [
+        "hematoma maltrato"
+      ]
+    },
+    "Ginecología y Obstetricia": {
+      "Control del embarazo": [
+        "gestante trimestre cribado"
+      ],
+      "Complicaciones del embarazo": [
+        "preeclampsia membranas prematuro"
+      ],
+      "Parto y puerperio": [
+        "parto puerpera lactancia"
+      ],
+      "Patología mamaria": [
+        "mama birads"
+      ],
+      "Patología uterina y ovárica": [
+        "ovario mioma leiomioma"
+      ],
+      "Esterilidad": [
+        "folicular endometriosis"
+      ],
+      "Ciclo menstrual": [
+        "amenorrea menstruacion"
+      ]
+    },
+    "Psiquiatría": {
+      "Trastornos del ánimo": [
+        "depresion bipolar litio anhedonia"
+      ],
+      "Trastornos psicóticos": [
+        "esquizofrenia delirante psicosis"
+      ],
+      "Conducta alimentaria": [
+        "anorexia bulimia"
+      ],
+      "Adicciones": [
+        "alcohol cocaina abstinencia"
+      ],
+      "Trastornos de ansiedad": [
+        "estres ansiedad"
+      ]
+    },
+    "Dermatología": {
+      "Tumores cutáneos": [
+        "melanoma pigmentada basocelular",
+        "queratosis actinica"
+      ],
+      "Dermatosis inflamatorias": [
+        "psoriasis dermatitis eccema",
+        "placas eritematosas descamacion"
+      ],
+      "Infecciones cutáneas": [
+        "impetigo molluscum foliculitis"
+      ]
+    },
+    "Infecciosas": {
+      "VIH y sida": [
+        "vih antirretroviral prep"
+      ],
+      "Tuberculosis": [
+        "tuberculosis rifampicina micobacteria"
+      ],
+      "Micosis": [
+        "candida antifungico histoplasma"
+      ],
+      "Infecciones víricas": [
+        "cmv citomegalovirus varicela herpes covid"
+      ],
+      "Parasitosis": [
+        "leishmania sarna chagas"
+      ],
+      "Antimicrobianos": [
+        "antibiograma antibiotico meropenem"
+      ],
+      "Infecciones bacterianas": [
+        "bartonella aranazo gato"
+      ]
+    },
+    "Oncología": {
+      "Urgencias oncológicas": [
+        "neutropenia febril lisis tumoral"
+      ],
+      "Principios del tratamiento oncológico": [
+        "inmunoterapia quimioterapia pembrolizumab"
+      ],
+      "Cáncer de mama": [
+        "mama"
+      ],
+      "Tumores genitourinarios": [
+        "prostata renal"
+      ],
+      "Estadificación y biomarcadores": [
+        "pdl1 ras kras braf"
+      ]
+    },
+    "Reumatología": {
+      "Lupus y conectivopatías": [
+        "esclerodermia behcet antinucleares"
+      ],
+      "Artritis por cristales": [
+        "gota urato colchicina"
+      ],
+      "Espondiloartritis": [
+        "espondilitis psoriasica"
+      ],
+      "Vasculitis": [
+        "arteritis temporal takayasu"
+      ],
+      "Miopatías inflamatorias": [
+        "dermatomiositis polimiositis"
+      ]
+    },
+    "Bioética/Legal": {
+      "Final de la vida": [
+        "eutanasia futilidad soporte vital"
+      ],
+      "Documentación clínica": [
+        "defuncion parte lesiones"
+      ],
+      "Autonomía y consentimiento": [
+        "consentimiento rechaza"
+      ]
+    },
+    "Traumatología": {
+      "Fracturas y luxaciones": [
+        "fractura luxacion monteggia"
+      ],
+      "Columna vertebral": [
+        "lumbar discal escoliosis"
+      ],
+      "Miembro superior": [
+        "hombro codo tunel carpiano"
+      ],
+      "Miembro inferior": [
+        "rodilla femoral tobillo"
+      ],
+      "Tumores óseos": [
+        "osteosarcoma osteocondritis osteoma"
+      ]
+    },
+    "Geriatría": {
+      "Fragilidad": [
+        "frail sppb sarcopenia"
+      ],
+      "Dependencia y cuidados": [
+        "barthel dependencia"
+      ],
+      "Polifarmacia": [
+        "stopp start prescripcion cascada"
+      ]
+    },
+    "Paliativos": {
+      "Dolor": [
+        "morfina opioide fentanilo"
+      ],
+      "Sedación paliativa": [
+        "sedacion"
+      ],
+      "Situación de últimos días": [
+        "terminal agonia"
+      ]
+    },
+    "Urología": {
+      "Patología prostática": [
+        "psa gleason prostata"
+      ],
+      "Tumores urológicos": [
+        "cistectomia vejiga carcinoma renal"
+      ],
+      "Incontinencia y disfunción miccional": [
+        "hiperactiva anticolinergico"
+      ],
+      "Escroto y testículo": [
+        "torsion testicular"
+      ]
+    },
+    "Cirugía General": {
+      "Hernias": [
+        "inguinal crural malla"
+      ],
+      "Cirugía pancreática": [
+        "duodenopancreatectomia pancreatectomia"
+      ],
+      "Cirugía endocrina": [
+        "tiroidectomia"
+      ],
+      "Complicaciones quirúrgicas": [
+        "herida fistula infeccion"
+      ],
+      "Cirugía colorrectal": [
+        "colectomia recto colon"
+      ]
+    },
+    "Estadística": {
+      "Estimación e intervalos de confianza": [
+        "precision tamano muestral"
+      ],
+      "Metaanálisis": [
+        "metaanalisis"
+      ],
+      "Contraste de hipótesis": [
+        "significacion estadistica"
+      ]
+    },
+    "Epidemiología y Preventiva": {
+      "Medidas de frecuencia": [
+        "incidencia prevalencia"
+      ],
+      "Medidas de asociación": [
+        "riesgo relativo"
+      ],
+      "Sesgos y confusión": [
+        "sesgo falacia"
+      ],
+      "Pruebas diagnósticas": [
+        "sensibilidad especificidad roc"
+      ],
+      "Diseños epidemiológicos": [
+        "cohortes casos controles"
+      ],
+      "Salud ambiental y laboral": [
+        "laboral radiaciones"
+      ],
+      "Vacunación": [
+        "vacuna"
+      ]
+    },
+    "Vascular": {
+      "Disección aórtica": [
+        "marfan necrosis quistica media"
+      ]
+    },
+    "Genética": {
+      "Genética del cáncer": [
+        "lynch cowden poliposis cancer endometrio"
+      ]
+    },
+    "Bioquímica": {
+      "Metabolismo nitrogenado": [
+        "hepcidina hierro urea"
+      ]
+    },
+    "Farmacología": {
+      "Farmacocinética": [
+        "reabsorbe filtra"
+      ],
+      "Prescripción segura": [
+        "prescripcion medica receta"
+      ]
+    },
+    "Gestión": {
+      "Calidad asistencial": [
+        "donabedian indicadores estructura proceso resultado"
+      ]
+    }
+  }
+}

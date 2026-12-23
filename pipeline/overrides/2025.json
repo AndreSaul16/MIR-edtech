@@ -1,0 +1,20 @@
+{
+  "pdf_sha256": "101a097f566fa3d20648c1b4c67d5ae739a507bce0645127472b482a9b946c4b",
+  "review": {
+    "page": 24,
+    "note": "Transcripción cotejada con texto PDF oficial versión 0. El grado 2. de mucositis ocupa una línea independiente; no es una etiqueta de opción."
+  },
+  "preguntas": [
+    {
+      "num": 142,
+      "enunciado": "¿Cuál de estos pacientes en tratamiento con quimioterapia cumple criterios de neutropenia febril?:",
+      "opciones": [
+        "Mujer de 38 años intervenida de cáncer de mama en curso de quimioterapia adyuvante que acude a urgencias por temperatura de 38,5ºC, odinofagia, rinorrea y buen estado general. Neutrófilos 400/mm3.",
+        "Mujer de 68 años intervenida de cáncer de colon estadio IV en curso de quimioterapia de primera línea que acude a urgencias por temperatura de 37,8ºC, diarrea y mucositis grado 2. Hemodinamicamente estable. Neutrófilos 300/mm3.",
+        "Hombre de 50 años intervenido de adenocarcinoma gástrico en curso de quimioterapia adyuvante que acude a urgencias por escalofríos y temperatura de 37,5ºC sin otra sintomatología acompañante. Neutrófilos 600/mm3.",
+        "Hombre de 65 años afecto de adenocarcinoma gástrico metastásico en curso de quimioterapia de segunda línea con ECOG 1 que acude a urgencias por temperatura de 38,6 ºC y diarrea grado 1. Neutrófilos 700/mm3."
+      ],
+      "imagen_ref": null
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "2026-001",
+  "clave": "La correcta es la 2 según la plantilla definitiva.",
+  "por_que_correcta": "La opción señalada corresponde al dato descrito en el enunciado.",
+  "por_que_no": {"1": "No corresponde al dato descrito.", "3": "No cumple la condición indicada.", "4": "Describe un contexto diferente."},
+  "perla": "Relaciona el dato principal con la opción oficial.",
+  "visual": {"tipo": "ninguno", "contenido": ""},
+  "que_mirar": [],
+  "posible_desactualizada": {"marca": false, "motivo": ""},
+  "confianza": "media"
+}

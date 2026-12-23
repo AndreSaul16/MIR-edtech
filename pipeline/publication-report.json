@@ -1,0 +1,156 @@
+{
+  "checked_at": "2026-11-07",
+  "paid_api_calls": 0,
+  "tests": {
+    "command": "pipeline/.venv/bin/python -m pytest pipeline/tests -q",
+    "passed": 79
+  },
+  "years": {
+    "2022": {
+      "questions": 210,
+      "validation": "passed strictly",
+      "official_key_matches": true,
+      "annulled": [
+        120,
+        126,
+        189
+      ],
+      "images": 25,
+      "image_bytes": 2090496,
+      "pending_images": [],
+      "bibliography": 0,
+      "tag_methods": {
+        "keywords": 210
+      },
+      "low_confidence_below_0_3": 120,
+      "general_topics": 17,
+      "review_sample": "/home/jarvis/Projects/MIR/pipeline/work/2022/revisar.md"
+    },
+    "2023": {
+      "questions": 210,
+      "validation": "passed strictly",
+      "official_key_matches": true,
+      "annulled": [
+        15,
+        40,
+        128,
+        138
+      ],
+      "images": 25,
+      "image_bytes": 1737694,
+      "pending_images": [],
+      "bibliography": 0,
+      "tag_methods": {
+        "keywords": 210
+      },
+      "low_confidence_below_0_3": 113,
+      "general_topics": 17,
+      "review_sample": "/home/jarvis/Projects/MIR/pipeline/work/2023/revisar.md"
+    },
+    "2024": {
+      "questions": 210,
+      "validation": "passed strictly",
+      "official_key_matches": true,
+      "annulled": [
+        64,
+        68,
+        113,
+        180,
+        206
+      ],
+      "images": 25,
+      "image_bytes": 1603270,
+      "pending_images": [],
+      "bibliography": 0,
+      "tag_methods": {
+        "keywords": 62,
+        "block": 148
+      },
+      "low_confidence_below_0_3": 37,
+      "general_topics": 20,
+      "review_sample": "/home/jarvis/Projects/MIR/pipeline/work/2024/revisar.md"
+    },
+    "2025": {
+      "questions": 210,
+      "validation": "passed with --allow-missing-images",
+      "official_key_matches": true,
+      "annulled": [
+        15,
+        26,
+        28,
+        56,
+        162,
+        186
+      ],
+      "images": 0,
+      "image_bytes": 0,
+      "pending_images": [
+        "2025-001",
+        "2025-002",
+        "2025-003",
+        "2025-004",
+        "2025-005",
+        "2025-006",
+        "2025-007",
+        "2025-008",
+        "2025-009",
+        "2025-010",
+        "2025-011",
+        "2025-012",
+        "2025-013",
+        "2025-014",
+        "2025-015",
+        "2025-016",
+        "2025-017",
+        "2025-018",
+        "2025-019",
+        "2025-020",
+        "2025-021",
+        "2025-022",
+        "2025-023",
+        "2025-024",
+        "2025-025"
+      ],
+      "bibliography": 0,
+      "tag_methods": {
+        "keywords": 68,
+        "block": 142
+      },
+      "low_confidence_below_0_3": 35,
+      "general_topics": 25,
+      "review_sample": "/home/jarvis/Projects/MIR/pipeline/work/2025/revisar.md"
+    },
+    "2026": {
+      "questions": 210,
+      "validation": "passed strictly",
+      "official_key_matches": true,
+      "annulled": [
+        13,
+        50,
+        64,
+        139,
+        142,
+        161,
+        208
+      ],
+      "images": 25,
+      "image_bytes": 938688,
+      "pending_images": [],
+      "bibliography": 209,
+      "tag_methods": {
+        "keywords": 61,
+        "block": 149
+      },
+      "low_confidence_below_0_3": 39,
+      "general_topics": 21,
+      "review_sample": "/home/jarvis/Projects/MIR/pipeline/work/2026/revisar.md"
+    }
+  },
+  "total_questions": 1050,
+  "webp_files": 100,
+  "content_files": 106,
+  "content_bytes": 7357820,
+  "content_mib": 7.017,
+  "largest_webp_bytes": 154232,
+  "webp_max_dimension": 1600
+}

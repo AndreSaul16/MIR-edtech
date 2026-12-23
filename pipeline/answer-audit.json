@@ -1,0 +1,84 @@
+{
+  "checked_at": "2026-11-07",
+  "primary_archive": "https://fse.sanidad.gob.es/fseweb/datosAnteriores/cuadernosExamen",
+  "note": "Claves exclusivamente de JSON oficial Sanidad, descargado de nuevo; 210 celdas explícitas/año, RC vacía = anulada. Las fuentes redistribuidas solo corroboran el carácter definitivo post-impugnaciones; nunca aportan correcta.",
+  "years": {
+    "2022": {
+      "official_url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getHojaRespuestas?titulacion=M&anyo=2021&version=0",
+      "sha256": "8dcef2bf86011139b636649e5a6154a5323605f529e2d74faf3e1969e4ed1c6b",
+      "questions": 210,
+      "annulled": [
+        120,
+        126,
+        189
+      ],
+      "post_impugnation_match": true,
+      "corroboration": "https://actasanitaria.com/politica-y-sociedad/sanidad-publica-respuestas-definitivas-examen-mir-2022_2001120_102.html",
+      "original_pdf_url": null
+    },
+    "2023": {
+      "official_url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getHojaRespuestas?titulacion=M&anyo=2022&version=0",
+      "sha256": "8f3e04353db58fe109d7cf31cfb6bf61d6bff8971b82343ded7100723bd252a2",
+      "questions": 210,
+      "annulled": [
+        15,
+        40,
+        128,
+        138
+      ],
+      "post_impugnation_match": true,
+      "corroboration": "https://isanidad.com/240110/sanidad-anula-cuatro-preguntas-examen-mir-publica-plantilla-definitiva-respuestas-correctas/",
+      "original_pdf_url": null
+    },
+    "2024": {
+      "official_url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getHojaRespuestas?titulacion=M&anyo=2023&version=0",
+      "sha256": "c384adeefe4d6325271c65967bb09e4df55d930e9236d6f9515a7f6f704ab0e9",
+      "questions": 210,
+      "annulled": [
+        64,
+        68,
+        113,
+        180,
+        206
+      ],
+      "post_impugnation_match": true,
+      "corroboration": "https://www.redaccionmedica.com/formacion/mir/20240206/el-examen-mir-carga-con-anulaciones-en-sus-respuestas-definitivas/219834_0.html",
+      "original_pdf_url": null
+    },
+    "2025": {
+      "official_url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getHojaRespuestas?titulacion=M&anyo=2024&version=0",
+      "sha256": "1fcddee6b889140e4845e9ad0a880d32e0f9797f08cd0305b4a171cba16528a0",
+      "questions": 210,
+      "annulled": [
+        15,
+        26,
+        28,
+        56,
+        162,
+        186
+      ],
+      "post_impugnation_match": true,
+      "corroboration": "https://isanidad.com/319105/sanidad-publica-las-respuestas-definitivas-del-examen-mir-2025-con-seis-preguntas-impugnadas/",
+      "original_pdf_url": null
+    },
+    "2026": {
+      "official_url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getHojaRespuestas?titulacion=M&anyo=2025&version=0",
+      "sha256": "04d412d474a1576df8ae1e85b5253c60c087d88e2501c2f93e1bd71ac1b4c7b9",
+      "questions": 210,
+      "annulled": [
+        13,
+        50,
+        64,
+        139,
+        142,
+        161,
+        208
+      ],
+      "post_impugnation_match": true,
+      "corroboration": "https://blog.promir.es/wp-content/uploads/2026/02/Respuestas-definitivas-MIR-2026-Version-de-examen-0.pdf",
+      "original_pdf_url": null,
+      "redistributed_definitive_pdf_sha256": "9e6caa7072c029659dc595cc22c63379fc2b689d5be460c7b24d1d131e2793a7",
+      "all_210_answers_match_redistributed_definitive_pdf": true
+    }
+  }
+}

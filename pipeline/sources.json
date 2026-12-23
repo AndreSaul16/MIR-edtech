@@ -1,0 +1,205 @@
+{
+  "year_convention": "Año del examen/acceso: 2026 = convocatoria 2025/2026 (anyo=2025 en Sanidad). No es la convocatoria 2026/2027, cuyo examen es en 2027.",
+  "researched_at": "2026-11-07",
+  "official_page": "https://www.sanidad.gob.es/areas/profesionesSanitarias/formacionEspecializada/home.htm",
+  "archive_page": "https://fse.sanidad.gob.es/fseweb/datosAnteriores/cuadernosExamen",
+  "legacy_page": "https://fse.sanidad.gob.es/fseweb/view/public/datosanteriores/cuadernosExamen/busquedaConvocatoria.xhtml",
+  "sources": [
+    {
+      "year": 2026,
+      "convocatoria": 2025,
+      "kind": "examen",
+      "file": "examen.pdf",
+      "url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getDatosCuadernosExamen?titulacion=M&anyo=2025&version=0&opcionSelect=C",
+      "format": "fse-base64-pdf",
+      "note": "Endpoint público actual del portal FSE; sesión anónima herapublico, Proceso-Id ce-01. Devuelve PDF en JSON/base64."
+    },
+    {
+      "year": 2026,
+      "convocatoria": 2025,
+      "kind": "imagenes",
+      "file": "imagenes.pdf",
+      "url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getDatosCuadernosExamen?titulacion=M&anyo=2025&version=0&opcionSelect=I",
+      "format": "fse-base64-pdf",
+      "note": "Endpoint público actual del portal FSE; sesión anónima herapublico, Proceso-Id ce-01. Devuelve PDF en JSON/base64."
+    },
+    {
+      "year": 2026,
+      "convocatoria": 2025,
+      "kind": "respuestas",
+      "file": "respuestas.pdf",
+      "url": null,
+      "format": "pdf",
+      "note": "No localizada URL de PDF original definitivo en el portal actual. El histórico publica la tabla oficial mediante getHojaRespuestas (entrada respuestas.json). No se fabrica un PDF oficial; se puede añadir aquí un enlace verificado o colocar manualmente el PDF definitivo versión 0."
+    },
+    {
+      "year": 2026,
+      "convocatoria": 2025,
+      "kind": "respuestas_datos",
+      "file": "respuestas.json",
+      "url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getHojaRespuestas?titulacion=M&anyo=2025&version=0",
+      "format": "json",
+      "definitive": true,
+      "note": "Tabla oficial del histórico cerrado, versión 0. Descargada de nuevo 2026-11-07 y cotejada post-impugnaciones: anuladas 13, 50, 64, 139, 142, 161, 208. Véase answer-audit.json. V_i = pregunta; RC_i explícitamente vacía = anulada. No se usan claves de terceros."
+    },
+    {
+      "year": 2025,
+      "convocatoria": 2024,
+      "kind": "examen",
+      "file": "examen.pdf",
+      "url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getDatosCuadernosExamen?titulacion=M&anyo=2024&version=0&opcionSelect=C",
+      "format": "fse-base64-pdf",
+      "note": "Endpoint público actual del portal FSE; sesión anónima herapublico, Proceso-Id ce-01. Devuelve PDF en JSON/base64."
+    },
+    {
+      "year": 2025,
+      "convocatoria": 2024,
+      "kind": "imagenes",
+      "file": "imagenes.pdf",
+      "url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getDatosCuadernosExamen?titulacion=M&anyo=2024&version=0&opcionSelect=I",
+      "format": "fse-base64-pdf",
+      "note": "Recomprobado 2026-11-07: versiones -1/0/1/2/3/4 y rutas alternativas. Versiones 0–4 devuelven el mismo PDF vacío (13.221 bytes, 1 página); -1 sin contenido JSON. URL oficial válida no localizada. No se usa el placeholder: 25 preguntas se publican como imagen_pendiente solo con --allow-missing-images. Véase DOWNLOADS.md."
+    },
+    {
+      "year": 2025,
+      "convocatoria": 2024,
+      "kind": "respuestas",
+      "file": "respuestas.pdf",
+      "url": null,
+      "format": "pdf",
+      "note": "No localizada URL de PDF original definitivo en el portal actual. El histórico publica la tabla oficial mediante getHojaRespuestas (entrada respuestas.json). No se fabrica un PDF oficial; se puede añadir aquí un enlace verificado o colocar manualmente el PDF definitivo versión 0."
+    },
+    {
+      "year": 2025,
+      "convocatoria": 2024,
+      "kind": "respuestas_datos",
+      "file": "respuestas.json",
+      "url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getHojaRespuestas?titulacion=M&anyo=2024&version=0",
+      "format": "json",
+      "definitive": true,
+      "note": "Tabla oficial del histórico cerrado, versión 0. Descargada de nuevo 2026-11-07 y cotejada post-impugnaciones: anuladas 15, 26, 28, 56, 162, 186. Véase answer-audit.json. V_i = pregunta; RC_i explícitamente vacía = anulada. No se usan claves de terceros."
+    },
+    {
+      "year": 2024,
+      "convocatoria": 2023,
+      "kind": "examen",
+      "file": "examen.pdf",
+      "url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getDatosCuadernosExamen?titulacion=M&anyo=2023&version=0&opcionSelect=C",
+      "format": "fse-base64-pdf",
+      "note": "Endpoint público actual del portal FSE; sesión anónima herapublico, Proceso-Id ce-01. Devuelve PDF en JSON/base64."
+    },
+    {
+      "year": 2024,
+      "convocatoria": 2023,
+      "kind": "imagenes",
+      "file": "imagenes.pdf",
+      "url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getDatosCuadernosExamen?titulacion=M&anyo=2023&version=0&opcionSelect=I",
+      "format": "fse-base64-pdf",
+      "note": "Endpoint público actual del portal FSE; sesión anónima herapublico, Proceso-Id ce-01. Devuelve PDF en JSON/base64."
+    },
+    {
+      "year": 2024,
+      "convocatoria": 2023,
+      "kind": "respuestas",
+      "file": "respuestas.pdf",
+      "url": null,
+      "format": "pdf",
+      "note": "No localizada URL de PDF original definitivo en el portal actual. El histórico publica la tabla oficial mediante getHojaRespuestas (entrada respuestas.json). No se fabrica un PDF oficial; se puede añadir aquí un enlace verificado o colocar manualmente el PDF definitivo versión 0."
+    },
+    {
+      "year": 2024,
+      "convocatoria": 2023,
+      "kind": "respuestas_datos",
+      "file": "respuestas.json",
+      "url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getHojaRespuestas?titulacion=M&anyo=2023&version=0",
+      "format": "json",
+      "definitive": true,
+      "note": "Tabla oficial del histórico cerrado, versión 0. Descargada de nuevo 2026-11-07 y cotejada post-impugnaciones: anuladas 64, 68, 113, 180, 206. Véase answer-audit.json. V_i = pregunta; RC_i explícitamente vacía = anulada. No se usan claves de terceros."
+    },
+    {
+      "year": 2023,
+      "convocatoria": 2022,
+      "kind": "examen",
+      "file": "examen.pdf",
+      "url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getDatosCuadernosExamen?titulacion=M&anyo=2022&version=0&opcionSelect=C",
+      "format": "fse-base64-pdf",
+      "note": "Endpoint público actual del portal FSE; sesión anónima herapublico, Proceso-Id ce-01. Devuelve PDF en JSON/base64."
+    },
+    {
+      "year": 2023,
+      "convocatoria": 2022,
+      "kind": "imagenes",
+      "file": "imagenes.pdf",
+      "url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getDatosCuadernosExamen?titulacion=M&anyo=2022&version=0&opcionSelect=I",
+      "format": "fse-base64-pdf",
+      "note": "Endpoint público actual del portal FSE; sesión anónima herapublico, Proceso-Id ce-01. Devuelve PDF en JSON/base64. Primer intento con timeout; reintento real completado y PDF validado el 2026-11-07."
+    },
+    {
+      "year": 2023,
+      "convocatoria": 2022,
+      "kind": "respuestas",
+      "file": "respuestas.pdf",
+      "url": null,
+      "format": "pdf",
+      "note": "No localizada URL de PDF original definitivo en el portal actual. El histórico publica la tabla oficial mediante getHojaRespuestas (entrada respuestas.json). No se fabrica un PDF oficial; se puede añadir aquí un enlace verificado o colocar manualmente el PDF definitivo versión 0."
+    },
+    {
+      "year": 2023,
+      "convocatoria": 2022,
+      "kind": "respuestas_datos",
+      "file": "respuestas.json",
+      "url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getHojaRespuestas?titulacion=M&anyo=2022&version=0",
+      "format": "json",
+      "definitive": true,
+      "note": "Tabla oficial del histórico cerrado, versión 0. Descargada de nuevo 2026-11-07 y cotejada post-impugnaciones: anuladas 15, 40, 128, 138. Véase answer-audit.json. V_i = pregunta; RC_i explícitamente vacía = anulada. No se usan claves de terceros."
+    },
+    {
+      "year": 2022,
+      "convocatoria": 2021,
+      "kind": "examen",
+      "file": "examen.pdf",
+      "url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getDatosCuadernosExamen?titulacion=M&anyo=2021&version=0&opcionSelect=C",
+      "format": "fse-base64-pdf",
+      "note": "Endpoint público actual del portal FSE; sesión anónima herapublico, Proceso-Id ce-01. Devuelve PDF en JSON/base64."
+    },
+    {
+      "year": 2022,
+      "convocatoria": 2021,
+      "kind": "imagenes",
+      "file": "imagenes.pdf",
+      "url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getDatosCuadernosExamen?titulacion=M&anyo=2021&version=0&opcionSelect=I",
+      "format": "fse-base64-pdf",
+      "note": "Endpoint público actual del portal FSE; sesión anónima herapublico, Proceso-Id ce-01. Devuelve PDF en JSON/base64."
+    },
+    {
+      "year": 2022,
+      "convocatoria": 2021,
+      "kind": "respuestas",
+      "file": "respuestas.pdf",
+      "url": null,
+      "format": "pdf",
+      "note": "No localizada URL de PDF original definitivo en el portal actual. El histórico publica la tabla oficial mediante getHojaRespuestas (entrada respuestas.json). No se fabrica un PDF oficial; se puede añadir aquí un enlace verificado o colocar manualmente el PDF definitivo versión 0."
+    },
+    {
+      "year": 2022,
+      "convocatoria": 2021,
+      "kind": "respuestas_datos",
+      "file": "respuestas.json",
+      "url": "https://fse.sanidad.gob.es/hera/api/datos/convocatoria/getHojaRespuestas?titulacion=M&anyo=2021&version=0",
+      "format": "json",
+      "definitive": true,
+      "note": "Tabla oficial del histórico cerrado, versión 0. Descargada de nuevo 2026-11-07 y cotejada post-impugnaciones: anuladas 120, 126, 189. Véase answer-audit.json. V_i = pregunta; RC_i explícitamente vacía = anulada. No se usan claves de terceros."
+    }
+  ],
+  "bibliography": {
+    "2026": {
+      "url": "https://blog.promir.es/wp-content/uploads/2026/01/Referencias-bibliograficas-respuestas-MIR-2026.pdf",
+      "official_url": null,
+      "publisher": "Ministerio de Sanidad",
+      "redistributor": "PROMIR",
+      "status": "Formulario previo a impugnaciones; copia institucional redistribuida por PROMIR, no descarga directa de Sanidad. La clave de este PDF NO se usa.",
+      "sha256": "cce1c37cc8898936b71b2624fa93fccc4f345694844d93174d3e560b7e2e49c4",
+      "identity": "FORMULARIO PREGUNTAS DE EXAMEN DEL AÑO 2025-26; 210 preguntas cotejadas por número y enunciado."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "compilerOptions": { "strict": true },
+  "nodeModulesDir": "none",
+  "imports": { "@supabase/supabase-js": "npm:@supabase/supabase-js@2.99.1" },
+  "tasks": {
+    "test": "deno test lib_test.ts index_test.ts",
+    "check": "deno check index.ts lib_test.ts index_test.ts"
+  }
+}

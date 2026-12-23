@@ -1,0 +1,3387 @@
+[
+  {
+    "num": 1,
+    "enunciado": "Pregunta asociada a la imagen 1. Varón de 45 años que, tras un cuadro de dos días de hiporexia, astenia leve, sensación distérmica y cefalea holocraneal, sin nauseas ni vómitos, acude a urgencias por inestabilidad en la marcha. Refiere otorrea fluctuante en oído izquierdo desde la infancia. Exploración neurológica: pares craneales normales, marcha con lateropulsión izquierda, ligera dismetría dedo-nariz con mano izquierda, Glasgow 15. En la otoscopia se observa otorrea purulenta y perforación timpánica con epitelio a nivel atical. En la analítica destaca leucocitos 12,8 x10^9/L; 81 % neutrófilos. Se muestra imagen de TC craneal. ¿Cuál de los siguientes es el diagnóstico más probable?:",
+    "opciones": [
+      "Vértigo periférico por laberintitis difusa purulenta.",
+      "Meningitis otógena izquierda.",
+      "Síndrome cerebeloso por absceso intraparenquimatoso otógeno izquierdo.",
+      "Trombosis de seno lateral por otitis media crónica colesteatomatosa izquierda."
+    ],
+    "id": "2023-001",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "imagen": "img/2023-img1.webp",
+    "asignatura": "ORL",
+    "tema": "Otitis"
+  },
+  {
+    "num": 2,
+    "enunciado": "Pregunta asociada a la imagen 2. Paciente de 80 años, con dislipemia, sin otros factores de riesgo vascular conocidos, con un cuadro de deterioro cognitivo de un año de evolución quien de manera brusca el día del ingreso presenta una hemiparesia derecha. Se activa código ictus y se traslada a su hospital de referencia, donde a su llegada se objetiva exploración neurológica con debilidad faciobraquiocrural derecha (escala NIHSS 8) y se realiza TC craneal que se muestra en la imagen. ¿Cuál de los siguientes es el diagnóstico más probable?:",
+    "opciones": [
+      "Infarto cerebral secundario a consumo de drogas tipo cocaína.",
+      "Hemorragia intraparenquimatosa profunda asociada a hipertensión no diagnosticada.",
+      "Hemorragia parietal lobar izquierda asociada a una posible angiopatia amiloide.",
+      "Hemorragia intraparenquimatosa asociada a una hemorragia subaracnoidea, por un posible traumatismo craneoencefálico."
+    ],
+    "id": "2023-002",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "imagen": "img/2023-img2.webp",
+    "asignatura": "Neurología",
+    "tema": "Deterioro cognitivo"
+  },
+  {
+    "num": 3,
+    "enunciado": "Pregunta asociada a la imagen 3. Mujer de 78 años, sin antecedentes médicos de interés, que presenta la fractura-luxación de húmero proximal mostrada en la imagen. ¿Cuál es el tratamiento más recomendable?:",
+    "opciones": [
+      "Clavo trocantérico largo acerrojado proximal y distal.",
+      "Rehabilitación intensiva inmediata sin inmovilización.",
+      "Inmovilización con yeso braquial colgante de Caldwell.",
+      "Artroplastia glenohumeral."
+    ],
+    "id": "2023-003",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "imagen": "img/2023-img3.webp",
+    "asignatura": "Traumatología",
+    "tema": "Fracturas y luxaciones"
+  },
+  {
+    "num": 4,
+    "enunciado": "Pregunta asociada a la imagen 4. Mujer de 51 años con antecedentes de diabetes mellitus tipo I e hipertensión arterial de larga evolución. En tratamiento sustitutivo renal mediante hemodiálisis desde hace 14 años como consecuencia de una enfermedad renal crónica estadio 5. Durante una de las sesiones de diálisis refiere dolor centrotorácico y disnea de aparición súbita. Las constantes hemodinámicas son normales. Se pauta nitroglicerina intravenosa para la corrección del dolor torácico, que cede en unos quince minutos. Se muestran los electrocardiogramas realizados con y sin dolor torácico. No hubo elevación posterior de enzimas de necrosis miocárdica. ¿Cuál es el diagnóstico de sospecha y la actitud a seguir?:",
+    "opciones": [
+      "Síndrome coronario agudo sin elevación del segmento ST, de alto riesgo. Debe ingresar en una unidad con vigilancia electrocardiográfica continua con recomendación de coronariografía temprana (≤48 h).",
+      "Síndrome coronario agudo sin elevación del segmento ST, de riesgo moderado. Debe ingresar en una unidad con vigilancia electrocardiográfica continua, con recomendación inicial de coronariografía diferida (>48 h).",
+      "Síndrome coronario agudo sin elevación del segmento ST, de bajo riesgo. Debe ingresar en planta de hospitalización convencional con recomendación de prueba de inducción de isquemia antes del alta hospitalaria y coronariografía diferida según resultado.",
+      "Los cambios electrocardiográficos no son diagnósticos de síndrome coronario agudo y se consideran secundarios a la hemodiálisis. No precisa ingreso hospitalario."
+    ],
+    "id": "2023-004",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "imagen": "img/2023-img4.webp",
+    "asignatura": "Nefrología",
+    "tema": "Diálisis y trasplante"
+  },
+  {
+    "num": 5,
+    "enunciado": "Pregunta asociada a la imagen 5. Varón de 57 años, sin factores de riesgo cardiovascular conocidos, que acude a su consulta aquejando disnea de esfuerzo estable de varios meses de evolución. Aporta electrocardiograma de 12 derivaciones (imagen) y en la exploración física se ausculta un soplo sistólico en borde paraesternal izquierdo, cuya intensidad y duración aumentan durante la maniobra de Valsalva. De entre las siguientes patologías cardiacas ¿cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "Insuficiencia tricuspídea.",
+      "Estenosis aórtica.",
+      "Miocardiopatía hipertrófica.",
+      "Insuficiencia mitral."
+    ],
+    "id": "2023-005",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "imagen": "img/2023-img5.webp",
+    "asignatura": "Cardiología",
+    "tema": "Insuficiencia cardíaca"
+  },
+  {
+    "num": 6,
+    "enunciado": "Pregunta asociada a la imagen 6. Varón de 39 años, fumador de 20 cigarrillos al día, con antecedentes de un infarto agudo de miocardio inferior a los 38 años. En el cateterismo se observó una lesión en la coronaria derecha proximal y se implantó un stent fármacoactivo. La FEVI era normal. Está en tratamiento con atorvastatina 80 mg/día, ácido acetilsalicílico 100 mg/día y bisoprolol 2,5 mg/día. Realiza dieta adecuada y ejercicio y está asintomático desde el punto de vista cardiovascular. Aporta analítica con lipoproteína (a) 380 nmol/L (valor normal hasta 125 nmol/L), colesterol total 238 mg/dL, HDL 45 mg/dL, LDL 132 mg/dL y TG 142 mg/dL. En la exploración física se observa el siguiente hallazgo (ver imagen). Además de insistirle en que deje de fumar ¿cuál de las siguientes recomendaciones es más adecuada?:",
+    "opciones": [
+      "Para llegar a los objetivos de tratamiento de la dislipemia, añadir ezetimiba.",
+      "Añadir un inhibidor de la PCSK9 y solicitar un test genético de hipercolesterolemia familiar.",
+      "Enviarle al oftalmólogo para descartar una enfermedad de Wilson.",
+      "Añadir niacina para disminuir la lipoproteína (a)."
+    ],
+    "id": "2023-006",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "imagen": "img/2023-img6.webp",
+    "asignatura": "Endocrinología",
+    "tema": "Dislipidemias"
+  },
+  {
+    "num": 7,
+    "enunciado": "Pregunta asociada a la imagen 7. Varón de 60 años, fumador activo, que presenta tos y expectoración diaria de años de evolución, ocasionalmente hemoptoica. En los últimos meses se añade disnea progresiva. Presenta acropaquia y en la auscultación pulmonar destacan roncus y sibilantes teleinspiratorios en pulmón izquierdo. La TC pulmonar de alta resolución se muestra en la imagen adjunta. ¿Cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "Carcinoma quístico.",
+      "Enfisema pulmonar.",
+      "Tuberculosis cavitada.",
+      "Bronquiectasias."
+    ],
+    "id": "2023-007",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "imagen": "img/2023-img7.webp",
+    "asignatura": "Neumología",
+    "tema": "Cáncer de pulmón"
+  },
+  {
+    "num": 8,
+    "enunciado": "Pregunta asociada a la imagen 8. Mujer de 82 años que acude a urgencias por un cuadro de dolor abdominal localizado en flanco derecho, irradiado a espalda y febrícula de 37,3 ºC. Se realiza ecografía abdominal que en hipocondrio derecho muestra los resultados de la imagen. ¿Cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "Colecistitis aguda.",
+      "Enfermedad de Caroli.",
+      "Vesícula en porcelana.",
+      "Cólico biliar."
+    ],
+    "id": "2023-008",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "imagen": "img/2023-img8.webp",
+    "asignatura": "Radiología",
+    "tema": "Ecografía"
+  },
+  {
+    "num": 9,
+    "enunciado": "Pregunta asociada a la imagen 9. En relación con la patología que se observa en la imagen, es correcto que:",
+    "opciones": [
+      "Su forma de debut más frecuente es un sangrado menstrual.",
+      "La citología no es útil en el diagnóstico pero sí en el seguimiento.",
+      "Es más frecuente en mujeres jóvenes.",
+      "Uno de los factores de riesgo más importantes es el tabaco."
+    ],
+    "id": "2023-009",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "imagen": "img/2023-img9.webp",
+    "asignatura": "Radiología",
+    "tema": "General"
+  },
+  {
+    "num": 10,
+    "enunciado": "Pregunta asociada a la imagen 10. Varón de 38 años de origen centroafricano que presenta el siguiente frotis. Respecto a la enfermedad que sospecha, señale la respuesta correcta:",
+    "opciones": [
+      "La esplenomegalia es un hallazgo frecuente en los cuadros de larga evolución.",
+      "Puede producir episodios dolorosos por crisis oclusivas vasculares.",
+      "Es debida a un defecto congénito en las proteínas de la membrana eritrocitaria.",
+      "En el examen del frotis sanguíneo se observa trombopenia y numerosos esquistocitos."
+    ],
+    "id": "2023-010",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "imagen": "img/2023-img10.webp",
+    "asignatura": "Radiología",
+    "tema": "General"
+  },
+  {
+    "num": 11,
+    "enunciado": "Pregunta asociada a la imagen 11. Varón de 32 años que está recibiendo profilaxis pre-exposición al VIH. Consulta por presentar desde hace dos días proctalgia intensa, afectación del estado general y fiebre. En la exploración se palpan adenopatías inguinales y se observan las lesiones cutáneas perianales que se muestran en la imagen. ¿Cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "Viruela del mono.",
+      "Herpes genital.",
+      "Sífilis primaria.",
+      "Lesiones por primoinfección por VIH."
+    ],
+    "id": "2023-011",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "imagen": "img/2023-img11.webp",
+    "asignatura": "Infecciosas",
+    "tema": "VIH y sida"
+  },
+  {
+    "num": 12,
+    "enunciado": "Pregunta asociada a la imagen 12. Varón de 54 años con antecedentes de asma bronquial. En una TC torácica de control se observan lesiones hepáticas calcificadas. Se completa el estudio con una TC abdominal donde se identifican 3 lesiones quísticas hepáticas. Se realiza enucleación de las 3 lesiones, que miden 8, 3 y 3 cm. En el estudio microscópico se observan membranas acelulares. Se muestra la macroscopia de una de las lesiones. ¿Cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "Hemangioma complicado.",
+      "Hepatocarcinoma calcificado.",
+      "Quiste hidatídico.",
+      "Metástasis hepática necrótica."
+    ],
+    "id": "2023-012",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "imagen": "img/2023-img12.webp",
+    "asignatura": "Radiología",
+    "tema": "Radiología abdominal"
+  },
+  {
+    "num": 13,
+    "enunciado": "Pregunta asociada a la imagen 13. Niña recién nacida pretérmino de 25 semanas con insuficiencia respiratoria grave en el postparto inmediato. Se inicia la reanimación, pero a los 30 minutos empeora y fallece. ¿Cuál es el diagnóstico histopatológico de la imagen?:",
+    "opciones": [
+      "Aspiración de meconio.",
+      "Neumonía intraútero.",
+      "Malformación pulmonar.",
+      "Enfermedad de la membrana hialina."
+    ],
+    "id": "2023-013",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "imagen": "img/2023-img13.webp",
+    "asignatura": "Pediatría",
+    "tema": "Neonatología"
+  },
+  {
+    "num": 14,
+    "enunciado": "Pregunta asociada a la imagen 14. Ante estas imágenes del colon, con la mucosa desflecada y formaciones polipoides en la macroscopia y el estudio histopatológico que se muestra, el diagnóstico más probable es:",
+    "opciones": [
+      "Enfermedad crónica inflamatoria intestinal tipo colitis ulcerosa.",
+      "Colitis infecciosa parasitaria.",
+      "Poliposis intestinal.",
+      "Linfoma intestinal."
+    ],
+    "id": "2023-014",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "imagen": "img/2023-img14.webp",
+    "asignatura": "Anatomía Patológica",
+    "tema": "Inflamación y reparación"
+  },
+  {
+    "num": 15,
+    "enunciado": "Pregunta asociada a la imagen 15. Mujer de 70 años con antecedente de oclusión intestinal por bezoar en 2019 y dilatación del colédoco y de la vía biliar intrahepática de causa desconocida. En una TC reciente se evidencia una lesión quística con áreas sólidas de 28 cm, localizada en la cabeza del páncreas, en conexión con el conducto de Wirsung sin condicionar dilatación del mismo. No hay signos de infiltración local ni metástasis a distancia. Se decide realizar una duodenopancreatectomía cefálica. Se muestra una imagen macroscópica y una imagen microscópica de la lesión. ¿Cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "Neoplasia mucinosa quística.",
+      "Neoplasia mucinosa papilar intraductal de rama secundaria.",
+      "Neoplasia sólida-pseudopapilar.",
+      "Neoplasia mucinosa papilar intraductal con componente invasivo de rama principal."
+    ],
+    "id": "2023-015",
+    "anio": 2023,
+    "correcta": null,
+    "reserva": false,
+    "imagen": "img/2023-img15.webp",
+    "asignatura": "Digestivo",
+    "tema": "Vía biliar"
+  },
+  {
+    "num": 16,
+    "enunciado": "Pregunta asociada a la imagen 16. Varón de 40 años diabético e hipertenso que acude por presentar desde hace 3 meses lesiones eritematosas descamativas en las palmas y las plantas de entre 0,5 y 2 cm, asintomáticas. No tiene otras lesiones en el momento actual. ¿Ante este cuadro clínico, cuál de estas entidades sería la MENOS PROBABLE?:",
+    "opciones": [
+      "Psoriasis.",
+      "Liquen plano.",
+      "Sífilis.",
+      "Gonorrea."
+    ],
+    "id": "2023-016",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "imagen": "img/2023-img16.webp",
+    "asignatura": "Dermatología",
+    "tema": "Dermatosis inflamatorias"
+  },
+  {
+    "num": 17,
+    "enunciado": "Pregunta asociada a la imagen 17. Mujer de 65 años que consulta porque en los últimos dos años ha ido notando pérdida del cabello en la línea anterior de implantación del cuero cabelludo (temporal y frontal), junto a la pérdida completa de las cejas. En la exploración de las mejillas y el mentón se aprecian pequeñas pápulas del color de la piel. Ante este cuadro clínico y la imagen que se muestra señale la respuesta correcta:",
+    "opciones": [
+      "Se trata de una alopecia reversible.",
+      "Es más frecuente en hombres.",
+      "La histopatología es similar a la del liquen plano pilaris.",
+      "Es un tipo poco frecuente de alopecia androgénica."
+    ],
+    "id": "2023-017",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "imagen": "img/2023-img17.webp",
+    "asignatura": "Dermatología",
+    "tema": "General"
+  },
+  {
+    "num": 18,
+    "enunciado": "Pregunta asociada a la imagen 18. Varón de 66 años, fumador, que es diagnosticado de carcinoma epidermoide de pulmón por biopsia de un nódulo pulmonar de 1 cm. Se realiza estudio de extensión con PET-TC tras la administración de 18F-FDG cuyas imágenes se muestran en proyección de intensidad máxima (MIP), corte axial y corte coronal a nivel del nódulo. ¿Cuál es la estadificación más probable?:",
+    "opciones": [
+      "T1N1M0.",
+      "T1N0M0.",
+      "T1N0M1.",
+      "T2N0M0."
+    ],
+    "id": "2023-018",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "imagen": "img/2023-img18.webp",
+    "asignatura": "Neumología",
+    "tema": "Cáncer de pulmón"
+  },
+  {
+    "num": 19,
+    "enunciado": "Pregunta asociada a la imagen 19. Varón de 13 años en estudio por tumoración dolorosa en costado izquierdo. En la TC de tórax se confirma una lesión en el arco anterior de la 5ª costilla izquierda con masa de partes blandas y datos radiológicos de agresividad. La analítica no muestra alteraciones significativas. Se realiza biopsia ecoguiada, compatible con un tumor costal maligno con perfil inmunohistoquímico congruente con sarcoma de Ewing. Se realiza una gammagrafía ósea para estudio de extensión cuya imagen se muestra. Señale la afirmación correcta:",
+    "opciones": [
+      "Es una gammagrafía ósea normal.",
+      "No está indicada la gammagrafía ósea en el estudio de extensión, ya que el sarcoma de Ewing no desarrolla metástasis óseas.",
+      "Existe afectación ósea metastásica diseminada.",
+      "El único hallazgo anormal es el acúmulo patológico del radiotrazador en el tumor costal conocido."
+    ],
+    "id": "2023-019",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "imagen": "img/2023-img19.webp",
+    "asignatura": "Anatomía Patológica",
+    "tema": "Lesión celular"
+  },
+  {
+    "num": 20,
+    "enunciado": "Pregunta asociada a la imagen 20. Mujer de 50 años con antecedentes de cáncer de mama libre de enfermedad, que refiere cefalea y alteraciones visuales de instauración progresiva, sin respuesta al tratamiento analgésico. Se le realiza la resonancia magnética que se muestra. ¿Cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "Glioblastoma multiforme.",
+      "Macroadenoma hipofisario.",
+      "Quiste aracnoideo.",
+      "Metástasis."
+    ],
+    "id": "2023-020",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "imagen": "img/2023-img20.webp",
+    "asignatura": "Radiología",
+    "tema": "Resonancia magnética"
+  },
+  {
+    "num": 21,
+    "enunciado": "Pregunta asociada a la imagen 21. Mujer de 26 años que desde hace 6 días presenta dolor en fosa iliaca derecha. La palpación es dolorosa en esa zona. La analítica muestra 17.000 leucocitos, con neutrófilos 88 %. Se muestra la TC de abdomen. ¿De los siguientes cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "Ooforitis.",
+      "Apendicitis.",
+      "Diverticulitis.",
+      "Absceso de ciego."
+    ],
+    "id": "2023-021",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "imagen": "img/2023-img21.webp",
+    "asignatura": "Anatomía",
+    "tema": "Abdomen"
+  },
+  {
+    "num": 22,
+    "enunciado": "Pregunta asociada a la imagen 22. Varón de 75 años con dolor abdominal intermitente, dispepsia y pérdida de peso. Se realiza TC abdominal con contraste de la que se muestra una imagen. Además de la observación casual de un quiste renal izquierdo ¿cuál de los siguientes hallazgo se encuentra?:",
+    "opciones": [
+      "Tumoración en cola pancreática con calcificaciones e invasión tumoral de arteria esplénica.",
+      "Calcificaciones pancreáticas difusas en cuerpo y cola pancreática, indicativas de pancreatitis aguda.",
+      "Tumoración en cabeza pancreática con calcificaciones e invasión tumoral de arteria esplénica.",
+      "Calcificaciones pancreáticas difusas en cuerpo y cola pancreática, indicativas de pancreatitis crónica."
+    ],
+    "id": "2023-022",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "imagen": "img/2023-img22.webp",
+    "asignatura": "Radiología",
+    "tema": "Radiología abdominal"
+  },
+  {
+    "num": 23,
+    "enunciado": "Pregunta asociada a la imagen 23. Varón de 80 años, sin antecedentes de interés, que refiere dolor cervical progresivo e incapacitante que no cede con tratamiento analgésico. En la imagen de TC ¿cuál es el diagnóstico más probable y su posible origen?:",
+    "opciones": [
+      "Espondilosis de origen degenerativo.",
+      "Espondilodiscitis de origen infeccioso.",
+      "Metástasis blásticas por un cáncer de próstata.",
+      "Metástasis líticas por un cáncer de pulmón."
+    ],
+    "id": "2023-023",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "imagen": "img/2023-img23.webp",
+    "asignatura": "Ginecología y Obstetricia",
+    "tema": "Patología cervical"
+  },
+  {
+    "num": 24,
+    "enunciado": "Pregunta asociada a la imagen 24. Mujer de 36 años sin antecedentes de interés que acude a urgencias por molestias retroesternales con la deglución, sin fiebre ni clínica infecciosa. Refiere un cuadro de años de evolución de episodios intermitentes de detención alimentaria a nivel retroesternal tras la ingesta de sólidos y líquidos. Se acompaña de pérdida de peso progresiva. La analítica sanguínea es normal. En la radiografía de tórax se observa ensanchamiento mediastínico, por lo que se realiza la TC torácica con contraste intravenoso que se muestra en la imagen. ¿Cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "Acalasia.",
+      "Gran divertículo esofágico de Zenker.",
+      "Espasmo esofágico difuso.",
+      "Retención alimentaria por tumor submucoso (leiomioma) obstructivo en tercio distal esofágico."
+    ],
+    "id": "2023-024",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "imagen": "img/2023-img24.webp",
+    "asignatura": "Radiología",
+    "tema": "Radiografía simple"
+  },
+  {
+    "num": 25,
+    "enunciado": "Pregunta asociada a la imagen 25. Mujer de 58 años con un cuadro de meses de evolución de tos, odinofagia y carraspeo, que consulta por presentar esputos hemoptoicos. No refiere fiebre ni disnea. Exfumadora hace más de 30 años (fumó durante 10 años 1 paq/día). La analítica es normal. Se muestra la radiografía de tórax póstero-anterior. ¿Qué hallazgo se encuentra?:",
+    "opciones": [
+      "Atelectasia de lóbulo inferior izquierdo.",
+      "Derrame pleural subpulmonar izquierdo.",
+      "Hernia de Bochdalek o defecto diafragmático posterior izquierdo.",
+      "Hiperinsuflación pulmonar derecha por bronquiectasias e impactos mucosos basales."
+    ],
+    "id": "2023-025",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "imagen": "img/2023-img25.webp",
+    "asignatura": "Radiología",
+    "tema": "Radiografía simple"
+  },
+  {
+    "num": 26,
+    "enunciado": "En un paciente con síndrome nefrótico es posible encontrar una de las siguientes alteraciones plasmáticas en el perfil lipoproteico:",
+    "opciones": [
+      "Disminución de las lipoproteínas de muy baja densidad (VLDL).",
+      "Aumento de la apolipoproteína B-100.",
+      "Aumento de la apolipoproteína A-I.",
+      "Aumento de la actividad lipoproteínlipasa (LPL)."
+    ],
+    "id": "2023-026",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Endocrinología",
+    "tema": "Dislipidemias"
+  },
+  {
+    "num": 27,
+    "enunciado": "En relación con el metabolismo de compuestos nitrogenados, el músculo esquelético es capaz de:",
+    "opciones": [
+      "Sintetizar de forma limitada urea en situaciones de disfunción hepática para paliar la toxicidad del amoníaco.",
+      "Utilizar los alfa-cetoácidos derivados de los aminoácidos ramificados como fuente energética.",
+      "Producir alanina por transaminación a partir de piruvato y ácido aspártico, particularmente en determinadas situaciones de ayuno.",
+      "Elaborar creatina utilizando glicina, ATP y amoníaco para obtener creatin-fosfato como reserva energética y posibilitar su uso durante el ejercicio."
+    ],
+    "id": "2023-027",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Bioquímica",
+    "tema": "Metabolismo nitrogenado"
+  },
+  {
+    "num": 28,
+    "enunciado": "En la glucogenosis de tipo Ia (enfermedad de von Gierke) por déficit de glucosa-6-fosfatasa es característico:",
+    "opciones": [
+      "El aumento de glucógeno muscular.",
+      "La hipouricemia por reducción en la reabsorción renal de ácido úrico.",
+      "El aumento del lactato plasmático.",
+      "La disminución de la síntesis hepática de triglicéridos."
+    ],
+    "id": "2023-028",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Bioquímica",
+    "tema": "General"
+  },
+  {
+    "num": 29,
+    "enunciado": "En relación con las presiones que originan el movimiento de entrada y salida de aire en los pulmones en una persona sana, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "La aspiración continua del exceso de líquidos hacia los conductos linfáticos mantiene una ligera presión negativa entre la superficie visceral del pulmón y la superficie pleural parietal de la cavidad torácica.",
+      "Durante la inspiración normal, la presión pleural se hace más negativa.",
+      "Durante la espiración normal, la presión alveolar disminuye con respecto al valor de la presión atmosférica.",
+      "La presión transpulmonar (presión alveolar menos presión pleural) tiende a colapsar los pulmones durante el ciclo respiratorio completo."
+    ],
+    "id": "2023-029",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Psiquiatría",
+    "tema": "Trastornos de personalidad"
+  },
+  {
+    "num": 30,
+    "enunciado": "El flujo sanguíneo turbulento tiende a aumentar en proporción directa a todos los siguientes factores EXCEPTO UNO. Señale cuál:",
+    "opciones": [
+      "Viscosidad de la sangre.",
+      "Velocidad del flujo sanguíneo.",
+      "Diámetro del vaso sanguíneo.",
+      "Densidad de la sangre."
+    ],
+    "id": "2023-030",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Medicina Familiar y Comunitaria",
+    "tema": "General"
+  },
+  {
+    "num": 31,
+    "enunciado": "En relación con la regulación del intercambio de líquido y del equilibrio osmótico entre los líquidos intracelular y extracelular en una situación fisiológica, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "La distribución del líquido entre los compartimentos intracelular y extracelular está determinada sobre todo por el efecto osmótico de los iones más pequeños.",
+      "Alrededor del 80 % de la osmolaridad total del líquido intersticial y del plasma se debe a los iones sodio y cloro.",
+      "Alrededor del 50 % de la osmolaridad en el líquido intracelular se debe a los iones calcio.",
+      "Cambios relativamente pequeños en la concentración de solutos no difusibles en el líquido extracelular pueden causar grandes cambios en el volumen celular."
+    ],
+    "id": "2023-031",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Nefrología",
+    "tema": "Equilibrio ácido-base"
+  },
+  {
+    "num": 32,
+    "enunciado": "Señala la respuesta correcta respecto a la reabsorción renal de sodio:",
+    "opciones": [
+      "En el asa ascendente de Henle se reabsorbe sodio, sin reabsorber agua.",
+      "En el túbulo colector se reabsorbe un 20 % del sodio.",
+      "La mayor reabsorción de sodio se produce en el túbulo distal.",
+      "La reabsorción de sodio en el túbulo proximal está mediada por la aldosterona."
+    ],
+    "id": "2023-032",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Nefrología",
+    "tema": "Trastornos hidroelectrolíticos"
+  },
+  {
+    "num": 33,
+    "enunciado": "¿Cómo se denomina el inicio progresivamente más precoz y el incremento de la gravedad de las manifestaciones clínicas de una enfermedad a lo largo de las sucesivas generaciones?:",
+    "opciones": [
+      "Penetrancia variable.",
+      "Anticipación genética.",
+      "Anticipación alélica.",
+      "Penetrancia completa."
+    ],
+    "id": "2023-033",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Genética",
+    "tema": "Consejo genético"
+  },
+  {
+    "num": 34,
+    "enunciado": "En relación con el papel de la inmunoglobulina A (IgA) en la defensa frente a patógenos, señale la respuesta INCORRECTA:",
+    "opciones": [
+      "La IgA activa la vía clásica del complemento contribuyendo a la eliminación de bacterias extracelulares.",
+      "La IgA pasa de la madre al recién nacido durante la lactancia contribuyendo a la protección de las mucosas del neonato.",
+      "La IgA puede atravesar la barrera epitelial de las mucosas uniéndose al receptor poli-Ig (pIgR) siendo la inmunoglobulina más abundante en las mucosas.",
+      "El déficit selectivo de IgA es la inmunodeficiencia más frecuente (aproximadamente 1:400) y la mayoría de los casos son asintomáticos."
+    ],
+    "id": "2023-034",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Inmunología",
+    "tema": "Inmunodeficiencias"
+  },
+  {
+    "num": 35,
+    "enunciado": "Entre las nuevas medidas de protección contra el COVID-19 se incluye el uso de terapias basadas en anticuerpos monoclonales frente la proteína S (spike) del SARS-CoV-2 (tixagevimab y cilgavimab). Este tratamiento:",
+    "opciones": [
+      "Es una forma de inmunización activa cuyo resultado depende de la activación de linfocitos memoria.",
+      "Está indicado en pacientes inmunodeprimidos, como los pacientes con trasplante de órganos.",
+      "Confiere protección durante un período de tiempo aproximado de dos años.",
+      "Induce memoria inmunológica basada en la activación de linfocitos B."
+    ],
+    "id": "2023-035",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Inmunología",
+    "tema": "Inmunología del trasplante"
+  },
+  {
+    "num": 36,
+    "enunciado": "Las células T reguladoras (CD4+, CD25+, FoxP3+) se encuentran con frecuencia en el infiltrado de tumores sólidos. Estas células:",
+    "opciones": [
+      "Se consideran marcadores de buen pronóstico en el desarrollo del tumor.",
+      "Contribuyen a la defensa inmune antitumoral.",
+      "Producen interferón gamma que contribuye a la activación de linfocitos citotóxicos.",
+      "Producen interleucina-10 que contribuye a un microambiente tumoral inmunosupresor."
+    ],
+    "id": "2023-036",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Oncología",
+    "tema": "Tumores digestivos"
+  },
+  {
+    "num": 37,
+    "enunciado": "El síndrome de hiper-IgM, una inmunodeficiencia primaria asociada a diferentes mutaciones en las moléculas CD40 o su ligando CD40L, se caracteriza porque:",
+    "opciones": [
+      "Los pacientes presentan niveles elevados de IgM mientras que mantienen niveles normales de IgG e IgA en suero.",
+      "Presentan un defecto de la diferenciación de los linfocitos B en la médula ósea con aumento de linfocitos B inmaduros que expresan la cadena mu intracitoplasmática.",
+      "Existe un defecto en el proceso de colaboración entre linfocitos T y B necesario para el cambio de isotipo de las inmunoglobulinas.",
+      "Existe un defecto en el proceso de reordenamiento de los genes V de las inmunoglobulinas."
+    ],
+    "id": "2023-037",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Genética",
+    "tema": "Genética molecular"
+  },
+  {
+    "num": 38,
+    "enunciado": "Entre los avances en inmunoterapia antitumoral se incluye el uso de linfocitos T modificados para que expresen un receptor CAR (chimeric antigen receptor, receptor quimérico para el antígeno), denominados CAR-T. En relación con las células CAR-T para el tratamiento de linfomas y leucemias que expresan CD19, señale la respuesta INCORRECTA:",
+    "opciones": [
+      "El elemento de reconocimiento del receptor CAR está basado en fragmentos variables de anticuerpos anti-CD19 (single-chain variable fragments, scFvs).",
+      "El receptor CAR posee un dominio intracelular responsable de la transmisión de señales.",
+      "Entre los efectos secundarios graves de este tratamiento se encuentra el síndrome de liberación de citocinas.",
+      "El reconocimiento del antígeno por el receptor CAR depende de las moléculas de histocompatibilidad (HLA) clase I en la célula tumoral."
+    ],
+    "id": "2023-038",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Inmunología",
+    "tema": "Inmunoterapia"
+  },
+  {
+    "num": 39,
+    "enunciado": "Apicultor de 50 años que presenta reacciones sistémicas graves (anafilaxia) tras picaduras de abejas y en quien se demuestra positividad al veneno de Apis mellifera mediante pruebas cutáneas en intradermorreacción e IgE específica en suero. ¿Qué tratamiento etiológico está indicado?:",
+    "opciones": [
+      "Entrenamiento del paciente en el empleo de autoinyectores de adrenalina.",
+      "Educación del paciente en el uso de antihistamínicos bucodispersables, broncodilatadores en aerosol presurizado y corticoides orales.",
+      "Inmunoterapia específica subcutánea con extracto de Apis mellifera al 100%.",
+      "Empleo de fármacos inmunomodulares tipo ciclosporina oral."
+    ],
+    "id": "2023-039",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Dermatología",
+    "tema": "Infecciones cutáneas"
+  },
+  {
+    "num": 40,
+    "enunciado": "En relación con la esofagitis eosinofílica, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "El diagnóstico de certeza se realiza mediante endoscopia digestiva alta y biopsia.",
+      "El tratamiento inicial es recomendar dieta de eliminación de aquellos alimentos en los que se demuestran reacciones positivas in vivo o in vitro.",
+      "La inflamación subyacente indica un mecanismo patogénico de hipersensibilidad Th1.",
+      "La inmunoterapia específica frente a los alérgenos respiratorios y alimentarios a los que se ha demostrado sensibilización es una práctica habitual."
+    ],
+    "id": "2023-040",
+    "anio": 2023,
+    "correcta": null,
+    "reserva": false,
+    "asignatura": "Digestivo",
+    "tema": "Esófago"
+  },
+  {
+    "num": 41,
+    "enunciado": "En una enfermedad genética con un patrón de herencia autosómico recesivo el riesgo de la enfermedad en una futura descendencia cuando ambos padres son portadores es:",
+    "opciones": [
+      "25 % en cada embarazo independiente del sexo de la descendencia.",
+      "50 % en cada embarazo de un hijo varón.",
+      "50 % en cada embarazo de una hija mujer.",
+      "50 % en cada embarazo independiente del sexo de la descendencia."
+    ],
+    "id": "2023-041",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Genética",
+    "tema": "Consejo genético"
+  },
+  {
+    "num": 42,
+    "enunciado": "En un determinado gen la secuencia de ADN se transcribe para formar el ARN maduro y este ARN maduro se traduce para formar la proteína. ¿A qué región (secuencia) de la estructura de un gen se denomina intrón?:",
+    "opciones": [
+      "A la que inicia la transcripción para formar el ARN",
+      "A la que no está presente en el ARN maduro.",
+      "A la que se transcribe para estar presente en el ARN maduro y dar lugar a la proteína.",
+      "A la que regula la expresión del gen."
+    ],
+    "id": "2023-042",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Genética",
+    "tema": "General"
+  },
+  {
+    "num": 43,
+    "enunciado": "Para establecer si el consumo habitual de alimentos ultraprocesados (e.g. embutidos) se asocia a mayor riesgo del síndrome de fragilidad en adultos mayores, se selecciona a 5.000 personas mayores de 70 años que viven en sus domicilios, se les pregunta por su dieta habitual y se identifica el consumo de ultraprocesados en cada uno de ellos. Se realiza un seguimiento durante 3 años para identificar quiénes desarrollan el síndrome de fragilidad por primera vez. Señale la respuesta correcta sobre el diseño de este estudio:",
+    "opciones": [
+      "Es un estudio de cohortes, porque se sigue a sujetos clasificados según su exposición para identificar el riesgo de un problema de salud.",
+      "Es un ensayo de campo, porque se realiza con personas que no son pacientes.",
+      "Es un estudio ecológico, porque incluye a un grupo muy amplio de población.",
+      "Es un estudio de casos y controles, en el que los casos toman muchos alimentos ultraprocesados y los controles toman muy pocos."
+    ],
+    "id": "2023-043",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Geriatría",
+    "tema": "Fragilidad"
+  },
+  {
+    "num": 44,
+    "enunciado": "Sobre los errores sistemáticos en los estudios observacionales, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "Se clasifican en sesgos de selección, de información y de análisis.",
+      "Se pueden evitar aumentando el tamaño muestral.",
+      "Pueden modificar la magnitud del efecto investigado.",
+      "Pueden afectar a la validez interna del estudio."
+    ],
+    "id": "2023-044",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Bioquímica",
+    "tema": "Errores congénitos del metabolismo"
+  },
+  {
+    "num": 45,
+    "enunciado": "El valor predictivo negativo de una prueba diagnóstica es del 92 %. ¿Cómo debe interpretarse dicho resultado?:",
+    "opciones": [
+      "De cada 100 resultados negativos, 92 corresponderán a personas sanas.",
+      "De cada 100 personas sanas, en 92 de ellos el resultado de la prueba será negativo.",
+      "De cada 100 enfermos, en 8 de ellos el resultado de la prueba será negativo.",
+      "De cada 100 resultados positivos, 8 de ellos corresponderán a enfermos."
+    ],
+    "id": "2023-045",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "Pruebas diagnósticas"
+  },
+  {
+    "num": 46,
+    "enunciado": "El motivo por el que una intervención tiene un grado de recomendación \"fuerte\" en una guía de práctica clínica es que:",
+    "opciones": [
+      "Tiene más beneficios que riesgos.",
+      "Está basada en un alto nivel de evidencia.",
+      "Tiene un bajo coste.",
+      "Es la preferida por los pacientes."
+    ],
+    "id": "2023-046",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Radiología",
+    "tema": "Radiología intervencionista"
+  },
+  {
+    "num": 47,
+    "enunciado": "¿En cuál de las siguientes enfermedades debemos aplicar precauciones de aislamiento por contacto y aire (aerosoles)?:",
+    "opciones": [
+      "Sarampión.",
+      "Tuberculosis.",
+      "Norovirus.",
+      "Varicela."
+    ],
+    "id": "2023-047",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Infecciosas",
+    "tema": "Tuberculosis"
+  },
+  {
+    "num": 48,
+    "enunciado": "En el diagrama de bosque (forest plot) que muestra los resultados de una revisión sistemática de estudios, el cuadrado que aparece al lado de cada estudio es:",
+    "opciones": [
+      "El tamaño de cada estudio.",
+      "El estimador de interés (como el riesgo relativo) de cada estudio.",
+      "El intervalo de confianza del estimador de interés en cada estudio.",
+      "El peso de cada estudio cuando se realiza un metaanálisis de dichos estudios."
+    ],
+    "id": "2023-048",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Gestión",
+    "tema": "Calidad asistencial"
+  },
+  {
+    "num": 49,
+    "enunciado": "En la valoración del riesgo de sesgo de un estudio epidemiológico se considera uno de los siguientes criterios:",
+    "opciones": [
+      "Insuficiente tamaño muestral.",
+      "La excesiva amplitud del intervalo de confianza del 95 % del principal resultado del estudio.",
+      "La falta de significación estadística de los resultados.",
+      "Errores de medida en alguna de las principales variables."
+    ],
+    "id": "2023-049",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "Diseños epidemiológicos"
+  },
+  {
+    "num": 50,
+    "enunciado": "La mejor estrategia preventiva para ralentizar la progresión de la enfermedad en un fumador diagnosticado de EPOC es lograr el objetivo de cesación tabáquica. La siguiente medida NO se incluye en los protocolos actuales de primera elección para el tratamiento de refuerzo de la abstención tabáquica, porque faltan estudios demostrativos sobre su eficacia clínica y seguridad:",
+    "opciones": [
+      "Parche cutáneo de nicotina.",
+      "Bupropión.",
+      "Vareniclina.",
+      "Cigarrillo electrónico."
+    ],
+    "id": "2023-050",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "Pruebas diagnósticas"
+  },
+  {
+    "num": 51,
+    "enunciado": "Las vacunas conjugadas:",
+    "opciones": [
+      "Son vacunas de virus y bacterias combinadas para hacerlas menos inmunógenas y que provoquen menos efectos secundarios.",
+      "Son vacunas de virus enteros conjugadas con un polisacárido para poder combinarlas y hacer la trivalente o tetravalente vírica.",
+      "Son vacunas bacterianas conjugadas con un polisacárido para poder combinarlas y hacer vacunas penta o hexavalentes.",
+      "Son vacunas polisacáridas conjugadas con una proteína para hacerla dependiente de linfocitos T y lograr memoria inmunológica a largo plazo."
+    ],
+    "id": "2023-051",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Inmunología",
+    "tema": "Inmunología del trasplante"
+  },
+  {
+    "num": 52,
+    "enunciado": "Un ensayo clínico en el cual los participantes se asignan por azar a una de varias intervenciones clínicas se conoce como:",
+    "opciones": [
+      "Ensayo doble ciego.",
+      "Ensayo controlado no aleatorizado.",
+      "Ensayo controlado aleatorizado.",
+      "Ensayo de superioridad."
+    ],
+    "id": "2023-052",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Radiología",
+    "tema": "Radiología intervencionista"
+  },
+  {
+    "num": 53,
+    "enunciado": "En el manejo de una mujer embarazada diagnosticada de trastorno bipolar. ¿Cuál de los siguientes fármacos es efectivo en esta enfermedad y se ha establecido como más seguro en el embarazo?:",
+    "opciones": [
+      "Flufenazina.",
+      "Olanzapina.",
+      "Litio.",
+      "Carbamazepina."
+    ],
+    "id": "2023-053",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Psiquiatría",
+    "tema": "Trastornos del ánimo"
+  },
+  {
+    "num": 54,
+    "enunciado": "Paciente de 69 años diagnosticado de linfoma a quien se pauta un tratamiento intravenoso con metotrexato. Al tercer día de tratamiento presenta nefrotoxicidad y retraso en la eliminación renal del fármaco con pH urinario menor de 7. Teniendo en cuenta la naturaleza química del metotrexato (pKa entre 4 y 5,5). ¿Cuál de las siguientes actuaciones sería la más correcta para manejar la toxicidad?:",
+    "opciones": [
+      "Administración intravenosa de suero fisiológico con cloruro amónico para facilitar la eliminación renal del metotrexato.",
+      "Administración intravenosa de solución de bicarbonato sódico para acelerar la diuresis del metotrexato.",
+      "Administración enteral de solución de bicarbonato sódico para reducir la absorción digestiva del metotrexato.",
+      "Administración intravenosa de furosemida en suero con pH neutro para provocar una diuresis forzada."
+    ],
+    "id": "2023-054",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Farmacología",
+    "tema": "Farmacocinética"
+  },
+  {
+    "num": 55,
+    "enunciado": "¿Cuál es el mecanismo por el que la ivabradina, actuando en las células del nodo sinoauricular, produce una disminución de la frecuencia cardíaca?:",
+    "opciones": [
+      "Potencia la repolarización al activar corrientes de salida de potasio.",
+      "Modula los receptores beta-1 adrenérgicos.",
+      "Bloquea la corriente de marcapaso If.",
+      "Activa los receptores muscarínicos M2."
+    ],
+    "id": "2023-055",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Cardiología",
+    "tema": "Insuficiencia cardíaca"
+  },
+  {
+    "num": 56,
+    "enunciado": "En un paciente con una úlcera duodenal y alto riesgo cardiovascular por cardiopatía isquémica, en caso de requerir tratamiento con un AINE, ¿cuál de los siguientes le recomendaría como más seguro?:",
+    "opciones": [
+      "Naproxeno.",
+      "Celecoxib.",
+      "Ketorolaco.",
+      "Ibuprofeno."
+    ],
+    "id": "2023-056",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Cardiología",
+    "tema": "Cardiopatía isquémica"
+  },
+  {
+    "num": 57,
+    "enunciado": "Varón de 68 años con antecedentes de obesidad y diabetes mellitus tipo 2, en tratamiento con metformina. Ingresa por un primer episodio de insuficiencia cardiaca. Tiene una hemoglobina glicada de 8,5 %. Para optimizar el tratamiento de la diabetes al alta, ¿cuál de los siguientes fármacos está contraindicado?:",
+    "opciones": [
+      "Linagliptina.",
+      "Canagliflozina.",
+      "Dulaglutide.",
+      "Pioglitazona."
+    ],
+    "id": "2023-057",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Endocrinología",
+    "tema": "Diabetes mellitus"
+  },
+  {
+    "num": 58,
+    "enunciado": "Niño de 5 años que sufrió un accidente de bicicleta con traumatismo facial sin pérdida de conciencia, objetivándose en urgencias únicamente una herida en el mentón, realizándose sutura de la misma. Es remitido a consulta 5 días después del traumatismo por presentar limitación y desviación de la apertura bucal. ¿Cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "Fractura tipo LeFort.",
+      "Fractura combinada de mandíbula y maxilar superior.",
+      "Fractura de cóndilo mandibular.",
+      "Fractura de sínfisis y rama horizontal de la mandíbula."
+    ],
+    "id": "2023-058",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Traumatología",
+    "tema": "Traumatología infantil"
+  },
+  {
+    "num": 59,
+    "enunciado": "De los siguientes tumores malignos que pueden afectar a la lengua, ¿cuál es el tipo más frecuente y dónde metastatiza habitualmente?:",
+    "opciones": [
+      "El sarcoma y metastatiza en los ganglios linfáticos cervicales.",
+      "El carcinoma epidermoide y metastatiza en los ganglios linfáticos cervicales.",
+      "El sarcoma y metastatiza en tejido óseo a distancia.",
+      "El carcinoma epidermoide y metastatiza en tejido hepático."
+    ],
+    "id": "2023-059",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Oncología",
+    "tema": "Tumores digestivos"
+  },
+  {
+    "num": 60,
+    "enunciado": "¿Cuál de las siguientes descripciones define el estadio II de una úlcera por presión según el sistema de estadiaje del National Pressure Injury Advisory Panel?:",
+    "opciones": [
+      "Eritema no blanqueable.",
+      "Pérdida de espesor total de la piel con exposición del tejido celular subcutáneo.",
+      "Pérdida de epidermis con exposición de la dermis.",
+      "Aparición de tejido de granulación en el lecho del defecto."
+    ],
+    "id": "2023-060",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Digestivo",
+    "tema": "Estómago y duodeno"
+  },
+  {
+    "num": 61,
+    "enunciado": "Con respecto a los injertos cutáneos, señale la respuesta INCORRECTA:",
+    "opciones": [
+      "Unos de los lechos considerados injertables por su rica vascularización es el tejido de granulación.",
+      "Podemos clasificarlos en injertos de piel parcial (si presentan sólo la epidermis) o injertos de piel total (si presentan la epidermis y la dermis subyacente).",
+      "Suelen presentar un proceso de contracción, que aparece tanto a la hora de ser extraídos como después de haber sido injertados.",
+      "Dentro de las comorbilidades médicas asociadas a la pérdida del injerto podemos destacar la diabetes, el tabaquismo y la vasculopatía periférica."
+    ],
+    "id": "2023-061",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Dermatología",
+    "tema": "Tumores cutáneos"
+  },
+  {
+    "num": 62,
+    "enunciado": "Mujer de 38 años que desde hace unas semanas nota en ambos ojos sensación de arenilla y quemazón, que empeora a lo largo del día, cuando hace viento y con el aire acondicionado. ¿Cuál de los siguientes es el diagnóstico más probable?:",
+    "opciones": [
+      "Conjuntivitis alérgica.",
+      "Epiescleritis.",
+      "Pinguécula.",
+      "Queratoconjuntivitis seca."
+    ],
+    "id": "2023-062",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Alergología",
+    "tema": "General"
+  },
+  {
+    "num": 63,
+    "enunciado": "Respecto del desprendimiento de vítreo posterior, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "Los síntomas por los que generalmente consultan los pacientes son los fosfenos y las miodesopsias.",
+      "El anillo de Weiss es un signo característico en la exploración oftalmoscópica.",
+      "El signo de Shaffer o polvo de tabaco es un signo de buen pronóstico.",
+      "Se produce por la licuefacción del gel vítreo por la edad."
+    ],
+    "id": "2023-063",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Neumología",
+    "tema": "EPOC"
+  },
+  {
+    "num": 64,
+    "enunciado": "Varón de 25 años que refiere en los últimos meses una importante disminución de la visión nocturna y mala adaptación a la oscuridad. Está notando dificultad en la conducción, al bajar las escaleras y últimamente tropieza con los bordillos. Sin embargo, puede leer y ver la televisión. ¿Con cuál de las siguientes entidades relacionaría los síntomas de este paciente?:",
+    "opciones": [
+      "Enfermedad de Stargardt.",
+      "Distrofia macular viteliforme de Best.",
+      "Retinosis pigmentaria.",
+      "Desprendimiento de retina."
+    ],
+    "id": "2023-064",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Oftalmología",
+    "tema": "Retina"
+  },
+  {
+    "num": 65,
+    "enunciado": "Un niño de 22 meses fue atendido por presentar una otitis media aguda bilateral que cursó con dolor, fiebre, otorrea e hipoacusia. Se instauró tratamiento antibiótico por vía oral y con gotas tópicas con lo que mejoró la sintomatología. A los doce días acude de nuevo a urgencias porque reaparece la fiebre y los padres han observado que el pabellón auditivo se ha desplazado hacia fuera y abajo y que la piel retroauricular está roja y edematosa. ¿Cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "Otitis externa.",
+      "Mastoiditis.",
+      "Condritis.",
+      "Celulitis."
+    ],
+    "id": "2023-065",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "ORL",
+    "tema": "Hipoacusia"
+  },
+  {
+    "num": 66,
+    "enunciado": "Mujer de 40 años que presenta un cuadro de mareo acompañado de náuseas y vómitos, de unos veinte minutos de duración. No ha perdido el conocimiento y ha podido sujetarse a una pared para no perder el equilibrio. Ya le había ocurrido en ocasiones anteriores. Refiere haber presentado sensación de plenitud ótica, acúfeno e hipoacusia de oído derecho. En la exploración física se evidencia otoscopia normal, nistagmo horizonte-rotario a la izquierda grado II, Romberg positivo a la derecha y Untenberger con laterodesviación a la derecha. ¿Cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "Vértigo posicional paroxístico benigno.",
+      "Neuronitis vestibular.",
+      "Enfermedad de Ménière.",
+      "Síndrome de Ramsay-Hunt."
+    ],
+    "id": "2023-066",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "ORL",
+    "tema": "Hipoacusia"
+  },
+  {
+    "num": 67,
+    "enunciado": "La disfagia orofaríngea es la dificultad de trasladar el alimento desde la cavidad oral hasta el esófago proximal. Entre las causas de disfagia orofaríngea motora están las siguientes EXCEPTO:",
+    "opciones": [
+      "Miastenia gravis.",
+      "Reflujo gastroesofágico.",
+      "Tétanos.",
+      "Dermatopolimiositis."
+    ],
+    "id": "2023-067",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Digestivo",
+    "tema": "Esófago"
+  },
+  {
+    "num": 68,
+    "enunciado": "En relación con las infecciones vulvovaginales, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "La vaginosis bacteriana es habitualmente una infección monomicrobiana.",
+      "La vulvovaginitis candidiásica es la infección vulvovaginal más prevalente en Europa.",
+      "Se define como vulvovaginitis candidiásica recidivante cuando aparecen 4 o más episodios en un año.",
+      "La vaginosis bacteriana únicamente debe tratarse farmacológicamente cuando es sintomática."
+    ],
+    "id": "2023-068",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Infecciosas",
+    "tema": "Infecciones bacterianas"
+  },
+  {
+    "num": 69,
+    "enunciado": "Referido al síndrome de ovario poliquístico, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "Se presenta en mujeres jóvenes.",
+      "Clínicamente se caracteriza por la presencia de hirsutismo, acné y amenorrea u oligomenorrea.",
+      "Se asocia a obesidad y resistencia a la insulina.",
+      "Aumenta el riesgo de cáncer de ovario."
+    ],
+    "id": "2023-069",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Ginecología y Obstetricia",
+    "tema": "Patología uterina y ovárica"
+  },
+  {
+    "num": 70,
+    "enunciado": "Mujer primigesta de 35 años que se encuentra en la segunda etapa del parto. Lleva analgesia epidural. ¿Cuándo estará indicada la aplicación de la ventosa para abreviar el periodo expulsivo?:",
+    "opciones": [
+      "Cuando, tras 2 horas en completa, la presentación se queda en un II plano de Hodge con los pujos maternos.",
+      "Cuando presencia un inicio de sangrado vaginal abundante con repercusión fetal y la presentación se encuentra sobre el estrecho superior de la pelvis materna.",
+      "Cuando la presentación se queda en un IV plano y el punto guía es el mentón.",
+      "Cuando se produzca una bradicardia fetal que no se recupera tras el cese de la contracción y la fontanela menor se encuentra pasado el III plano de Hodge."
+    ],
+    "id": "2023-070",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Ginecología y Obstetricia",
+    "tema": "Parto y puerperio"
+  },
+  {
+    "num": 71,
+    "enunciado": "Mujer de 41 años gestante de 13+2 semanas que tras realizarse la ecografía de la semana 12, presenta un riesgo combinado de cromosomopatías para la trisomía 21 de 1/30. ¿Cuál sería el consejo más adecuado?:",
+    "opciones": [
+      "Adelantar la ecografía de la semana 20.",
+      "Realizar una prueba invasiva.",
+      "Tranquilizarle porque se trata de un riesgo combinado de bajo riesgo en todo caso.",
+      "Tranquilizarle porque se trata de un riesgo intermedio y está justificado por la edad materna."
+    ],
+    "id": "2023-071",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Genética",
+    "tema": "Consejo genético"
+  },
+  {
+    "num": 72,
+    "enunciado": "Primigesta de 26 semanas de gestación, con seguimiento dentro de la normalidad hasta la fecha. Acude a su centro de salud con un resultado en el test de O´Sullivan de 175 mg/dL. Ante esta situación, ¿cómo deberíamos proceder?:",
+    "opciones": [
+      "Debe ser informada del riesgo de diabetes gestacional con riesgo fetal y remitida al servicio de urgencias hospitalarias.",
+      "Se indicará una sobrecarga oral de glucosa de 100 g solamente si tiene factores de riesgo para alteraciones del metabolismo de la glucosa.",
+      "Al ser un valor superior a 165 mg/dL se confirma el diagnóstico de diabetes gestacional.",
+      "Debe solicitarse una confirmación diagnóstica de diabetes gestacional mediante la realización de una sobrecarga oral de glucosa de 100 g."
+    ],
+    "id": "2023-072",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Gestión",
+    "tema": "Calidad asistencial"
+  },
+  {
+    "num": 73,
+    "enunciado": "Mujer de 36 años con antecedentes de 2 abortos de primer trimestre y preeclampsia grave que requirió cesárea por pérdida de bienestar fetal a las 33 semanas de gestación. El estudio analítico postparto es normal salvo por la presencia de anticuerpos antifosfolípido IgM e IgG, siendo el resto del estudio de trombofilia normal. La presencia de anticuerpos antifosfolípido fue confirmada a los 4 meses de la primera analítica. ¿Qué recomendación haríamos a esta paciente en caso de nueva gestación?:",
+    "opciones": [
+      "Aspirina y heparina de bajo peso molecular a dosis profilácticas.",
+      "Vitaminas antioxidantes a dosis altas.",
+      "Intentar la gestación mediante diagnóstico genético preimplantacional.",
+      "Tratamiento según cribado de preeclampsia de primer trimestre con aspirina a dosis bajas si alto riesgo."
+    ],
+    "id": "2023-073",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Ginecología y Obstetricia",
+    "tema": "Control del embarazo"
+  },
+  {
+    "num": 74,
+    "enunciado": "Mujer de 54 años nuligesta que consulta por pérdidas de orina tras la percepción de urgencia miccional y por sensación de necesidad de orinar en la noche 3-4 veces. En la exploración ginecológica se evidencia un cistocele de primer grado y una atrofia vaginal moderada. ¿Cuáles serían las medidas iniciales a realizar?:",
+    "opciones": [
+      "Corrección quirúrgica del cistocele.",
+      "Realización de diario miccional y reeducación vesical.",
+      "Indicación de flujometría y evaluación de la función uretral.",
+      "Prescripción de tratamiento oral con fármacos colinérgicos."
+    ],
+    "id": "2023-074",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Urología",
+    "tema": "Incontinencia y disfunción miccional"
+  },
+  {
+    "num": 75,
+    "enunciado": "Primigesta de 29 años sin antecedentes de interés remitida a las 36,5 semanas de gestación por sospecha ecográfica de restricción de crecimiento. En la consulta presenta tensión arterial 125/75 mmHg y en la ecografía obstétrica se objetiva un peso fetal estimado compatible con un percentil 6 para la edad gestacional y un índice de pulsatilidad Doppler de arteria umbilical por encima del percentil 95. ¿Qué recomendación haría en esta situación?:",
+    "opciones": [
+      "Finalización de la gestación de forma inmediata mediante una cesárea.",
+      "Controles semanales con monitorización fetal y ecografía obstétrica cada dos semanas hasta el inicio espontáneo del parto.",
+      "Controles semanales con monitorización fetal y ecografía obstétrica cada dos semanas hasta las 40 semanas de gestación.",
+      "Inducción del parto a partir de las 37 semanas de gestación."
+    ],
+    "id": "2023-075",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Ginecología y Obstetricia",
+    "tema": "Medicina fetal"
+  },
+  {
+    "num": 76,
+    "enunciado": "Mujer de 35 años que consulta por amenorrea de 6 meses de evolución. En la anamnesis le dice que últimamente le cuesta dormir y se despierta por la noche con mucho calor. Menarquia a los 12 años. Tiene 2 hijas (partos eutócicos) y deseo genésico cumplido. Su madre tuvo la menopausia a los 41 años. La analítica de sangre muestra FSH 65,1 U/L (2-13,8), LH 12 U/L (2-13,8), estradiol < 0,05 pg/mL (fase folicular: 30-100; fase lútea: 50-150; pico ovulatorio: 100-400). Dos meses más tarde le repite la analítica con valores similares. ¿Cuál es el diagnóstico de sospecha y la actitud a seguir?:",
+    "opciones": [
+      "Probablemente está menopáusica, pero hasta que no se cumplan los 12 meses de amenorrea no podrá iniciar ningún tratamiento.",
+      "Insuficiencia ovárica prematura. Inicia estudio con cariotipo e indica terapia hormonal sustitutiva.",
+      "Insuficiencia ovárica prematura. Le explica que son esenciales los hábitos de vida saludables: no fumar, ejercicio y adecuada ingesta de vitamina D. La terapia hormonal la deja como tratamiento de segunda línea.",
+      "Amenorrea hipotalámica. Precisa estudio con una RM craneal."
+    ],
+    "id": "2023-076",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Ginecología y Obstetricia",
+    "tema": "Ciclo menstrual"
+  },
+  {
+    "num": 77,
+    "enunciado": "¿Cuál de las siguientes vacunas NO debe administrarse a un lactante de 9 meses que tiene una inmunodeficiencia primaria combinada?:",
+    "opciones": [
+      "Vacuna antineumocócica conjugada 13valente.",
+      "Vacuna antigripal.",
+      "Vacuna frente al rotavirus.",
+      "Vacuna antimeningocócica tipo B."
+    ],
+    "id": "2023-077",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Pediatría",
+    "tema": "General"
+  },
+  {
+    "num": 78,
+    "enunciado": "Varón de 19 meses, correctamente vacunado para su edad. Previamente bien, inicia de forma brusca un cuadro clínico con fiebre alta de hasta 40 ºC sin otra sintomatología, salvo irritabilidad. La exploración al día siguiente es normal, salvo por ligera hiperemia de mucosa oral y membrana timpánica, y microadenopatías laterocervicales. Al cuarto día desaparece totalmente la fiebre y aparece un exantema eritematoso morbiliforme, maculopapuloso de distribución en cara, tronco y extremidades. De los siguientes, ¿cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "Eritema infeccioso o quinta enfermedad.",
+      "Sarampión o primera enfermedad.",
+      "Roséola, exantema súbito o sexta enfermedad.",
+      "Escarlatina o segunda enfermedad."
+    ],
+    "id": "2023-078",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Pediatría",
+    "tema": "Infecciones pediátricas"
+  },
+  {
+    "num": 79,
+    "enunciado": "Lactante de 14 meses que acude a urgencias por un cuadro de irritabilidad en las últimas 12 horas y heces sanguinolentas con moco. En la exploración destacan episodios de llanto, con flexión de las extremidades inferiores. En la palpación abdominal se objetiva una masa cilíndrica mal definida, incrementándose el llanto del niño cuando se presiona en la parte derecha del abdomen. ¿Cuál es su diagnóstico de sospecha y que prueba realizaría para confirmarlo?:",
+    "opciones": [
+      "Apendicitis aguda. Ecografía abdominal.",
+      "Invaginación intestinal. Ecografía abdominal.",
+      "Apendicitis aguda. TC abdominal.",
+      "Invaginación intestinal. TC abdominal."
+    ],
+    "id": "2023-079",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Pediatría",
+    "tema": "General"
+  },
+  {
+    "num": 80,
+    "enunciado": "Respecto a la gastroenteritis aguda (GEA) en pediatría, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "Los rotavirus son una causa infrecuente de GEA en los niños a nivel mundial.",
+      "Los principales patógenos bacterianos que causan GEA son Salmonella no tifoidea, Shigella, Campylobacter y Yersinia.",
+      "La enfermedad por Clostridioides difficile puede ser tanto nosocomial como adquirida en la comunidad en los niños.",
+      "Entre los patógenos bacterianos que causan enfermedades vehiculadas por alimentos se incluyen Bacillus cereus, Clostridium perfringens y Staphylococcus aureus."
+    ],
+    "id": "2023-080",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Pediatría",
+    "tema": "Cardiología pediátrica"
+  },
+  {
+    "num": 81,
+    "enunciado": "Entre las características clínicas siguientes relativas a la anorexia nerviosa, señale la afirmación correcta:",
+    "opciones": [
+      "Una forma clínica se asocia a atracones y conductas purgativas.",
+      "Se distribuye por igual entre ambos sexos.",
+      "La amenorrea es un criterio diagnóstico necesario de enfermedad en mujeres.",
+      "Hay deseo de perder peso, pero con una percepción normal de la propia constitución."
+    ],
+    "id": "2023-081",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Psiquiatría",
+    "tema": "Conducta alimentaria"
+  },
+  {
+    "num": 82,
+    "enunciado": "En relación con la estenosis hipertrófica de píloro, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "Afecta predominantemente a primogénitos varones.",
+      "Se ha encontrado mayor incidencia en hijas de madres tratadas con macrólidos durante el embarazo.",
+      "La alteración hidroelectrolítica típica es una acidosis metabólica hipoclorémica.",
+      "El tratamiento de elección es la piloromiotomía extramucosa de Ramstedt."
+    ],
+    "id": "2023-082",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Cardiología",
+    "tema": "Miocardiopatías"
+  },
+  {
+    "num": 83,
+    "enunciado": "Para el diagnóstico de enfermedad de Kawasaki clásica es necesaria la presencia de fiebre al menos cinco días y 4 de los principales signos de la enfermedad. De los siguientes, señale cuál NO SE CONSIDERA un signo principal:",
+    "opciones": [
+      "Eritema de las mucosas faríngea y oral con lengua en fresa y/o labios agrietados.",
+      "Exantema polimorfo.",
+      "Linfadenopatía cervical (> 1,5 cm de diámetro) generalmente unilateral.",
+      "Inyección conjuntival exudativa bilateral."
+    ],
+    "id": "2023-083",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Pediatría",
+    "tema": "Infecciones pediátricas"
+  },
+  {
+    "num": 84,
+    "enunciado": "En relación con las vacunas y los calendarios de vacunación en las comunidades autónomas españolas, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "Las vacunas sistemáticas son aquellas que se administran de forma obligatoria a todos los niños según el calendario vacunal vigente en su comunidad autónoma.",
+      "Las vacunas no sistemáticas son aquellas que no se administran de forma universal en todas las comunidades autónomas.",
+      "El calendario vacunal se define como la secuencia cronológica de vacunas que se administra sistemáticamente en un país o área geográfica determinada.",
+      "Los calendarios vacunales deben actualizarse de forma permanente según el desarrollo de nuevas vacunas o el cambio de incidencia de enfermedades en un área geográfica determinada."
+    ],
+    "id": "2023-084",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Bioética/Legal",
+    "tema": "Autonomía y consentimiento"
+  },
+  {
+    "num": 85,
+    "enunciado": "Paciente de 7 años ingresado desde hace varios días con diagnóstico de neumonía, tratado con antibióticos. Mantiene picos febriles por lo que se realiza una ecografía torácica en donde se observa derrame pleural con múltiples tabiques. Se hace una toracocentesis diagnóstica extrayéndose material purulento. ¿Qué se debe hacer a continuación?:",
+    "opciones": [
+      "Drenaje cerrado con un tubo de tórax con instilación de fibrinolíticos.",
+      "Toracocentesis repetidas para extraer todo el derrame posible.",
+      "Decorticación quirúrgica.",
+      "Ampliación de la cobertura antibiótica."
+    ],
+    "id": "2023-085",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Neumología",
+    "tema": "Infecciones respiratorias"
+  },
+  {
+    "num": 86,
+    "enunciado": "Mujer de 13 años que acude a consulta por fiebre alta de 5 días de evolución, odinofagia, cefalea, dolor abdominal y astenia intensa que interfiere en su vida cotidiana. En la exploración se aprecian amígdalas rojas con membrana exudativa, maloliente. Se palpan adenopatías cervicales anteriores, posteriores, occipitales y epitrocleares. En el abdomen se palpa hígado a 1 cm y bazo a 3 cm del reborde costal. Ante esta clínica y exploración ¿qué estudio serológico pediría?:",
+    "opciones": [
+      "Sarampión.",
+      "Rubeola.",
+      "Epstein-Barr.",
+      "Parvovirus B 19."
+    ],
+    "id": "2023-086",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Ginecología y Obstetricia",
+    "tema": "Patología cervical"
+  },
+  {
+    "num": 87,
+    "enunciado": "Indique que fármaco NO está indicado en el tratamiento de mantenimiento del trastorno bipolar:",
+    "opciones": [
+      "Litio.",
+      "Valproato.",
+      "Carbamazepina.",
+      "Clorazepato."
+    ],
+    "id": "2023-087",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Psiquiatría",
+    "tema": "Trastornos del ánimo"
+  },
+  {
+    "num": 88,
+    "enunciado": "Varón de 26 años que ha presentado un primer episodio depresivo con remisión completa de la sintomatología con un primer antidepresivo en monoterapia. ¿Cuánto tiempo se recomienda mantener el tratamiento?:",
+    "opciones": [
+      "En un primer episodio en pacientes jóvenes con buena respuesta se puede suspender el tratamiento al cabo de un mes.",
+      "Se recomienda mantener el tratamiento durante un mínimo de tres meses tras la remisión.",
+      "Se recomienda mantener el tratamiento durante un mínimo de seis meses tras la remisión.",
+      "Se recomienda mantener el tratamiento durante un mínimo de dos años para prevenir recaídas."
+    ],
+    "id": "2023-088",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Psiquiatría",
+    "tema": "Trastornos del ánimo"
+  },
+  {
+    "num": 89,
+    "enunciado": "Varón de 71 años sin antecedentes psiquiátricos que presenta un cuadro de tres semanas de evolución caracterizado por déficit de memoria, inatención, insomnio, pérdida de peso, inquietud, angustia de predominio matutino e ideas delirantes de culpa y perjuicio. De los siguientes, el diagnóstico más probable es:",
+    "opciones": [
+      "Catalepsia.",
+      "Esquizofrenia de inicio tardío.",
+      "Enfermedad de Alzheimer.",
+      "Episodio depresivo grave con síntomas psicóticos."
+    ],
+    "id": "2023-089",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Psiquiatría",
+    "tema": "Trastornos psicóticos"
+  },
+  {
+    "num": 90,
+    "enunciado": "La depresión mayor, especialmente si tiene carácter endógeno/melancólico, se caracteriza por una de las siguientes alteraciones:",
+    "opciones": [
+      "Incremento del apetito.",
+      "Disminución de la secreción de cortisol.",
+      "Dificultad para despertarse por la mañana.",
+      "Empeoramiento matutino."
+    ],
+    "id": "2023-090",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Geriatría",
+    "tema": "General"
+  },
+  {
+    "num": 91,
+    "enunciado": "Indique cuál de los siguientes trastornos NO es un trastorno de ansiedad según el DSM-5:",
+    "opciones": [
+      "Trastorno obsesivo-compulsivo.",
+      "Mutismo selectivo.",
+      "Fobia situacional.",
+      "Trastorno de pánico."
+    ],
+    "id": "2023-091",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Psiquiatría",
+    "tema": "Trastornos de ansiedad"
+  },
+  {
+    "num": 92,
+    "enunciado": "En psicogeriatría, cuando es preciso el uso de benzodiacepinas ¿cuál es de elección?:",
+    "opciones": [
+      "Clorazepato.",
+      "Lorazepam.",
+      "Diazepam.",
+      "Las benzodiacepinas están contraindicadas."
+    ],
+    "id": "2023-092",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Medicina Familiar y Comunitaria",
+    "tema": "General"
+  },
+  {
+    "num": 93,
+    "enunciado": "En relación con los efectos secundarios de los antipsicóticos, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "La aparición de síndrome metabólico es más frecuente con el uso de antipsicóticos típicos.",
+      "La sedación es un efecto secundario frecuente con la mayoría de los antipsicóticos, más pronunciado al inicio del tratamiento.",
+      "La discinesia tardía es un trastorno del movimiento involuntario que afecta con mayor frecuencia a la región orofacial, aparece tras la administración prolongada de antipsicóticos y puede ser irreversible.",
+      "La acatisia es un efecto extrapiramidal para cuyo tratamiento puede estar indicada la adición de benzodiazepinas o el uso de betabloqueantes."
+    ],
+    "id": "2023-093",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Nefrología",
+    "tema": "Hipertensión secundaria"
+  },
+  {
+    "num": 94,
+    "enunciado": "Acerca de la terapia combinada con psicofármacos y psicoterapia de los trastornos mentales, es cierto que:",
+    "opciones": [
+      "Está indicada únicamente cuando han fracasado ambas formas de tratamiento por separado.",
+      "El alivio rápido de los síntomas de ansiedad gracias a la medicación disminuye la motivación para la psicoterapia.",
+      "Exige que un mismo profesional lleve a cabo las dos modalidades de tratamiento.",
+      "Los resultados de la terapia combinada son superiores a los de cada una utilizada por separado."
+    ],
+    "id": "2023-094",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Psiquiatría",
+    "tema": "Psicofarmacología"
+  },
+  {
+    "num": 95,
+    "enunciado": "Dentro de los síndromes parkinsonianos primarios, la enfermedad de Parkinson se produce por:",
+    "opciones": [
+      "Una degeneración neuronal que afecta especialmente al globo pálido, sustancia reticular y oliva inferior y produce un déficit de dopamina.",
+      "Una degeneración de los núcleos de la protuberancia, oliva inferior y el cerebelo.",
+      "Una degeneración celular en la sustancia negra que disminuye la tasa de dopamina a nivel del estriado, lo que provoca una actividad subtalámica y palidal excesiva.",
+      "Una degeneración neuronal progresiva a nivel cortical y de los ganglios basales."
+    ],
+    "id": "2023-095",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Neurología",
+    "tema": "Trastornos del movimiento"
+  },
+  {
+    "num": 96,
+    "enunciado": "Respecto a la exploración neurológica de una lesión en la vía córtico-espinal, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "Se encuentra debilidad global en todos los grupos musculares de los miembros afectados.",
+      "El reflejo de Babinski está presente.",
+      "Presenta hipertonía tipo rigidez.",
+      "Existe hiperreflexia en los reflejos osteotendinosos rotulianos."
+    ],
+    "id": "2023-096",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Neurología",
+    "tema": "Médula espinal"
+  },
+  {
+    "num": 97,
+    "enunciado": "Varón de 52 años, diabético, que consulta por pie caído derecho indoloro. En la exploración hay debilidad del músculo tibial anterior y peroneos derechos, con reflejo rotuliano y aquíleos preservados. ¿Cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "Radiculopatía S1 derecha.",
+      "Mononeuropatía del ciático poplíteo externo derecho.",
+      "Radiculopatía L5 derecha.",
+      "Amiotrofia diabética."
+    ],
+    "id": "2023-097",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Neurología",
+    "tema": "Unión neuromuscular y miopatías"
+  },
+  {
+    "num": 98,
+    "enunciado": "En un paciente con un síndrome parkinsoniano de dos años de evolución, señale cuál de las siguientes manifestaciones clínicas le harían dudar de un diagnóstico de enfermedad de Parkinson:",
+    "opciones": [
+      "Disartria grave.",
+      "Ausencia de temblor.",
+      "Presencia de un trastorno de conducta del sueño REM.",
+      "Estreñimiento."
+    ],
+    "id": "2023-098",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Neurología",
+    "tema": "Trastornos del movimiento"
+  },
+  {
+    "num": 99,
+    "enunciado": "Un estudiante de 19 años sufre una primera crisis tónico-clónica generalizada mientras estaba tumbado en el sofá. La exploración neurológica es normal. En la anamnesis dirigida nos dice que esos días había dormido menos horas porque estaba de exámenes y que a veces, por las mañanas, tiene sacudidas en los brazos al coger la taza del desayuno. Su electroencefalograma muestra descargas de puntas y polipunta-onda generalizadas. Señale la respuesta INCORRECTA:",
+    "opciones": [
+      "Probablemente la RM craneal sea normal.",
+      "No iniciaría tratamiento por ser una primera crisis.",
+      "El diagnóstico más probable es una epilepsia mioclónica juvenil.",
+      "Iniciaría tratamiento con valproato."
+    ],
+    "id": "2023-099",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Neurología",
+    "tema": "Epilepsia"
+  },
+  {
+    "num": 100,
+    "enunciado": "Un varón de 21 años comienza con un cuadro psiquiátrico consistente en alucinaciones, alteraciones conductuales y episodios de catatonía. En unos días se añade al cuadro un déficit de memoria y discinesias orales y al décimo día comienza con crisis convulsivas. ¿Cuál de las siguientes pruebas daría más información para el diagnóstico?:",
+    "opciones": [
+      "RM cerebral con espectroscopia.",
+      "EEG de larga duración con vídeo-EEG.",
+      "Realizar un ciclo de tratamiento con metilprednisolona a dosis altas para valorar respuesta.",
+      "Estudio en LCR y suero de autoanticuerpos autoinmunes específicos."
+    ],
+    "id": "2023-100",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Psiquiatría",
+    "tema": "Conducta alimentaria"
+  },
+  {
+    "num": 101,
+    "enunciado": "Mujer de 53 años sin antecedentes de interés que acude a urgencias por alteración del habla iniciada bruscamente una hora antes. En la exploración solo se objetiva una afasia motora. La TC craneal basal es normal. En la TC de perfusión hay un defecto de flujo en la región cortical frontal izquierda sin afectación en los mapas de volumen. En la angio-TC se objetiva un trombo en el segmento distal (M3-M4) de la arteria cerebral media izquierda. Señale cuál de los siguientes es el tratamiento más correcto:",
+    "opciones": [
+      "Trombectomía mecánica.",
+      "Fibrinolisis endovenosa con rTPA.",
+      "Fibrinolisis endovenosa y, si no se consigue recanalización, trombectomía mecánica.",
+      "Anticoagulación con heparina sódica."
+    ],
+    "id": "2023-101",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Vascular",
+    "tema": "Disección aórtica"
+  },
+  {
+    "num": 102,
+    "enunciado": "En los pacientes con esclerosis tuberosa (enfermedad de Bourneville) señale la respuesta INCORRECTA:",
+    "opciones": [
+      "Con frecuencia presentan crisis epilépticas.",
+      "Suelen presentar angiofibromas faciales.",
+      "El tumor cerebral más frecuente es el astrocitoma gigantocelular subependimario.",
+      "Con frecuencia presentan neurinomas."
+    ],
+    "id": "2023-102",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Reumatología",
+    "tema": "Lupus y conectivopatías"
+  },
+  {
+    "num": 103,
+    "enunciado": "Mujer de 64 años que presenta dolor en la cara en el territorio de la tercera rama del V par. Respecto al diagnóstico de la neuralgia del trigémino, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "Dolor lancinante de muy corta duración.",
+      "El dolor tiene un punto gatillo, asociándose a la estimulación táctil de la zona afecta.",
+      "El dolor puede desaparecer espontáneamente después de persistir semanas o meses.",
+      "Se asocia a hipoestesia de la cara."
+    ],
+    "id": "2023-103",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Neurología",
+    "tema": "Cefaleas"
+  },
+  {
+    "num": 104,
+    "enunciado": "Con respecto a las crisis epilépticas postraumáticas es cierto que:",
+    "opciones": [
+      "Son comunes inmediatamente después del impacto.",
+      "Las lesiones penetrantes y la gravedad de la lesión son factores favorecedores.",
+      "Está indicado el tratamiento anticomicial profiláctico.",
+      "Tras un par de años de mayor riesgo los pacientes con lesiones graves tienen el mismo riesgo que la población general."
+    ],
+    "id": "2023-104",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Neurología",
+    "tema": "Epilepsia"
+  },
+  {
+    "num": 105,
+    "enunciado": "Varón de 25 años que ingresa en UCI tras una intoxicación farmacológica indeterminada. Por disminución progresiva del nivel de conciencia, sin mejoría con naloxona ni con flumazenilo, se decide intubación orotraqueal y ventilación mecánica invasiva. ¿Cuál de los siguientes fármacos NO utilizaría para realizar la intubación orotraqueal?:",
+    "opciones": [
+      "Quetiapina.",
+      "Rocuronio.",
+      "Etomidato.",
+      "Fentanilo."
+    ],
+    "id": "2023-105",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Anestesiología",
+    "tema": "General"
+  },
+  {
+    "num": 106,
+    "enunciado": "Varón de 50 años con neumonía por Legionella que precisa ingreso en la UCI por insuficiencia respiratoria aguda. Debe ser intubado orotraquealmente y conectado a ventilación mecánica invasiva. Se diagnostica un síndrome de distrés respiratorio agudo y se le coloca en decúbito prono. Respecto a esta técnica posicional, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "Se realiza para intentar aumentar la relación entre la presión parcial de oxígeno y la fracción inspirada de oxígeno.",
+      "Se realiza por personal entrenado para evitar complicaciones.",
+      "La relación entre la presión parcial de oxígeno y la fracción inspirada de oxígeno por debajo de la cual se recomienda es de 300 mmHg.",
+      "La posición en decúbito prono durante la ventilación mecánica invasiva precisa una sedación profunda."
+    ],
+    "id": "2023-106",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Neumología",
+    "tema": "Insuficiencia respiratoria"
+  },
+  {
+    "num": 107,
+    "enunciado": "Paciente de 58 años que sufre una neumonía por COVID 19 que precisa intubación con ventilación mecánica en UCI. A la semana se realiza una traqueostomía y sigue precisando ventilación mecánica. Se detecta un déficit motor en las cuatro extremidades con hiporreflexia generalizada. La orientación diagnóstica inicial y la actitud terapéutica a seguir serán:",
+    "opciones": [
+      "Síndrome de Guillain-Barré. Confirmar el diagnóstico con pruebas complementarias.",
+      "Síndrome postCOVID. Rehabilitación respiratoria.",
+      "Miopatía del enfermo crítico. Corticoides y pruebas complementarias.",
+      "Miopatía del enfermo crítico. Rehabilitación respiratoria y motora intensivas."
+    ],
+    "id": "2023-107",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Neumología",
+    "tema": "Infecciones respiratorias"
+  },
+  {
+    "num": 108,
+    "enunciado": "Varón de 55 años sin antecedentes de interés que tras realizar un esfuerzo nota dolor lumbar irradiado hacia el miembro inferior derecho por la parte anterolateral del muslo y cara anterior de la rodilla. Exploración: maniobra de Lasègue positiva a 40 º, reflejo rotuliano disminuido y dificultad para la marcha de talones. ¿Cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "Hernia discal L2-L3 derecha.",
+      "Hernia discal L3-L4 derecha.",
+      "Hernia discal L4-L5 derecha.",
+      "Hernia discal L5-S1 derecha."
+    ],
+    "id": "2023-108",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Traumatología",
+    "tema": "Miembro inferior"
+  },
+  {
+    "num": 109,
+    "enunciado": "Acude a urgencias un paciente de 5 años con fiebre de 48 horas de evolución, con mala respuesta a los antitérmicos y rechazo al apoyo del miembro inferior izquierdo. En la exploración física se observa limitación de la movilidad de la cadera. En la analítica aumento de la PCR y leucocitosis. ¿Qué prueba complementaria se debe solicitar en primer lugar?:",
+    "opciones": [
+      "Radiografía de cadera.",
+      "Ecografía de cadera.",
+      "RM de ambas caderas.",
+      "Artrografía de cadera."
+    ],
+    "id": "2023-109",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Anatomía",
+    "tema": "Miembro inferior"
+  },
+  {
+    "num": 110,
+    "enunciado": "Mujer de 82 años con antecedentes de insuficiencia cardíaca congestiva y cáncer de mama que consulta por una fractura de muñeca izquierda. La fractura es estable, no es conminuta ni presenta trazos intraarticulares. ¿Cuál de los siguientes tratamientos es el más adecuado?:",
+    "opciones": [
+      "Reducción cerrada y yeso antebraquial.",
+      "Artroplastia total de muñeca.",
+      "Osteosíntesis con placas dorsal y volar.",
+      "No inmovilizar, rehabilitación inmediata."
+    ],
+    "id": "2023-110",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Cardiología",
+    "tema": "Insuficiencia cardíaca"
+  },
+  {
+    "num": 111,
+    "enunciado": "Empleada de hogar de 35 años, sin antecedentes de interés, diestra, que refiere dolor en 5º dedo de mano izquierda y en cara interna de antebrazo izquierdo acompañado de acorchamiento y pérdida parcial de sensibilidad. ¿Cuál sería la primera sospecha diagnóstica?:",
+    "opciones": [
+      "Síndrome del túnel carpiano.",
+      "Hernia discal cervical C3-C4.",
+      "Compresión cubital epitroclear.",
+      "Tendinitis de De Quervain."
+    ],
+    "id": "2023-111",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "Pruebas diagnósticas"
+  },
+  {
+    "num": 112,
+    "enunciado": "Respecto a la pseudoartrosis del escafoides, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "Suele cursar con una necrosis del fragmento distal de la fractura.",
+      "Puede cursar de manera asintomática.",
+      "A largo plazo suele provocar una artrosis radiocarpiana.",
+      "En estadios iniciales el tratamiento de elección es la fijación de la fractura y aporte de injerto óseo."
+    ],
+    "id": "2023-112",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Traumatología",
+    "tema": "Fracturas y luxaciones"
+  },
+  {
+    "num": 113,
+    "enunciado": "Varón de 69 años, con índice de masa corporal 37 y gran obesidad central (abdominal) que aqueja dolor lumbar incapacitante que se extiende hasta ambas regiones glúteas, pero no irradia a miembros inferiores. Le impide permanecer de pie quieto y caminar más de 10 minutos, pero desaparece sentado y en la cama. La maniobra de Lasègue es negativa. ¿Cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "Hernia discal a nivel L5-S1.",
+      "Estenosis de canal lumbar.",
+      "Hernia discal a nivel L4-L5.",
+      "Espondilodiscitis bacteriana."
+    ],
+    "id": "2023-113",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Traumatología",
+    "tema": "Miembro inferior"
+  },
+  {
+    "num": 114,
+    "enunciado": "Ante una lesión diafisaria de húmero de carácter lítico que afecta a la totalidad del diámetro del hueso en un varón de 67 años con el antecedente de un cáncer de pulmón (supervivencia estimada superior a 2 años) y que le provoca dolor continuo mal controlado. ¿Cuál de las siguientes es la mejor actitud terapéutica?:",
+    "opciones": [
+      "Actitud expectante, ya que se trata de un hueso sin carga, lo que reduce el riesgo de fractura.",
+      "Aplicación de mórficos a dosis altas para controlar el dolor que le permitan realizar fisioterapia para recuperar la función.",
+      "Ajustar un yeso de forma correcta para disminuir el riesgo de fractura.",
+      "Colocación de un clavo endomedular acerrojado."
+    ],
+    "id": "2023-114",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Traumatología",
+    "tema": "Miembro superior"
+  },
+  {
+    "num": 115,
+    "enunciado": "Varón de 29 años que acude por dolor lumbar y edema de las manos de varias semanas de evolución, junto a visión borrosa y ojos rojos. Ha tenido varias relaciones sexuales sin protección y en su familia hay casos de psoriasis. En la exploración física presenta temperatura 37,5 ºC, inyección conjuntival bilateral e hinchazón de la parte distal de los dedos y de la muñeca de lado izquierdo, con maniobras sacroilíacas positivas. ¿Cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "Artritis reactiva.",
+      "Artritis psoriásica.",
+      "Artritis enteropática.",
+      "Espondilitis anquilosante."
+    ],
+    "id": "2023-115",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Oftalmología",
+    "tema": "Córnea y conjuntiva"
+  },
+  {
+    "num": 116,
+    "enunciado": "Varón de 55 años con antecedentes de hiperuricemia que acude a urgencias por presentar un primer episodio de dolor agudo muy intenso e invalidante en rodilla derecha acompañado de enrojecimiento, tumefacción e hinchazón. Febrícula de 37,5 ºC. ¿Cuál de las siguientes es la actitud más recomendable a seguir?:",
+    "opciones": [
+      "Realizar artrocentesis y enviar el líquido sinovial al laboratorio para evaluar presencia de cristales y gérmenes.",
+      "Empezar tratamiento con colchicina porque está sufriendo un episodio de gota.",
+      "Empezar tratamiento con un AINE y alopurinol para tratar el episodio de gota y la hiperuricemia.",
+      "Empezar tratamiento con un AINE, alopurinol y un antibiótico para tratar el episodio de gota, la hiperuricemia y la probable infección."
+    ],
+    "id": "2023-116",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Traumatología",
+    "tema": "Miembro inferior"
+  },
+  {
+    "num": 117,
+    "enunciado": "Mujer de 81 años asmática que utiliza los corticoides de forma frecuente para controlar los brotes de broncoespasmo y que consulta porque tiene un dolor agudo intenso en la región dorsolumbar después de caer en casa desde una silla. ¿Cuál de las siguientes es la actitud más recomendable a seguir?:",
+    "opciones": [
+      "Solicitar de forma urgente radiografías de columna dorsal y lumbar y pautar tratamiento analgésico para el dolor.",
+      "Solicitar una RM de columna dorsal y lumbar y pautar tratamiento analgésico y reposo para el dolor.",
+      "Pautar tratamiento analgésico y empezar tratamiento antirreabsortivo.",
+      "Solicitar una densitometria, pautar tratamiento analgésico y empezar con tratamiento antireabsortivo, calcio y vitamina D."
+    ],
+    "id": "2023-117",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "Diseños epidemiológicos"
+  },
+  {
+    "num": 118,
+    "enunciado": "¿Cuál de los siguientes NO es un criterio para el diagnóstico de endocarditis infecciosa?:",
+    "opciones": [
+      "Presencia de fenómenos embólicos arteriales mayores.",
+      "Un único hemocultivo positivo para Coxiella burnetii.",
+      "Al menos dos hemocultivos positivos extraídos con un intervalo > 12 horas de microorganismos compatibles con una endocarditis infecciosa.",
+      "Presencia de anemia hemolítica."
+    ],
+    "id": "2023-118",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Infecciosas",
+    "tema": "Endocarditis"
+  },
+  {
+    "num": 119,
+    "enunciado": "¿Cuál de los siguientes criterios se considera de alto riesgo en la estratificación de un síncope?:",
+    "opciones": [
+      "Síncope producido al rotar la cabeza o presionar el seno carotídeo.",
+      "Síncope durante el esfuerzo o en decúbito supino.",
+      "Síncope después de una visión, sonido u olor desagradable.",
+      "Bloqueo aurículoventricular de segundo grado Mobitz I."
+    ],
+    "id": "2023-119",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Cardiología",
+    "tema": "Arritmias"
+  },
+  {
+    "num": 120,
+    "enunciado": "Señale cuál de las siguientes taquicardias NO se explica por un mecanismo de reentrada:",
+    "opciones": [
+      "Flutter o aleteo auricular.",
+      "Taquicardia ventricular polimórfica tipo torsade de pointes.",
+      "Taquicardia aurículo-ventricular recíproca en el síndrome de Wolff-Parkinson-White.",
+      "Taquicardias asociadas a defectos del tabique interauricular."
+    ],
+    "id": "2023-120",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Cardiología",
+    "tema": "Arritmias"
+  },
+  {
+    "num": 121,
+    "enunciado": "Varón de 68 años portador de una válvula mecánica mitral, anticoagulado con acenocumarol, que presenta un INR de 9 en un control rutinario en su centro de salud. No tiene síntomas de sangrado en el momento actual. ¿Cuál de las siguientes es la actitud más correcta?:",
+    "opciones": [
+      "Suspender el tratamiento con acenocumarol y administrar 10 mg de vitamina K en infusión intravenosa lenta, que se repetirá cada 12 horas si fuera necesario.",
+      "Suspender el acenocumarol y remitir al paciente a un centro hospitalario para vigilar la aparición de sangrado.",
+      "Suspender temporalmente el acenocumarol y reanudar la anticoagulación cuando se haya alcanzado el intervalo terapéutico, calculando de nuevo la dosis.",
+      "Iniciar la administración de concentrado de complejo de protrombina o plasma fresco congelado según el peso."
+    ],
+    "id": "2023-121",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Cardiología",
+    "tema": "Valvulopatías"
+  },
+  {
+    "num": 122,
+    "enunciado": "En relación con el taponamiento cardíaco, ¿cuál de las siguientes afirmaciones es cierta?:",
+    "opciones": [
+      "Las manifestaciones ecocardiográficas y los cambios hemodinámicos se producen con anterioridad a la aparición de las manifestaciones clínicas.",
+      "Es típica la hipotensión, la taquicardia, la disminución de la presión venosa yugular y unos ruidos cardíacos atenuados.",
+      "El volumen de líquido pericárdico necesario para producir taponamiento es similar en una pericarditis aguda que en una pericarditis crónica.",
+      "El pulso paradójico es un dato de la exploración física característico que se define como un descenso de 5-10 mmHg en la tensión arterial sistólica durante la inspiración."
+    ],
+    "id": "2023-122",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Cardiología",
+    "tema": "Pericardio"
+  },
+  {
+    "num": 123,
+    "enunciado": "Paciente de 71 años de edad, diabético, sin otras comorbilidades, diagnosticado previamente de estenosis aórtica grave. Ingresa por un síndrome coronario agudo sin elevación del ST, Killip I con un pico de troponinas ligeramente elevado. El cateterismo muestra enfermedad coronaria con lesiones proximales significativas de los tres vasos coronarios. Su función ventricular es normal. ¿Cuál de las siguientes estrategias terapéuticas es la más correcta?:",
+    "opciones": [
+      "Tratamiento intervencionista con la implantación de stents coronarios en los 3 vasos e implantación simultanea de una bioprótesis aórtica transcatéter (TAVI).",
+      "Prótesis valvular aórtica mecánica quirúrgica, seguida de un tratamiento intervencionista percutáneo coronario en un segundo tiempo.",
+      "Prótesis aórtica biológica transcatéter (TAVI) y luego, de manera ambulatoria, tratar percutáneamente las arterias coronarias con stents.",
+      "Tratamiento quirúrgico simultáneo con recambio valvular y revascularización quirúrgica coronaria con bypass."
+    ],
+    "id": "2023-123",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Cardiología",
+    "tema": "Cardiopatía isquémica"
+  },
+  {
+    "num": 124,
+    "enunciado": "Varón de 75 años que refiere disnea progresiva, con una tolerancia al esfuerzo cada vez menor. Refiere síncope en dos ocasiones en los últimos meses, coincidiendo con un esfuerzo moderado y refiere dolor torácico ocasional que aumenta con el esfuerzo. En la exploración destaca la presencia de pulso arterial de características parvus et tardus y un soplo mesosistólico. La analítica es normal excepto por una creatinina de 2,2 mg/dL. El cálculo de riesgo quirúrgico establece un riesgo intermedio. Señale cuál de las siguientes opciones terapéuticas es la más indicada:",
+    "opciones": [
+      "Reemplazo quirúrgico de la válvula mitral.",
+      "Implante percutáneo de la válvula aórtica (TAVI).",
+      "Reemplazo quirúrgico de la válvula aórtica.",
+      "Valvulotomía mitral percutánea."
+    ],
+    "id": "2023-124",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Cardiología",
+    "tema": "Arritmias"
+  },
+  {
+    "num": 125,
+    "enunciado": "Mujer de 43 años, nadadora profesional, sin antecedentes de interés, que refiere hinchazón y pesadez de brazo derecho de 72 horas de evolución. En la exploración destaca edema de miembro superior derecho con presencia de venas dilatadas en región pectoral. En relación con el enfoque diagnóstico, señale la respuesta INCORRECTA:",
+    "opciones": [
+      "El eco-Doppler color es de gran valor como primera prueba diagnóstica.",
+      "Debe realizarse una radiografía simple de tórax para detectar anomalías óseas.",
+      "La angio-TC permite el diagnóstico de confirmación.",
+      "Debe realizarse una flebografía para confirmar la presencia de trombosis venosa axilosubclavia."
+    ],
+    "id": "2023-125",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Anatomía",
+    "tema": "Miembro superior"
+  },
+  {
+    "num": 126,
+    "enunciado": "Varón de 72 años que acude a urgencias por fiebre, tos y expectoración purulenta de tres días de evolución. En la exploración está orientado y con buen nivel de conciencia. TA 110/75 mmHg, frecuencia respiratoria 32 respiraciones/min. En la auscultación pulmonar presenta crepitantes en campo medio del hemitórax derecho. La radiografía de tórax muestra un infiltrado alveolar en lóbulo medio. Señale la afirmación correcta sobre los criterios de gravedad recogidos en la escala CRB-65 y la actitud a seguir:",
+    "opciones": [
+      "Puntuación de 0 puntos y sería tributario de alta y tratamiento ambulatorio.",
+      "Puntuación de 1 punto y sería tributario de alta y tratamiento ambulatorio dependiendo de criterio del médico.",
+      "Puntuación de 2 puntos y puede requerir ingreso hospitalario dependiendo del criterio del médico.",
+      "Puntuación de 3 puntos y requiere ingreso hospitalario."
+    ],
+    "id": "2023-126",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Neumología",
+    "tema": "Tromboembolia pulmonar"
+  },
+  {
+    "num": 127,
+    "enunciado": "Varón de 67 años diagnosticado de EPOC con una categoría GOLD 1, fumador, que refiere disnea con esfuerzos intensos, sin exacerbaciones. ¿Cuál de las siguientes sería la recomendación terapéutica más correcta?:",
+    "opciones": [
+      "Tratamiento regular con broncodilatadores muscarínicos de acción prolongada (LAMA).",
+      "Tratamiento regular con broncodilatadores betaadrenérgicos de acción prolongada (LABA).",
+      "Tratamiento con LABA más glucocorticoides inhalados.",
+      "Tratamiento no farmacológico."
+    ],
+    "id": "2023-127",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Neumología",
+    "tema": "EPOC"
+  },
+  {
+    "num": 128,
+    "enunciado": "Acude al servicio de urgencias un varón de 38 años diagnosticado de asma bronquial, sin otras comorbilidades. Refiere aumento de su disnea que le imposibilita para hablar y ortopnea. En la exploración se observa taquicardia de 125 lpm, sudoración y utilización de los músculos accesorios para respirar. Indique cuál de los siguientes es un signo de gravedad, de mala evolución y probablemente de indicación de ventilación mecánica:",
+    "opciones": [
+      "Pulso paradójico.",
+      "Frecuencia respiratoria >25 respiraciones/minuto.",
+      "Silencio pulmonar en la auscultación.",
+      "Cianosis."
+    ],
+    "id": "2023-128",
+    "anio": 2023,
+    "correcta": null,
+    "reserva": false,
+    "asignatura": "Neumología",
+    "tema": "Insuficiencia respiratoria"
+  },
+  {
+    "num": 129,
+    "enunciado": "Mujer de 70 años ingresada por traumatismo craneoencefálico grave con hemorragia subaracnoidea secundaria. El segundo día de ingreso presenta episodio de disnea y dolor torácico. Se realiza angioTC de tórax que confirma el diagnóstico de tromboembolismo de pulmón. El tratamiento de elección es:",
+    "opciones": [
+      "Heparina de bajo peso molecular.",
+      "Rivaroxaban.",
+      "Acenocumarol.",
+      "Filtro de vena cava inferior."
+    ],
+    "id": "2023-129",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Neumología",
+    "tema": "Cáncer de pulmón"
+  },
+  {
+    "num": 130,
+    "enunciado": "Paciente de 71 años que consulta por ictericia con bilirrubina total 6 mg/dL (bilirrubina directa 4 mg/dL), transaminasas normales y elevación de GGT 349 U/L y fosfatasa alcalina 260 U/L. En la ecografía de abdomen se aprecia dilatación de la vía biliar intra y extrahepática. No tiene dolor y refiere pérdida de peso de unos 5 kg en el último mes. Se le realiza una colangiopancreatografía retrógrada endoscópica apreciándose una estenosis abrupta del colédoco distal. ¿Cuál es su primera sospecha diagnóstica?:",
+    "opciones": [
+      "Colangitis esclerosante primaria.",
+      "Coledocolitiasis.",
+      "Cáncer de páncreas.",
+      "Hepatitis aguda."
+    ],
+    "id": "2023-130",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Digestivo",
+    "tema": "Vía biliar"
+  },
+  {
+    "num": 131,
+    "enunciado": "Varón de 58 años con cirrosis compensada Child A-5 secundaria a hígado graso no alcohólico, sin otros antecedentes. Refiere astenia sin anorexia ni pérdida de peso. En una ecografía abdominal de cribado y posteriormente en una TC toracoabdominal trifásica se detectan cuatro lesiones hepáticas (una de ellas de 6 cm), hipervasculares en fase arterial y con lavado en fase venosa, con invasión de vena porta y sin metástasis extrahepáticas. No se observa ascitis. ¿Cuál de los siguientes es el mejor tratamiento?:",
+    "opciones": [
+      "Quimioembolización transarterial.",
+      "Sorafenib.",
+      "Trasplante hepático.",
+      "Ablación con radiofrecuencia."
+    ],
+    "id": "2023-131",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Digestivo",
+    "tema": "Cirrosis y sus complicaciones"
+  },
+  {
+    "num": 132,
+    "enunciado": "¿Cuál de los siguientes tipos de apendicitis aguda cursa más frecuentemente con signo del psoas positivo?:",
+    "opciones": [
+      "Apendicitis pélvica.",
+      "Apendicitis mesoceliaca.",
+      "Apendicitis retrocecal.",
+      "Apendicitis medioinguinal."
+    ],
+    "id": "2023-132",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Vascular",
+    "tema": "Isquemia arterial aguda"
+  },
+  {
+    "num": 133,
+    "enunciado": "Paciente de 45 años con un episodio de colecistitis hace tres meses en el que se encontró colelitiasis por ecografía. Ahora presenta fosfatasa alcalina alta y en una nueva ecografía litiasis vesiculares de pequeño tamaño con vía biliar de 1 cm de diámetro. ¿Qué exploración de las siguientes realizaría antes de la intervención quirúrgica?:",
+    "opciones": [
+      "Colangiografía retrógrada endoscópica.",
+      "Ecoendoscopia.",
+      "Colangiografía transparietohepática.",
+      "Colangiorresonancia."
+    ],
+    "id": "2023-133",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Digestivo",
+    "tema": "Vía biliar"
+  },
+  {
+    "num": 134,
+    "enunciado": "Respecto a la fisura anal, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "Consiste en un desgarro longitudinal de la piel que recubre la porción del canal anal distal a la línea dentada y origina un dolor intenso con la defecación.",
+      "Tiene dos formas típicas: la primaria o idiopática aparece en individuos sanos y no se asocia a ningún tipo de enfermedad; la secundaria se detecta en pacientes que sufren otro proceso.",
+      "La mayoría de las fisuras primarias se localizan en la comisura anterior, al ser ésta una zona del canal anal más susceptible al traumatismo y a la isquemia de la mucosa.",
+      "Las fisuras secundarias a otras enfermedades aparecen con frecuencia en posiciones más laterales."
+    ],
+    "id": "2023-134",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Medicina Familiar y Comunitaria",
+    "tema": "Patología frecuente"
+  },
+  {
+    "num": 135,
+    "enunciado": "Mujer de 24 años intervenida hace un año de endometriosis tras presentar episodios de dolor abdominal intensos especialmente relacionados con el ciclo menstrual, acompañados ocasionalmente de náuseas y vómitos. A pesar de la intervención no ha apreciado ninguna mejoría, con progresivo empeoramiento y extensión del dolor a todo el cuerpo, junto con debilidad de extremidades. Los análisis rutinarios son normales, los anticuerpos antinucleares y el factor reumatoide son negativos, solo existe alguna analítica aislada con un Na de 132 mEq/L y alguna ALT (GOT) discretamente elevada. Ecografía abdominal y TC abdominopélvica recientes normales. Hace dos meses le diagnosticaron de depresión y fibromialgia. El tratamiento antidepresivo y analgésico con derivados opiáceos no parece tener ningún efecto. Lleva meses sin apenas levantarse de la cama. Nos piden una segunda opinión. Indica cuál de las siguientes pruebas diagnósticas deberíamos comprobar que ha sido realizada:",
+    "opciones": [
+      "Estudio del gen MEFV.",
+      "Porfobilinógeno y ácido aminolevulínico en orina.",
+      "Anticuerpos antimitocondriales en sangre.",
+      "Calprotectina en heces."
+    ],
+    "id": "2023-135",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Radiología",
+    "tema": "Ecografía"
+  },
+  {
+    "num": 136,
+    "enunciado": "Varón de 34 años, que acude a urgencias por disnea de tres semanas de evolución, junto a la presencia de orina roja intermitente en los últimos diez días. En la exploración física presenta: temperatura 36,6 ºC, TA 132/72 mmHg, frecuencia respiratoria 16 rpm y cardiaca 88 lpm, junto a crepitantes finos diseminados en la auscultación pulmonar. Analítica de sangre: BUN 56 mg/dL, creatinina 5,8 mg/dL. Análisis de orina: hematíes 4+, proteínas 2+. Se realiza una biopsia renal que revela una glomerulonefritis difusa con semilunas. ¿Cuál de las siguientes pruebas confirmaría el diagnóstico?:",
+    "opciones": [
+      "Concentración de complemento C3.",
+      "Títulos de anticuerpos antimembrana basal glomerular.",
+      "Títulos de antiestreptolisina O.",
+      "Cultivo de heces para Escherichia coli O157:H7."
+    ],
+    "id": "2023-136",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Nefrología",
+    "tema": "Glomerulopatías"
+  },
+  {
+    "num": 137,
+    "enunciado": "Paciente de 36 años que acude a urgencias por mal estado general. No tiene analíticas previas. Se detecta creatinina 10 mg/dL, Hb 6,5 g/L, ausencia de microalbuminuria, PTH 500 pg/ml, diuresis total conservada. Ecografía: riñones reducidos de tamaño. ¿Cuál de los siguientes diagnósticos es más probable?:",
+    "opciones": [
+      "Poliquistosis renal autosómica dominante.",
+      "Glomerulonefritis rápidamente evolutiva.",
+      "Nefropatía tubulointersticial crónica.",
+      "Nefropatía diabética."
+    ],
+    "id": "2023-137",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Nefrología",
+    "tema": "Función renal y sedimento"
+  },
+  {
+    "num": 138,
+    "enunciado": "Mujer de 32 años, embarazada de 10 semanas, que presenta en control rutinario bacteriuria asintomática. ¿Cuál de las siguientes medidas le parece más apropiada?:",
+    "opciones": [
+      "Vigilancia estrecha y si aparecen síntomas iniciar tratamiento antibiótico empírico con amoxicilina 7-10 días.",
+      "Tratamiento empírico con fosfomicina a dosis única de 3 g y, si persiste la bacteriuria, urocultivo para valorar la sensibilidad.",
+      "Tomar muestra para urocultivo y comenzar de inmediato tratamiento empírico con betalactámicos durante 4-7 días.",
+      "Ecografía para descartar complicaciones, urocultivo e iniciar tratamiento empírico con nitrofurantoína 5-7 días."
+    ],
+    "id": "2023-138",
+    "anio": 2023,
+    "correcta": null,
+    "reserva": false,
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "Medidas de asociación"
+  },
+  {
+    "num": 139,
+    "enunciado": "Varón de 73 años que acude a urgencias por dolor en zona lumbosacra que irradia hacia ambos flancos e hipogastrio de dos semanas de evolución que no cede con ibuprofeno a dosis altas. Tiene antecedentes de hipertensión, aneurisma de aorta infrarrenal y hernia discal L5-S1. Refiere pérdida de 6 kg de peso en el último mes. Exploración: Regular estado general, palidez mucocutánea y puñopercusión renal dudosa bilateral, sin otros hallazgos. Analítica: Hb 8,2 g/dL, VCM 81 fL, leucocitos 6.330 (fórmula normal), glucosa 89 mg/dL, urea 228 mg/dL, creatinina 5,4 mg/dL, Na 134 mEq/L, K 5,1mEq/L, Ca 11,3 mg/dL, proteínas totales 8,2 g/dL, albúmina 3,0 g/dL, PCR 0,54 mg/dL. Orina: proteínas 30 mg/dL con proteinuria estimada 1,5 g/24h. Sedimento de orina: leucocitos 20-30/campo, eritrocitos >50/campo. ¿Qué diagnóstico le parece más probable como causa del fracaso renal?:",
+    "opciones": [
+      "Nefropatía intersticial aguda por analgésicos.",
+      "Mieloma múltiple.",
+      "Pielonefritis aguda.",
+      "Progresión del aneurisma aórtico con afectación bilateral de las arterias renales."
+    ],
+    "id": "2023-139",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Nefrología",
+    "tema": "Función renal y sedimento"
+  },
+  {
+    "num": 140,
+    "enunciado": "Varón de 45 años que es traído a urgencias por presentar crisis tónico-clónicas en la vía pública. Se encuentra confundido y con respuestas poco coherentes e imprecisas. Revisando su historia, vemos que está diagnosticado de esquizofrenia y cuadro depresivo, pero parece que lleva unas semanas sin tomar el tratamiento. Exploración: estuporoso, sin otros hallazgos. Analítica con hemograma normal, glucosa 98 mg/dL, urea 37 mg/dL, creatinina 0,8 mg/dL, Na 118 mEq/L, K 3,4 mEq/L, Ca 9,7 mg/dL, osmolaridad sérica 252 mOsm/kg, osmolaridad urinaria 78 mOsm/kg, densidad de orina 1002, sedimento normal. ¿Cuál es la causa más probable de sus alteraciones electrolíticas?:",
+    "opciones": [
+      "Insuficiencia suprarrenal.",
+      "Polidipsia primaria.",
+      "Diabetes insípida.",
+      "Síndrome de secreción inadecuada de ADH."
+    ],
+    "id": "2023-140",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Nefrología",
+    "tema": "Función renal y sedimento"
+  },
+  {
+    "num": 141,
+    "enunciado": "En relación con la prostatectomía radical para el tratamiento del cáncer de próstata, señale la respuesta INCORRECTA:",
+    "opciones": [
+      "Los factores relacionados con la continencia después de una prostatectomía radical incluyen edad avanzada, longitud de la uretra y experiencia del cirujano.",
+      "La recuperación de la función eréctil tras la prostatectomía radical se asocia con individuos más jóvenes, calidad de las erecciones antes de la operación y ausencia de daño a los haces neurovasculares.",
+      "El alprostadilo puede ayudar a recuperar una función sexual satisfactoria.",
+      "Un PSA >0,01 tras una prostatectomía radical es indicativo de recidiva bioquímica."
+    ],
+    "id": "2023-141",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Oncología",
+    "tema": "Tumores genitourinarios"
+  },
+  {
+    "num": 142,
+    "enunciado": "En el cáncer de próstata es cierto que:",
+    "opciones": [
+      "Los pacientes con enfermedad clínicamente localizada se tratan con prostatectomía radical, radioterapia o vigilancia activa.",
+      "Para su diagnóstico, los esquemas contemporáneos aconsejan biopsias con 10 cilindros.",
+      "Después de la prostatectomía radical, el PSA se vuelve indetectable en sangre en dos semanas.",
+      "En su tratamiento se utilizan antiandrógenos no esteroideos de primera generación, como bicalutamida y abiraterona."
+    ],
+    "id": "2023-142",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Oncología",
+    "tema": "Tumores genitourinarios"
+  },
+  {
+    "num": 143,
+    "enunciado": "La realización de la biopsia selectiva del ganglio centinela y el mapa linfático en el cáncer de mama:",
+    "opciones": [
+      "Está indicada en el cáncer de mama diseminado.",
+      "Está indicada si hay afectación clínica de los ganglios axilares.",
+      "Si es negativa no necesita ampliar la cirugía axilar.",
+      "No está indicada en varones con cáncer de mama."
+    ],
+    "id": "2023-143",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Oncología",
+    "tema": "Cáncer de mama"
+  },
+  {
+    "num": 144,
+    "enunciado": "En relación con el tratamiento con radioterapia, señale la respuesta INCORRECTA:",
+    "opciones": [
+      "Puede ser una alternativa de tratamiento curativo en diversas situaciones en oncología.",
+      "Se emplea también para determinadas patologías benignas.",
+      "Está contraindicada para el tratamiento de tumores pediátricos.",
+      "Tiene una demostrada utilidad en el control del dolor por metástasis óseas."
+    ],
+    "id": "2023-144",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Oncología",
+    "tema": "Principios del tratamiento oncológico"
+  },
+  {
+    "num": 145,
+    "enunciado": "Paciente con diagnóstico de glioblastoma multiforme. El informe de anatomía patológica refiere la presencia de metilación del promotor del gen MGMT (metil guanina metil transferasa). Con respecto al tratamiento de este paciente:",
+    "opciones": [
+      "Esta información no es relevante.",
+      "La presencia de la metilación aumenta la supervivencia en pacientes tratados con temozolamida.",
+      "La presencia de la metilación contraindicaría el tratamiento con temozolamida.",
+      "La presencia de la metilación nos apoyaría la decisión de tratamiento con cisplatino frente al uso de un agente alquilante."
+    ],
+    "id": "2023-145",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Genética",
+    "tema": "General"
+  },
+  {
+    "num": 146,
+    "enunciado": "La radioterapia en el tratamiento del cáncer de mama localmente avanzado y pronóstico molecular adverso:",
+    "opciones": [
+      "Debe incluir las regiones ganglionares locorregionales.",
+      "Está contraindicada después de la mastectomía.",
+      "Está contraindicada después de la quimioterapia neoadyuvante.",
+      "Su mejor alternativa estética es la irradiación parcial de la mama."
+    ],
+    "id": "2023-146",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Oncología",
+    "tema": "Cáncer de mama"
+  },
+  {
+    "num": 147,
+    "enunciado": "Varón de 19 años, asintomático, que presenta en una analítica preoperatoria una trombopenia (plaquetas 43 x 109/L) con niveles de hemoglobina y leucocitos normales. ¿Cuál de las siguientes actuaciones hay que realizar en primer lugar?:",
+    "opciones": [
+      "Iniciar tratamiento con prednisona vía oral.",
+      "Realizar una biopsia de medula ósea para ver si la trombopenia es de origen central o periférico.",
+      "Realizar un examen morfológico del frotis sanguíneo para descartar la presencia de agregados plaquetarios inducidos por el anticoagulante.",
+      "Transfundir un concentrado de plaquetas para evitar un problema hemorrágico."
+    ],
+    "id": "2023-147",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Hematología",
+    "tema": "Anemias"
+  },
+  {
+    "num": 148,
+    "enunciado": "Varón de 35 años, diagnosticado de hemofilia A desde la infancia, que recibe un trasplante hepático por hepatopatía crónica por virus de hepatitis C. Seis meses después del procedimiento presenta un estudio de coagulación normal con actividad de factor VIII del 100 %. ¿Cuál de las siguientes afirmaciones es cierta?:",
+    "opciones": [
+      "La hemofilia se ha curado ya que el factor VIII se sintetiza en el hígado.",
+      "El tratamiento inmunosupresor ha solucionado el problema ya que estamos ante un cuadro autoinmune.",
+      "La larga vida media de los factores antihemofílicos usados en el trasplante hace que su efecto perdure varios meses.",
+      "Solo puede tratarse de un error o artefacto de laboratorio, ya que la hemofilia A es una enfermedad genética incurable hoy en día."
+    ],
+    "id": "2023-148",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Hematología",
+    "tema": "Hemostasia y trombosis"
+  },
+  {
+    "num": 149,
+    "enunciado": "Varón de 65 años que consulta por astenia progresiva y sensación de hormigueo en manos y pies. En la exploración física presenta tez amarillenta y disminución de la sensibilidad vibratoria y posicional en zonas distales. En el hemograma se observa VCM 120 fl con anisocitosis. Lo más probable es que padezca:",
+    "opciones": [
+      "Mielopatía cervicoartrósica.",
+      "Mielitis necrosante subaguda.",
+      "Mielosis funicular.",
+      "Mielopatía crónica de la esclerosis múltiple."
+    ],
+    "id": "2023-149",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "Pruebas diagnósticas"
+  },
+  {
+    "num": 150,
+    "enunciado": "Varón de 41 años ingresado en la UCI por neumonía grave que precisa intubación y administración de catecolaminas. A la exploración se observa sangrado alrededor de los lugares de venopunción. Sus resultados de laboratorio son: 15.500 leucocitos; Hb 10,4 g/dL; Hcto 32 %; 52.000 plaquetas; LDH 820 U (normal 110-210); recuento de reticulocitos 4 %. ¿Cuál de los siguientes resultados NO es de esperar en este paciente?:",
+    "opciones": [
+      "Fibrinógeno bajo.",
+      "Concentración elevada de antitrombina y proteína C.",
+      "Tiempo de protrombina y tiempo parcial de tromboplastina activada alargados.",
+      "Presencia de productos de degradación de la fibrina (dímero D)."
+    ],
+    "id": "2023-150",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Anestesiología",
+    "tema": "General"
+  },
+  {
+    "num": 151,
+    "enunciado": "¿Cuál de los siguientes factores NO se ha asociado específicamente a un mayor riesgo de caídas en personas mayores?:",
+    "opciones": [
+      "Osteoporosis.",
+      "Déficit visual.",
+      "Artrosis.",
+      "Polifarmacia."
+    ],
+    "id": "2023-151",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Geriatría",
+    "tema": "Caídas"
+  },
+  {
+    "num": 152,
+    "enunciado": "El Short Physical Performance Battery (SPPB) es una prueba de rendimiento físico empleada para la valoración de la función física, de la fragilidad y del riesgo de caídas en los mayores. ¿Qué aspectos se evalúan en este test?:",
+    "opciones": [
+      "El equilibrio, la velocidad de la marcha y la capacidad para subir y bajar escaleras.",
+      "El equilibrio, la velocidad de la marcha y la capacidad para levantarse y sentarse de una silla.",
+      "El equilibrio, la velocidad de la marcha y la resistencia de los miembros superiores.",
+      "El equilibrio, la capacidad para subir y bajar escaleras y la capacidad para levantarse y sentarse de una silla."
+    ],
+    "id": "2023-152",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Geriatría",
+    "tema": "Fragilidad"
+  },
+  {
+    "num": 153,
+    "enunciado": "Uno de los siguientes mecanismos NO se ha propuesto en la patogenia básica del delirium en el paciente mayor:",
+    "opciones": [
+      "La neuroinflamación.",
+      "El estrés oxidativo.",
+      "La excesiva actividad colinérgica.",
+      "El exceso de dopamina."
+    ],
+    "id": "2023-153",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Geriatría",
+    "tema": "Delirium"
+  },
+  {
+    "num": 154,
+    "enunciado": "Respecto a las prescripciones potencialmente inadecuadas en la persona mayor, es cierto que:",
+    "opciones": [
+      "Las benzodiacepinas no aumentan el riesgo de caídas.",
+      "No existen criterios que faciliten la correcta prescripción de fármacos en este grupo de población.",
+      "Se recomienda la utilización de metformina en diabéticos con filtrados glomerulares menores de 30 ml/min.",
+      "Los estrógenos tópicos vaginales o el pesario con estrógenos están indicados para la vaginitis atrófica sintomática."
+    ],
+    "id": "2023-154",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Geriatría",
+    "tema": "Polifarmacia"
+  },
+  {
+    "num": 155,
+    "enunciado": "En relación con la valoración funcional del paciente mayor, señale la respuesta INCORRECTA:",
+    "opciones": [
+      "Debe interpretarse como una medida global de la repercusión general de los problemas de salud en el paciente mayor.",
+      "Existe una jerarquía progresiva obligada tanto para la adquisición como para la pérdida de las actividades de la vida diaria (AVD), desde las instrumentales hasta las avanzadas.",
+      "En los pacientes mayores hospitalizados, se debe usar el estado funcional previo al ingreso hospitalario, para establecer así el plan de tratamiento y poner en marcha los objetivos realistas de la intervención.",
+      "Se suele medir con informes autorreferidos o notificados por una tercera persona, aunque en ocasiones, algunos miembros del equipo realizan una evaluación estructurada para medir la capacidad funcional real."
+    ],
+    "id": "2023-155",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Geriatría",
+    "tema": "Nutrición en mayores"
+  },
+  {
+    "num": 156,
+    "enunciado": "Mujer de 79 años con antecedentes de HTA y gonartrosis bilateral, independiente para las actividades de la vida diaria, vive sola. Durante una visita al médico de familia se valora la sarcopenia. Realiza el test de levantarse de la silla para 5 elevaciones en 20 segundos, y el test Timed Up and Go en 26 segundos. Señale la respuesta correcta:",
+    "opciones": [
+      "No presenta riego de caídas.",
+      "Tiene el diagnóstico de sarcopenia confirmada.",
+      "Si tuviera sarcopenia, ésta sería grave",
+      "No se sospecha sarcopenia."
+    ],
+    "id": "2023-156",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Geriatría",
+    "tema": "Fragilidad"
+  },
+  {
+    "num": 157,
+    "enunciado": "Varón de 24 años con ginecomastia bilateral, vello corporal escaso, testes de 3 cc, firmes, testosterona total 257 ng/dL (N>350), LH 11 mUI/mL (N<10), FSH 24 mUI/mL (N<10). El siguiente paso en el diagnóstico es:",
+    "opciones": [
+      "Cariotipo.",
+      "Biopsia testicular.",
+      "RM de hipófisis.",
+      "Estudio del receptor de FSH."
+    ],
+    "id": "2023-157",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Anatomía Patológica",
+    "tema": "General"
+  },
+  {
+    "num": 158,
+    "enunciado": "En relación con la hiperprolactinemia, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "La hiperprolactinemia puede estar ocasionada por fármacos.",
+      "El hipertiroidismo provoca elevación de prolactina.",
+      "El tratamiento médico de elección son los agonistas dopaminérgicos.",
+      "Causa amenorrea hipogonadotropa."
+    ],
+    "id": "2023-158",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Endocrinología",
+    "tema": "Hipófisis e hipotálamo"
+  },
+  {
+    "num": 159,
+    "enunciado": "Mujer de 63 años con diabetes mellitus tipo 2 de siete años de evolución, en tratamiento con metformina. HbA1c 7,6 %, índice de masa corporal 41,3 kg/m2. Para el tratamiento de la obesidad en esta paciente ¿cuál es la mejor opción de las siguientes?:",
+    "opciones": [
+      "Pioglitazona.",
+      "Empagliflozina.",
+      "Semaglutida.",
+      "Alogliptina."
+    ],
+    "id": "2023-159",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Endocrinología",
+    "tema": "Diabetes mellitus"
+  },
+  {
+    "num": 160,
+    "enunciado": "Mujer de 24 años que consulta por odinofagia intensa de dos días de duración. Indica que tuvo mialgias y tos seca unos diez días antes, que se alivió la semana pasada. Se siente temblorosa y con sudoración. La exploración no muestra eritema o exudado faríngeo, pero sí dolor a la palpación en región anterior cervical baja, sin nódulos, masas ni adenopatías. En la exploración física tiene pulso 110 lpm, temperatura 38,2 ºC y un ligero temblor en reposo. ¿Cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "Tiroiditis subaguda.",
+      "Tiroiditis linfocitaria focal.",
+      "Tiroiditis aguda o infecciosa.",
+      "Enfermedad de Graves-Basedow."
+    ],
+    "id": "2023-160",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Dermatología",
+    "tema": "Dermatosis inflamatorias"
+  },
+  {
+    "num": 161,
+    "enunciado": "Mujer de 83 años ingresada desde hace 20 días por diverticulitis aguda complicada. Como parte de su tratamiento ha precisado una sigmoidectomía y recibe antibioterapia intravenosa con ertapenem desde hace 8 días. Presenta en los últimos días diarrea sin productos patológicos, ingestas del 25 % de lo recomendado y pérdida de 9 kg desde el momento del ingreso; actualmente pesa 75 kg y mide 1,55 m, IMC 31,2 kg/m2. Respecto a su estado nutricional ¿cuál es el diagnóstico más probable?:",
+    "opciones": [
+      "No presenta alteración del estado nutricional.",
+      "Desnutrición grave relacionada con la enfermedad aguda.",
+      "Fallo intestinal por síndrome de intestino corto.",
+      "Obesidad grado II."
+    ],
+    "id": "2023-161",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Paliativos",
+    "tema": "Situación de últimos días"
+  },
+  {
+    "num": 162,
+    "enunciado": "Varón de 37 años con diagnóstico de carcinoma medular de tiroides de 2,6 cm, sin datos de afectación ganglionar en el estudio preoperatorio, tratado mediante tiroidectomía total y linfadenectomía del compartimento central; estadiaje T2N0M0, estadio I. Para el abordaje correcto de la enfermedad, hay que tener en cuenta múltiples aspectos. Seleccione la respuesta correcta:",
+    "opciones": [
+      "El carcinoma medular de tiroides es el segundo tipo histológico de cáncer de tiroides más frecuente y se puede encontrar en el contexto de un síndrome de neoplasia endocrina múltiple tipo 2.",
+      "En la mayoría de los casos es esporádico y para el seguimiento bioquímico de la enfermedad se pueden usar tanto la calcitonina, como el CEA o la tiroglobulina.",
+      "El tratamiento sustitutivo con levotiroxina debe ajustarse para conseguir una TSH suprimida.",
+      "Siempre está indicado el estudio genético del protooncogen RET, ya que se puede encontrar mutado tanto en los carcinomas medulares hereditarios como en los esporádicos."
+    ],
+    "id": "2023-162",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Endocrinología",
+    "tema": "Tiroides"
+  },
+  {
+    "num": 163,
+    "enunciado": "En el manejo perioperatorio del control glucémico en un paciente diabético sometido a una artroplastia de cadera señale la afirmación INCORRECTA:",
+    "opciones": [
+      "El control glucémico intensivo en el periodo perioperatorio por lo común se acompaña de mejoría en los resultados.",
+      "Las cifras de glucemia deseadas se situarán entre 100 y 180 mg/100mL en el periodo perioperatorio.",
+      "Si el control glucémico es muy deficiente (HbA1c >9 %) debería intentarse su optimización antes de la cirugía.",
+      "La optimización del control glucémico perioperatorio reduce las infecciones y, en pacientes quirúrgicos críticos, puede reducir la mortalidad."
+    ],
+    "id": "2023-163",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Cirugía General",
+    "tema": "Valoración perioperatoria"
+  },
+  {
+    "num": 164,
+    "enunciado": "Varón de 80 años procedente de una residencia que presenta una sepsis de origen urinario que no ha respondido al tratamiento empírico con ceftriaxona. En los hemocultivos y urocultivos crece E. coli resistente a cefalosporinas. El laboratorio nos informa que es una cepa productora de betalactamasas de espectro extendido. ¿Qué antibiótico, entre los siguientes, debe utilizarse?:",
+    "opciones": [
+      "Ertapenem.",
+      "Amoxicilina/clavulánico.",
+      "Tigeciclina.",
+      "Ceftazidima."
+    ],
+    "id": "2023-164",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Infecciosas",
+    "tema": "Antimicrobianos"
+  },
+  {
+    "num": 165,
+    "enunciado": "Varón que consulta por haber tenido, hace 48 horas, una relación sexual de riesgo sin protección, con eyaculación, con una persona con VIH que está en tratamiento antirretroviral y mantiene una carga viral indetectable desde hace años. La prueba de VIH hecha al paciente en ese momento en urgencias es negativa. ¿Cuál es la mejor recomendación que debemos darle?:",
+    "opciones": [
+      "No debe hacer nada, ya que el riesgo de transmisión del VIH es insignificante.",
+      "Debe recomendarse gammaglobulina IV en las primeras 72 horas.",
+      "Debe hacer profilaxis postexposición frente al VIH durante 28 días.",
+      "Podría haber realizado profilaxis postexposición, pero ya es tarde para iniciarla."
+    ],
+    "id": "2023-165",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Infecciosas",
+    "tema": "VIH y sida"
+  },
+  {
+    "num": 166,
+    "enunciado": "Un paciente de 22 años presenta síntomas de proctitis, con moco, tenesmo rectal y fiebre. En la exploración se encuentra febril y presenta adenopatías inguinales bilaterales. La PCR del exudado rectal muestra Chlamydia trachomatis serovar linfogranuloma venéreo. ¿Cuál de los siguientes es el mejor tratamiento?:",
+    "opciones": [
+      "Doxiciclina 100 mg cada 12 horas durante 21 días.",
+      "Cloxacilina 500 mg cada 6 horas durante 7 días.",
+      "Ceftriaxona 0,5 g IM (una única dosis) y azitromicina 1 g VO (una única dosis).",
+      "Moxifloxacino 400 mg una vez al día durante 7 días."
+    ],
+    "id": "2023-166",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Cirugía General",
+    "tema": "Hernias"
+  },
+  {
+    "num": 167,
+    "enunciado": "Varón de 34 años diagnosticado de otitis media 5 días antes, sin otros antecedentes, que comienza con fiebre de 39 ºC, cefalea y rigidez de nuca. Se realiza una punción lumbar que es sugerente de meningitis bacteriana. Decide iniciar tratamiento empírico hasta recibir el cultivo y los resultados del antibiograma. ¿Cuál de los siguientes sería el mejor tratamiento?:",
+    "opciones": [
+      "Ceftriaxona más vancomicina.",
+      "Cefotaxima más ampicilina.",
+      "Moxifloxacino más vancomicina.",
+      "Meropenem más ampicilina."
+    ],
+    "id": "2023-167",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Infecciosas",
+    "tema": "Antimicrobianos"
+  },
+  {
+    "num": 168,
+    "enunciado": "En las faringitis causadas por Streptococcus pyogenes del grupo A es cierto que:",
+    "opciones": [
+      "El cuadro clínico es diagnóstico: fiebre elevada, malestar general, dolor de garganta y en ocasiones, adenopatías.",
+      "Los test de diagnóstico rápido presentan una elevada sensibilidad, por lo que si el resultado es positivo podemos establecer un diagnóstico definitivo.",
+      "La pauta de tratamiento de elección es amoxicilina-clavulánico 875 mg cada 8 horas durante 10 días.",
+      "El tratamiento antibiótico ha demostrado reducir la posibilidad de fiebre reumática pero no de glomerulonefritis postestreptocócica."
+    ],
+    "id": "2023-168",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Infecciosas",
+    "tema": "Antimicrobianos"
+  },
+  {
+    "num": 169,
+    "enunciado": "Paciente de 72 años, con antecedentes de diabetes mellitus e hipertensión arterial, que presenta fiebre de tres semanas de evolución con malestar general, sin foco aparente aunque se intuía un soplo cardiaco por lo que es ingresado. Los hemocultivos fueron positivos para Staphylococcus aureus resistente a la meticilina con sensibilidad intermedia a vancomicina. Un ecocardiograma mostró una imagen compatible con vegetación sobre la válvula mitral. Se inició tratamiento con daptomicina 10 mg/kg IV una vez al día. Tras siete días de tratamiento sigue con fiebre y presenta ortopnea. En la exploración aparece un soplo sistólico 3/6 en ápex, irradiado a axila izquierda. La Rx de tórax muestra un infiltrado pulmonar bilateral hiliofugal alvéolo-intersticial. ¿Cuál de las siguientes es la actitud más adecuada?:",
+    "opciones": [
+      "Indicar cirugía de recambio valvular urgente.",
+      "Añadir ceftarolina IV, diuréticos y control en cuidados intensivos.",
+      "Retirar daptomicina y pautar vancomicina a dosis altas y gentamicina, junto con diuréticos y control en cuidados intensivos.",
+      "Solicitar un nuevo ecocardiograma, administrar tratamiento diurético y control en cuidados intensivos."
+    ],
+    "id": "2023-169",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Cardiología",
+    "tema": "Hipertensión arterial"
+  },
+  {
+    "num": 170,
+    "enunciado": "Mujer de 67 años que sufrió dos meses antes de la consulta una infección por Clostridioides difficile. Acude por un nuevo cuadro compatible con una infección recurrente por el mismo germen. ¿Cuál es el tratamiento más eficaz para evitar recurrencias adicionales de la infección?:",
+    "opciones": [
+      "Metronidazol.",
+      "Fidaxomicina.",
+      "Vancomicina.",
+      "Rifaximina."
+    ],
+    "id": "2023-170",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Pediatría",
+    "tema": "Infecciones pediátricas"
+  },
+  {
+    "num": 171,
+    "enunciado": "Mujer de 52 años con hipertensión arterial de difícil control que consulta por la aparición de lesiones eritematosas en las mejillas, el tórax y los brazos, junto a poliartralgias, tras iniciar tratamiento con hidralazina. Los análisis de autoinmunidad básica detectan positividad de los anticuerpos antinucleares de 1:160 (N <1:80). Ante la sospecha de lupus inducido por fármacos, ¿cuál de los siguientes autoanticuerpos debe investigarse?:",
+    "opciones": [
+      "Anticuerpos antihistona.",
+      "Anticuerpos anticitoplasma de neutrófilo.",
+      "Anticuerpos anticromatina.",
+      "Anticuerpos antifosfolipidos."
+    ],
+    "id": "2023-171",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Reumatología",
+    "tema": "Lupus y conectivopatías"
+  },
+  {
+    "num": 172,
+    "enunciado": "En una paciente diagnosticada recientemente de esclerodermia difusa, ¿cuáles son los controles que deben realizarse periódicamente durante los primeros meses de evolución?:",
+    "opciones": [
+      "Ecocardiografía Doppler y electrocardiograma.",
+      "Índice de Rodnan (prueba del grosor de la piel) y capilaroscopia.",
+      "Función renal y presión arterial.",
+      "Pruebas funcionales respiratorias y TC de tórax."
+    ],
+    "id": "2023-172",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "Pruebas diagnósticas"
+  },
+  {
+    "num": 173,
+    "enunciado": "Varón de 23 años, de raza caucásica y natural de Zaragoza, sin antecedentes patológicos ni familiares destacables. Desde los cinco años presenta episodios autolimitados de fiebre hasta 39 ºC, dolor abdominal difuso, mialgias generalizadas y lesiones eritematosas en la parte inferior de las piernas. A la edad de 10 años fue apendicectomizado, aunque en el apéndice no se evidenciaron signos inflamatorios. Los episodios duran unos 23 días, mejoran con AINE y se repiten cada 1 o 2 meses. Durante los brotes febriles, en la exploración física destaca un dolor abdominal difuso con defensa a la palpación superficial y lesiones erisipeloides en la cara antero-lateral y distal de las piernas, y en los análisis una elevación de la proteína C reactiva de hasta 6 mg/dL (N <1 mg/dL), que se normalizan en periodos sin fiebre. ¿Cuál es el diagnóstico inicial más probable?:",
+    "opciones": [
+      "Síndrome de Muckle-Wells (síndrome periódico asociado a criopirina).",
+      "Fiebre mediterránea familiar.",
+      "Síndrome de Blau (granulomatosis artrocutaneouveal).",
+      "Síndrome periódico asociado al receptor del factor de necrosis tumoral."
+    ],
+    "id": "2023-173",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Bioética/Legal",
+    "tema": "Documentación clínica"
+  },
+  {
+    "num": 174,
+    "enunciado": "Mujer de 41 años con antecedentes de retraso del crecimiento durante la infancia sin alteración en los estadios del desarrollo. Refiere intolerancia al ejercicio desde la juventud que describe como falta de habilidad para los deportes. En los últimos 4 años refiere aumento del perímetro abdominal; una ecografía evidenció hepatomegalia leve, uniforme, sin datos ecográficos de cirrosis. Tras una infección leve por COVID-19 hace 8 meses desarrolla inestabilidad y debilidad simétrica generalizada y progresiva que le impide realizar las actividades de la vida diaria, con episodios de sudoración. Exploración física: fuerza muscular globalmente disminuida de forma simétrica. Discreta hepatomegalia no dolorosa. Análisis: pH arterial 7,38, PaO2 99 mmHg, PaCO2 39 mmHg, glucemia 49 mg/dL, ASAT/ALAT 63/71 U/L, lactato 14 mg/dL (N: 520), amonio 25 µmol/L (N: 9-33), TSH: 4,6 mUI/L (N: 0,37-4,7), creatincinasa 500 U/L (N: <300), cetonuria ++. Un ecocardiograma evidenció ligera hipertrofia y dilatación del ventrículo izquierdo. ¿Cuál de los siguientes es el diagnóstico más probable?:",
+    "opciones": [
+      "Glucogenosis tipo III.",
+      "Síndrome post COVID-19.",
+      "Hipertiroidismo primario.",
+      "Alteración en la beta-oxidación de los ácidos grasos."
+    ],
+    "id": "2023-174",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Pediatría",
+    "tema": "Crecimiento y desarrollo"
+  },
+  {
+    "num": 175,
+    "enunciado": "Mujer de 42 años que desde hace 4 años, con el frío, presenta cambio de coloración de los dedos de las manos con intensa palidez. Desde hace unos meses precisa tratamiento con omeprazol por sensación de ardor retroesternal ocasional y en la exploración se observa dificultad para pinzar la piel en el dorso de las manos. ¿Cuál de los siguientes autoanticuerpos consideramos esencial para su correcto seguimiento, por las consecuencias pronósticas que comportaría su positividad?:",
+    "opciones": [
+      "Anti-ADN",
+      "Anti-proteinasa 3.",
+      "Anti-membrana basal glomerular.",
+      "Anti-ARN polimerasa III."
+    ],
+    "id": "2023-175",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Dermatología",
+    "tema": "General"
+  },
+  {
+    "num": 176,
+    "enunciado": "En el momento del diagnóstico de un síndrome de Sjögren, ¿qué factores se asocian a la posibilidad de desarrollar un linfoma B?:",
+    "opciones": [
+      "Fiebre y adenopatías.",
+      "Anticuerpos anti-La y anti-Ro.",
+      "Esplenomegalia y pancitopenia.",
+      "Hipocomplementemia y crioglobulinemia."
+    ],
+    "id": "2023-176",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Pediatría",
+    "tema": "Crecimiento y desarrollo"
+  },
+  {
+    "num": 177,
+    "enunciado": "Varón de 45 años, no fumador y no consume alcohol, que consulta por disnea progresiva de dos meses de evolución. Exploración física: afebril, frecuencia respiratoria 19 rpm, frecuencia cardiaca 120 lpm, SatO2 93 %. Lesiones cutáneas de aspecto ulceroso en palmas y dedos de las manos; estertores crepitantes en ambas bases pulmonares; fuerza muscular normal. Análisis: CK 300 UI/L (N: <150) y aldolasa 12 UI/L (N: <6 ). Radiografía de tórax: patrón intersticial bibasal. Una biopsia muscular evidenció necrosis de células musculares, atrofia perifascicular e infiltrados inflamatorios perivasculares. ¿Cuál de los siguientes es el diagnóstico más probable?:",
+    "opciones": [
+      "Dermatomiositis asociada al autoanticuerpo anti-TIF1-gamma (transcription intermediary factor 1-gamma).",
+      "Miopatía inflamatoria idiopática asociada al autoanticuerpo anti-FHL-1 (Four and a half LIM domains 1).",
+      "Dermatomiositis asociada al autoanticuerpo anti-MDA-5 (melanoma diﬀerentiationassociated gen 5).",
+      "Miopatía miofibrilar asociada al anticuerpo anti-desmina."
+    ],
+    "id": "2023-177",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Neumología",
+    "tema": "EPOC"
+  },
+  {
+    "num": 178,
+    "enunciado": "Varón de 56 años, que acude para control de su diabetes mellitus tipo 2. En tratamiento con metformina 850 mg dos veces al día desde hace ocho semanas. Refiere encontrarse bien, sin poliuria ni polidipsia, con controles glucémicos entre 140180 mg/dL. Su última HbA1c fue 7,7 %. Exploración física: tensión arterial 137/86 mmHg y pulso 74 lpm. El fondo de ojo revela retinopatía proliferativa leve. En el sedimento urinario se observa microalbuminuria de 180 mg/g creatinina. ¿Cuál es el siguiente paso más adecuado?:",
+    "opciones": [
+      "Estudio de orina de 24 horas para determinación de proteínas y creatinina.",
+      "Indicar una ecografía renal.",
+      "Iniciar tratamiento con antagonistas del calcio.",
+      "Iniciar tratamiento con IECAs."
+    ],
+    "id": "2023-178",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Endocrinología",
+    "tema": "Diabetes mellitus"
+  },
+  {
+    "num": 179,
+    "enunciado": "Mujer de 65 años que consulta por hipercolesterolemia. Niega antecedentes personales o familiares de dislipemia. En la analítica destaca: colesterol total 500 mg/dL, colesterol LDL 350 mg/dL, HDL 38 mg/dL y triglicéridos 206 mg/dL. Resto de análisis y hormonas tiroideas normales, salvo proteínas totales 5,9 g/dL (N: 6,4-8,3) y albúmina 3 g/dL (N: 3,5-5). Orina elemental con relación albúmina/creatinina de 2.000 mg/g y proteinuria +++. En el examen físico no hay xantomas ni arco corneal, sí discretos edemas maleolares. ¿Cuál de los siguientes es el diagnóstico más probable?:",
+    "opciones": [
+      "Dislipemia secundaria a un síndrome nefrótico.",
+      "Hipercolesterolemia familiar heterocigota.",
+      "Hipercolesterolemia familiar homocigota.",
+      "Hipercolesterolemia familiar recesiva por afectación del gen LDLRAP1."
+    ],
+    "id": "2023-179",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Endocrinología",
+    "tema": "Dislipidemias"
+  },
+  {
+    "num": 180,
+    "enunciado": "¿Qué tipo de deseos del paciente NO pueden atenderse en una planificación anticipada de decisiones (o planificación compartida de la atención)?:",
+    "opciones": [
+      "Rechazo de intervenciones con riesgo vital.",
+      "Donación de órganos.",
+      "Rechazo de intervenciones sin riesgo vital.",
+      "Instauración de intervenciones fútiles, sin indicación clínica."
+    ],
+    "id": "2023-180",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Gestión",
+    "tema": "Planificación sanitaria"
+  },
+  {
+    "num": 181,
+    "enunciado": "Mujer de 89 años, institucionalizada en residencia desde hace 5 años por demencia tipo Alzheimer de 8 años de evolución. Es dependiente para todas las actividades básicas de la vida diaria y presenta deterioro cognitivo grave. No reconoce a sus familiares ni es capaz de emitir lenguaje. Ingresa por un cuadro de infección respiratoria de mecanismo aspirativo. Tras completar un ciclo antibiótico evoluciona favorablemente pero al intentar reintroducir la ingesta oral persiste disfagia con riesgo alto de aspiración. El médico responsable propone a los hijos no iniciar estrategias de alimentación enteral por sondas, sino dejar la enfermedad a su evolución natural, realizando un tratamiento sintomático de eventuales complicaciones. ¿Qué concepto ético subyace a esta decisión clínica?:",
+    "opciones": [
+      "Rechazo al tratamiento.",
+      "Eutanasia activa.",
+      "Limitación de esfuerzo terapéutico.",
+      "Obstinación terapéutica."
+    ],
+    "id": "2023-181",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Neurología",
+    "tema": "Deterioro cognitivo"
+  },
+  {
+    "num": 182,
+    "enunciado": "Paciente de 48 años, diagnosticado de esclerosis lateral amiotrófica hace 3 años. Precisa ayuda para todas las actividades básicas de la vida diaria y sonda para mantener su alimentación. En el último año, ha tenido varios ingresos por infecciones respiratorias. Actualmente ingresa por una nueva infección respiratoria con insuficiencia respiratoria global asociada. El paciente requiere ventilación mecánica no invasiva como parte del tratamiento. Tras 5 días de ingreso, sin presentar mejoría clínica, el paciente manifiesta que está viviendo un sufrimiento intolerable , que no encuentra sentido a continuar viviendo en una situación así y solicita que se le retire la ventilación mecánica, aunque le provoque la muerte. Después de varias conversaciones, Vd. confirma con el paciente que este es su deseo y que su familia apoya la decisión. Esta se trata de una decisión de:",
+    "opciones": [
+      "Rechazo de tratamiento.",
+      "Limitación del esfuerzo terapéutico.",
+      "Obstinación terapéutica.",
+      "Eutanasia."
+    ],
+    "id": "2023-182",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Paliativos",
+    "tema": "Situación de últimos días"
+  },
+  {
+    "num": 183,
+    "enunciado": "Varón de 65 años traído al servicio de Urgencias intubado y sedado por un politraumatismo tras un accidente de tráfico. Tras la valoración inicial se objetiva una laceración esplénica que requiere intervención quirúrgica urgente. ¿Cómo se debería proceder con el proceso de consentimiento y la firma del formulario de consentimiento a la cirugía?:",
+    "opciones": [
+      "No es posible realizar una intervención quirúrgica urgente cuando sólo se obtiene un consentimiento verbal de un representante del paciente.",
+      "Si no se pudiera contactar con ningún familiar o allegado del paciente no podría realizarse la intervención quirúrgica.",
+      "El médico responsable debe intentar contactar con los familiares del paciente y, tras explicar la situación, obtener de ellos el consentimiento para realizar la intervención.",
+      "Sin un documento de consentimiento informado firmado por los familiares del paciente no es posible realizar la intervención."
+    ],
+    "id": "2023-183",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Cirugía General",
+    "tema": "Cirugía colorrectal"
+  },
+  {
+    "num": 184,
+    "enunciado": "En relación con el tratamiento de la depresión mediante fármacos antidepresivos en pacientes con enfermedades terminales. ¿Cuál de las siguientes es la mejor opción?:",
+    "opciones": [
+      "La dosis inicial de los inhibidores selectivos de la recaptación de serotonina debe ser la misma que la utilizada en adultos sin enfermedad terminal.",
+      "Se recomienda evitar los antidepresivos tricíclicos, a menos que se utilicen como complementos en el tratamiento del dolor.",
+      "En pacientes en los que predominan síntomas como ansiedad o insomnio es preferible el uso de fluoxetina.",
+      "La trazodona, incluso cuando se emplea a dosis bajas, está contraindicada por sus frecuentes efectos adversos."
+    ],
+    "id": "2023-184",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Psiquiatría",
+    "tema": "Trastornos del ánimo"
+  },
+  {
+    "num": 185,
+    "enunciado": "En relación con el tratamiento del estreñimiento en los pacientes con enfermedades terminales, señale la respuesta INCORRECTA:",
+    "opciones": [
+      "En presencia de tratamiento con opioides son recomendables los suplementos de fibra vegetal.",
+      "Los elementos fundamentales del tratamiento son los laxantes estimulantes y osmóticos, reblandecedores de heces, líquidos y enemas.",
+      "Para evitar el estreñimiento causado por los opioides se debe recurrir a la combinación de un laxante y un reblandecedor de heces.",
+      "Si no hay defecación tras varios días de tratamiento, se necesita el tacto rectal para extraer el material impactado."
+    ],
+    "id": "2023-185",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Paliativos",
+    "tema": "Situación de últimos días"
+  },
+  {
+    "num": 186,
+    "enunciado": "Varón de 95 años que ingresa en el servicio de urgencias del hospital con el antecedente de traumatismo craneal por caída casual en el domicilio y en una TC craneal se observa hematoma epidural agudo. Fallece poco tiempo después del ingreso en el propio servicio de urgencias. Desde el punto de vista legal, el facultativo responsable tiene la obligación de cumplimentar solo uno de los siguientes documentos:",
+    "opciones": [
+      "Certificado ordinario de defunción.",
+      "Boletín estadístico de defunción con intervención judicial (muerte violenta).",
+      "Boletín estadístico de defunción.",
+      "Parte de lesiones."
+    ],
+    "id": "2023-186",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Bioética/Legal",
+    "tema": "Documentación clínica"
+  },
+  {
+    "num": 187,
+    "enunciado": "Si una persona que es menor de 18 años desea ser donante de órgano de vivo. ¿Cuál de las siguientes afirmaciones es cierta?:",
+    "opciones": [
+      "Si la persona tiene entre 16 y 18 años, la decisión corresponde a la persona menor si demuestra que es capaz de comprender el alcance del procedimiento. pero los padres o tutores deben ser consultados obligatoriamente.",
+      "Si la persona tiene entre 16 y 18 años, la decisión corresponde a los padres o tutores legales, pero la persona menor debe ser consultada si demuestra que es capaz de comprender el alcance del procedimiento.",
+      "En caso de conflicto entre el criterio del menor y el de sus padres o tutores legales, debe resolver un juez mediante la aplicación del principio del interés superior del menor.",
+      "Los menores de 18 años no pueden ser donantes de órganos de vivo, según la Ley. No hay excepciones."
+    ],
+    "id": "2023-187",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Hematología",
+    "tema": "Transfusión y trasplante hematopoyético"
+  },
+  {
+    "num": 188,
+    "enunciado": "especto de la escabiosis o sarna, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "Es una infestación cutánea muy contagiosa causada por el Sarcoptes scabiei.",
+      "Se trata de una erupción polimorfa en la que confluyen lesiones producidas por el propio ácaro que se localizan en los pliegues interdigitales y las muñecas, y en menor medida en las axilas, en las mamas y en el pene.",
+      "En los casos muy persistentes del adulto las lesiones suelen generalizarse por el tronco y la cara.",
+      "El análisis mediante dermatoscopia del final del trayecto de un surco puede poner en evidencia el ácaro, que se ve en forma de ala delta."
+    ],
+    "id": "2023-188",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Infecciosas",
+    "tema": "Parasitosis"
+  },
+  {
+    "num": 189,
+    "enunciado": "Mujer de 49 años, hiperfrecuentadora, que acude a consulta refiriendo precisar un parte de baja laboral, por llevar varios días sin acudir al trabajo al estar todo este tiempo con mareos. Tras una exploración completa y una anamnesis detallada Ud. detecta que está siendo víctima de violencia por parte de su pareja, situación que nunca antes ella le había comentado y que Ud. ha detectado. En qué nivel de prevención sitúa Ud. la actuación del médico:",
+    "opciones": [
+      "Prevención primaria.",
+      "Prevención secundaria.",
+      "Prevención terciaria.",
+      "Prevención cuaternaria."
+    ],
+    "id": "2023-189",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Paliativos",
+    "tema": "Situación de últimos días"
+  },
+  {
+    "num": 190,
+    "enunciado": "Varón de 50 años, sin antecedentes de interés salvo que es fumador de 20 cigarrillos al día. Realiza vida sedentaria y no toma medicación de forma crónica. A la exploración se observa: circunferencia abdominal 104 cm, presión arterial 136/89 mmHg. En la analítica destaca: triglicéridos 160 mg/dL, colesterol HDL 30 mg/dL y glucemia basal 88 mg/dL. Según los criterios diagnósticos de síndrome metabólico del ATPIII, 2001 (Adult Treatment Panel III. The National Cholesterol Education Program). ¿Cuántos criterios presenta?:",
+    "opciones": [
+      "Dos criterios.",
+      "Tres criterios.",
+      "Cuatro criterios.",
+      "Cinco criterios."
+    ],
+    "id": "2023-190",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Endocrinología",
+    "tema": "Dislipidemias"
+  },
+  {
+    "num": 191,
+    "enunciado": "Paciente de 50 años que consulta por presentar una adenopatía localizada. ¿Qué localización de las siguientes debe hacer sospechar un mayor riesgo de malignidad?:",
+    "opciones": [
+      "Retroauricular.",
+      "Supraclavicular.",
+      "Axilar.",
+      "Inguinal."
+    ],
+    "id": "2023-191",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Epidemiología y Preventiva",
+    "tema": "Medidas de asociación"
+  },
+  {
+    "num": 192,
+    "enunciado": "Varón de 70 años, con antecedentes de hipertensión arterial y dislipemia, que consulta a su médico de familia tras ingreso reciente por insuficiencia cardiaca. Actualmente se encuentra asintomático, en tratamiento con enalapril, furosemida, atorvastatina y ácido acetilsalicílico. En la exploración física se observa frecuencia cardíaca 78 lpm, sin signos de insuficiencia cardiaca. En el ecocardiograma realizado durante el ingreso se observa hipertrofia ventricular izquierda y fracción de eyección del 30 %. ¿Cuál es la actitud terapéutica más adecuada?:",
+    "opciones": [
+      "Añadir bisoprolol.",
+      "Añadir diltiazem.",
+      "Suspender enalapril e iniciar losartán.",
+      "Ningún cambio en la medicación."
+    ],
+    "id": "2023-192",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Cardiología",
+    "tema": "Insuficiencia cardíaca"
+  },
+  {
+    "num": 193,
+    "enunciado": "Paciente de 50 años con diabetes mellitus en tratamiento con insulina. ¿Cuál es el objetivo recomendado para la concentración de glucosa plasmática capilar postprandial?:",
+    "opciones": [
+      "< 126 mg/dL.",
+      "< 140 mg/dL.",
+      "< 180 mg/dL.",
+      "< 220 mg/dL."
+    ],
+    "id": "2023-193",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Endocrinología",
+    "tema": "Diabetes mellitus"
+  },
+  {
+    "num": 194,
+    "enunciado": "En pacientes con diabetes mellitus tipo 2 en tratamiento a largo plazo con el mismo fármaco, ¿cuál de los siguientes NO se asocia con una disminución de la probabilidad de complicaciones cardiovasculares?:",
+    "opciones": [
+      "Inhibidores del cotransportador sodio-glucosa tipo 2 (iSGLT2).",
+      "Agonistas de los receptores de glucagón tipo 1 (arGLP1).",
+      "Insulina.",
+      "Metformina."
+    ],
+    "id": "2023-194",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Endocrinología",
+    "tema": "Diabetes mellitus"
+  },
+  {
+    "num": 195,
+    "enunciado": "Mujer de 14 años que es llevada a urgencias por sus padres tras haber ingerido 12 horas antes múltiples comprimidos de paracetamol (no saben concretar la cantidad). Está nauseosa, pálida y sudorosa. Se solicitan niveles de paracetamol en sangre que se encuentran en rango de probable toxicidad hepática. Las pruebas de función hepática y coagulación son normales. ¿Cuál será la actitud a seguir?:",
+    "opciones": [
+      "Observación y repetición de niveles de paracetamol en 4 horas.",
+      "Iniciar tratamiento con N-acetilcisteína y mantenerlo durante 12 horas.",
+      "Observación y repetición de niveles de paracetamol, pruebas hepáticas y coagulación en 4 horas.",
+      "Iniciar tratamiento con N-acetilcisteína y mantenerlo en función de la evolución de los niveles de paracetamol, pruebas hepáticas y renales."
+    ],
+    "id": "2023-195",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Digestivo",
+    "tema": "General"
+  },
+  {
+    "num": 196,
+    "enunciado": "En el manejo inicial de un paciente con un shock séptico en urgencias, señale la afirmación INCORRECTA:",
+    "opciones": [
+      "Se debe determinar el lactato sérico como un marcador de hipoperfusión tisular.",
+      "Se debe realizar una toma precoz (1ª hora) de muestra para cultivos e inicio de antibioterapia de amplio espectro.",
+      "La reposición del volumen se debe realizar con cristaloides dentro de las 3 primeras horas.",
+      "Se recomienda la dopamina como el vasopresor de primera elección."
+    ],
+    "id": "2023-196",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Urgencias",
+    "tema": "Shock"
+  },
+  {
+    "num": 197,
+    "enunciado": "Varón de 70 años, sin hogar, expuesto durante horas a temperaturas elevadas, trasladado a urgencias por sospecha de golpe de calor. Presenta temperatura 40,5 ºC, desorientación y disminución del nivel de conciencia. ¿Cuál de las siguientes es la actuación inicial más correcta?:",
+    "opciones": [
+      "Medidas generales de soporte y baño por inmersión para reducir la temperatura corporal.",
+      "Medidas de soporte, enfriamiento con esponjas húmedas (a 15-20 ºC) sobre la superficie corporal y asegurar una hidratación adecuada por vía intravenosa.",
+      "El uso de mantas de enfriamiento es la medida más eficaz para la rápida reducción de la temperatura corporal.",
+      "Medidas de soporte, enfriamiento con esponjas empapadas en alcohol aplicadas sobre la superficie corporal y antipiréticos."
+    ],
+    "id": "2023-197",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Bioética/Legal",
+    "tema": "Final de la vida"
+  },
+  {
+    "num": 198,
+    "enunciado": "El SOFA rápido o qSOFA (Quick Sequential Organ Failure Assessment), es un índice pronóstico en pacientes con infección. Si un paciente acude a urgencias de un centro de salud por un cuadro infeccioso y en la exploración presenta 15 puntos en la escala de Glasgow, frecuencia cardiaca 110 lpm, frecuencia respiratoria 18 rpm, temperatura 38 ºC y presión arterial sistólica de 92 mmHg. ¿Qué puntuación presenta si se utiliza el qSOFA?:",
+    "opciones": [
+      "Un punto.",
+      "Dos puntos.",
+      "Tres puntos.",
+      "Cuatro puntos."
+    ],
+    "id": "2023-198",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Cardiología",
+    "tema": "Insuficiencia cardíaca"
+  },
+  {
+    "num": 199,
+    "enunciado": "Mujer de 65 años rescatada de un incendio de un almacén de envases de plástico y trasladada a urgencias con cuadro de cefalea, náuseas, vómitos y somnolencia tras inhalación de humo. De los siguientes, ¿cuál es el diagnóstico de sospecha y el tratamiento inicial más correcto?:",
+    "opciones": [
+      "Intoxicación por cloro. Nebulización bicarbonatada (4 ml de suero salino 0,9% + 6 mL de bicarbonato sódico 1M) en las primeras 3 horas tras la exposición.",
+      "Inhalación de vapores nitrosos. Tratamiento sintomático y de soporte.",
+      "Intoxicación por monóxido de carbono y cianuro. Medidas de soporte junto con oxigenoterapia al 100 % e hidroxicobalamina con una dosis de 5 g IV en 10 min.",
+      "Intoxicación por absorción cutánea de tóxicos. Medidas de soporte, oxigenoterapia, limpieza cutánea y atropina (1 mg IV) que se puede repetir cada 2-3 minutos hasta mejoría clínica."
+    ],
+    "id": "2023-199",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Neurología",
+    "tema": "Cefaleas"
+  },
+  {
+    "num": 200,
+    "enunciado": "Varón de 59 años, sin antecedentes personales, que consulta por astenia y disnea de esfuerzo de varios meses de evolución. En su historia clínica previa se observa que no acude a consulta desde hace más de diez años. En la exploración física se detecta palidez conjuntival, siendo el resto normal. El electrocardiograma es normal y en el hemograma destaca: Hb 10,6 g/dL, Hcto 31 %, VCM 75 fl, ancho de distribución eritrocitaria 22 %. ¿Cuál de los siguientes sería el paso inicial apropiado?:",
+    "opciones": [
+      "Tacto rectal y programar colonoscopia.",
+      "Espirometría y programar broncoscopia.",
+      "Medir haptoglobina y realizar test de Coombs.",
+      "Medir vitamina B12 y programar biopsia de médula ósea."
+    ],
+    "id": "2023-200",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Hematología",
+    "tema": "Hemólisis"
+  },
+  {
+    "num": 201,
+    "enunciado": "Los pacientes oncológicos pueden presentar complicaciones cardiovasculares como el síndrome de vena cava superior. Señale en cuál de las siguientes neoplasias es más frecuente dicha complicación:",
+    "opciones": [
+      "Linfoma.",
+      "Cáncer de mama.",
+      "Cáncer de pulmón.",
+      "Metástasis ganglionares mediastínicas de otros orígenes."
+    ],
+    "id": "2023-201",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": true,
+    "asignatura": "Oncología",
+    "tema": "Principios del tratamiento oncológico"
+  },
+  {
+    "num": 202,
+    "enunciado": "Varón de 75 años que acude al hospital por insuficiencia renal rápidamente progresiva, anuria, mal estado general y fiebre. Los datos de laboratorio muestran ANCAs positivos y Ac anti-MBG negativos. Se realiza biopsia renal. En la tinción de hematoxilina-eosina se observa glomerulonefritis necrotizante con reacción epitelial extracapilar y formación de semilunas en el 80 % de los glomérulos. Las técnicas de inmunofluorescencia directa para IgA, IgG, IgM, C3, C1q, kappa y lambda son negativas. ¿Cuál es el diagnóstico anatomopatológico?:",
+    "opciones": [
+      "Glomerulonefritis postinfecciosa.",
+      "Vasculitis pauciinmunitaria.",
+      "Nefropatía IgA.",
+      "Síndrome de Goodpasture."
+    ],
+    "id": "2023-202",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": true,
+    "asignatura": "Anatomía Patológica",
+    "tema": "Patología renal"
+  },
+  {
+    "num": 203,
+    "enunciado": "Varón de 30 años con antecedente de hemorragia digestiva alta hace 1 año. En la gastroscopia se observaron varias úlceras pépticas. Consulta por un episodio de cólico renal. En la analítica se objetiva calcio 11,1 mg/dL (N: 8,6-10,3 mg/dL), hormona paratiroidea 150 ng/L (N: 8-51 ng/L) con niveles normales de albúmina y 25-OH vitamina D. ¿Con qué síndrome se relacionan estos datos clínicos y analíticos?:",
+    "opciones": [
+      "Complejo de Carney.",
+      "Síndrome poliglandular tipo 1.",
+      "Neoplasia endocrina múltiple tipo 2A.",
+      "Neoplasia endocrina múltiple tipo 1."
+    ],
+    "id": "2023-203",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": true,
+    "asignatura": "Digestivo",
+    "tema": "Hemorragia digestiva"
+  },
+  {
+    "num": 204,
+    "enunciado": "El síndrome de lisis tumoral, frecuente en neoplasias hematológicas, se caracteriza por las siguientes complicaciones, EXCEPTO:",
+    "opciones": [
+      "Hipercalcemia.",
+      "Hiperuricemia.",
+      "Hiperfosfatemia.",
+      "Uremia."
+    ],
+    "id": "2023-204",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": true,
+    "asignatura": "Oncología",
+    "tema": "Urgencias oncológicas"
+  },
+  {
+    "num": 205,
+    "enunciado": "Varón de 35 años que presenta desde hace 3 meses dolor e inflamación en la 2ª y 3ª articulaciones metacarpofalángicas derecha y en la 3ª y 4ª interfalángicas de la mano izquierda. En la exploración física se observan lesiones cutáneas descamativas en las zonas extensoras de los codos y en la rodilla derecha. Los primeros análisis muestran VSG 34 mm , PCR 1,8 mg/dL (N: 00,5), factor reumatoide y anticuerpos anti péptidos cíclicos citrulinados negativos. Radiografías de manos: aumento de partes blandas sin erosiones. ¿Cuál de los siguientes diagnósticos es el más probable?:",
+    "opciones": [
+      "Artritis reumatoide.",
+      "Lupus eritematoso sistémico.",
+      "Artritis psoriásica.",
+      "Artrosis."
+    ],
+    "id": "2023-205",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": true,
+    "asignatura": "Reumatología",
+    "tema": "Artritis reumatoide"
+  },
+  {
+    "num": 206,
+    "enunciado": "Mujer de 20 años que presenta en los meses de invierno lesiones violáceas sobreelevadas en la zona distal de los dedos de los pies. Refiere picor y aparición ocasional de heridas en los dedos que cicatrizan en pocos días. ¿Cuál de los siguientes es el diagnóstico más probable?:",
+    "opciones": [
+      "Fenómeno de Raynaud.",
+      "Eritema pernio.",
+      "Acrocianosis.",
+      "Eritromelalgia."
+    ],
+    "id": "2023-206",
+    "anio": 2023,
+    "correcta": 2,
+    "reserva": true,
+    "asignatura": "Paliativos",
+    "tema": "Situación de últimos días"
+  },
+  {
+    "num": 207,
+    "enunciado": "Con respecto a las enfermedades torácicas relacionadas con la exposición al asbesto, señale la respuesta INCORRECTA:",
+    "opciones": [
+      "La presencia de derrame pleural en paciente con exposición conocida a asbesto indica mesotelioma maligno.",
+      "Las opacidades lineales irregulares en bases pulmonares son los signos radiográficos característicos de asbestosis.",
+      "El cáncer pulmonar es la tumoración más frecuente relacionada con la exposición al asbesto.",
+      "Las placas pleurales indican que hubo tan sólo exposición, pero no afectación pulmonar."
+    ],
+    "id": "2023-207",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": true,
+    "asignatura": "Radiología",
+    "tema": "Radiología torácica"
+  },
+  {
+    "num": 208,
+    "enunciado": "Varón de 68 años que presenta afectación del estado general de 4 días de evolución con fiebre y tos con expectoración. Exploración física: crepitantes bibasales. Radiografía de tórax: infiltrados con patrón alveolo intersticial periférico. PCR para SARS-CoV 2 positiva. Relación entre presión parcial de oxígeno en sangre arterial y fracción inspiratoria de oxígeno es 250. ¿Cuál de los siguientes es el diagnóstico más probable?:",
+    "opciones": [
+      "Hemorragia pulmonar secundaria a infección por SARS-CoV 2.",
+      "Neumonía bacteriana en paciente positivo a SARS-CoV2.",
+      "Neumonía por SARS-CoV 2 con síndrome de distrés respiratorio agudo.",
+      "Infección grave por SARS-CoV 2 con hipoventilación alveolar."
+    ],
+    "id": "2023-208",
+    "anio": 2023,
+    "correcta": 3,
+    "reserva": true,
+    "asignatura": "Neumología",
+    "tema": "Enfermedad intersticial"
+  },
+  {
+    "num": 209,
+    "enunciado": "Varón de 56 años con hernia de hiato y rinitis persistente por sensibilización a arizónicas que consulta por empeoramiento en las últimas semanas, con aparición de bloqueo nasal, lagrimeo, tos, disnea de esfuerzo y sibilancias inspiratorias, que no mejora con su broncodilatador y corticoide inhalado habituales. Convive con un perro desde hace 5 años. Utiliza un humidificador desde hace 3 meses durante la noche por sequedad de garganta. Auscultación pulmonar: crepitantes finos en bases. Espirometría: FVC 2740 (68 %), FEV1 2530 (79 %), FEV1/FVC 0,92. TC tórax: infiltrados de localización subpleural con fino patrón reticular en ambos lóbulos inferiores y algunos de forma parcheada en lóbulos superiores. ¿Cuál sería el diagnóstico más probable y la actitud a tomar?:",
+    "opciones": [
+      "Neumonitis por hipersensibilidad. Se recomienda retirar humidificador y control evolutivo.",
+      "Tos relacionada con reflujo gastroesofágico. Se recomienda comenzar con inhibidores de la bomba de protones.",
+      "Crisis asmática en paciente con sensibilización al polen. Se recomienda añadir corticoides sistémicos.",
+      "Alergia al pelo de animales. Se recomienda realizar pruebas de sensibilización."
+    ],
+    "id": "2023-209",
+    "anio": 2023,
+    "correcta": 1,
+    "reserva": true,
+    "asignatura": "Neumología",
+    "tema": "EPOC"
+  },
+  {
+    "num": 210,
+    "enunciado": "Paciente de 62 años que consulta seis meses después de sufrir un infarto agudo de miocardio. Actualmente fuma 15 cigarrillos al día, tiene sobrepeso y hace vida sedentaria. Está en tratamiento con atorvastatina 80 mg/día y ramipril 5 mg/día. Aporta análisis con colesterol LDL 68 mg/dL, glucemia 115 mg/dL, Hb1Ac 5,7 %, ausencia de microalbuminuria, presión arterial en consulta de 140/85 mmHg. Señale la medida más eficaz, de las siguientes, para evitar un nuevo evento cardiovascular:",
+    "opciones": [
+      "Optimizar el tratamiento de la hipertensión arterial, ya que está mal controlado.",
+      "Optimizar el tratamiento hipolipemiante, ya que está mal controlado.",
+      "Añadir un fármaco para la diabetes.",
+      "Abandonar el hábito tabáquico, caminar a diario y perder peso."
+    ],
+    "id": "2023-210",
+    "anio": 2023,
+    "correcta": 4,
+    "reserva": true,
+    "asignatura": "Endocrinología",
+    "tema": "Dislipidemias"
+  }
+]

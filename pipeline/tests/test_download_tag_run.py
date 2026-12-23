@@ -162,3 +162,21 @@ def test_wrong_version_not_hidden_by_filename(paths):
         data = doc.tobytes()
     with pytest.raises(ValueError, match="versión 0"):
         check_pdf(data, {"convocatoria": 2025, "kind": "examen"}, "Cuaderno_2025_M_0_C.pdf")
+
+
+def test_versioned_reviewed_tags_survive_regeneration_and_beat_inferred_blocks(paths, question):
+    write_json(paths.work(2026) / "preguntas-imagenes.json", [question])
+    write_json(paths.pipeline / "blocks.json", {"years": {"2026": [{"start": 1, "end": 1, "asignatura": "Neumología"}]}})
+    reviewed = paths.pipeline / "overrides/tags-2026.json"
+    write_json(reviewed, {"1": {"asignatura": "Cardiología", "tema": "Arritmias"}})
+    tagged = tag_year(2026, paths=paths, no_llm=True)[0]
+    assert (tagged["asignatura"], tagged["tema"]) == ("Cardiología", "Arritmias")
+    assert read_json(paths.work(2026) / "tag-report.json")["questions"]["1"]["method"] == "manual"
+    # El bloque sigue mandando sobre una corrección local no versionada, y la taxonomía sobre todas.
+    write_json(paths.work(2026) / "tags.json", {"1": {"asignatura": "Cardiología", "tema": "Pericardio"}})
+    with pytest.raises(ValueError, match="bloque"):
+        tag_year(2026, paths=paths, no_llm=True)
+    (paths.work(2026) / "tags.json").unlink()
+    write_json(reviewed, {"1": {"asignatura": "Cardiología", "tema": "Asma"}})
+    with pytest.raises(ValueError, match="fuera de taxonomía"):
+        tag_year(2026, paths=paths, no_llm=True)

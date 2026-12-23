@@ -3,6 +3,9 @@
 .atlas-top { display: flex; align-items: center; gap: 6px; padding: calc(6px + env(safe-area-inset-top)) 14px 0 6px; z-index: 2; }
 .atlas-top h1 { flex: 1; margin: 0; font-size: 1.25rem; letter-spacing: -.03em; }
 .atlas-top a { color: var(--menta); font-size: .85rem; font-weight: 650; text-decoration: none; min-height: 48px; display: inline-flex; align-items: center; }
+.atlas-top .atlas-enlace { color: var(--menta); font-size: .85rem; padding: 0; }
+.atlas .image-dialog { color: var(--claro); background: var(--tinta); }
+.atlas .image-dialog button { border-color: var(--borde); }
 .atlas button { color: inherit; background: transparent; border-color: transparent; }
 .atlas-icon { padding: 0; width: 48px; flex: none; }
 .atlas-stage { position: relative; flex: 1; min-height: 200px; overflow: hidden; touch-action: none; }

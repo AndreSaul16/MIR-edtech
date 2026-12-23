@@ -5,7 +5,8 @@ import { resolve } from 'node:path';
 import { createRequire } from 'node:module';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { stageContent } from './stage-content.mjs';
-import { imageUrl, isQuestion, loadContent } from '../src/content';
+import { imageUrl, isQuestion, loadContent, loadExtras } from '../src/content';
+import { organoPorId } from '../src/features/atlas/organos';
 
 // Exercise Workbox's actual file discovery with the app's configuration, without a build.
 vi.mock('vite-plugin-pwa', () => ({ VitePWA: vi.fn(() => ({ name: 'test-pwa' })) }));
@@ -54,6 +55,25 @@ describe('published content staging and offline inventory', () => {
     expect(result.manifestEntries.map((entry) => entry.url).sort()).toEqual(expected);
     expect(result.size).toBeGreaterThan(7_000_000);
     expect(result.manifestEntries.every((entry) => entry.revision)).toBe(true);
+  });
+
+  it('el material curado apunta a preguntas, estructuras y recortes que existen', async () => {
+    const destination = resolve(await scratch(), 'content'); await stageContent(undefined, destination);
+    const leer = async (f) => JSON.parse(await readFile(resolve(destination, f), 'utf8'));
+    const manifest = await leer('manifest.json'); expect(manifest.extras).toEqual(['parejas', 'enlaces3d', 'recortes']);
+    vi.stubGlobal('fetch', vi.fn(async (path) => new Response(await readFile(resolve(destination, path.replace(/^\/content\//, '')), 'utf8'))));
+    const { parejas, enlaces3d, recortes } = await loadExtras(manifest);
+    const preguntas = new Map((await Promise.all(manifest.years.map(({ year }) => leer(`preguntas-${year}.json`)))).flat().map((q) => [q.id, q]));
+    expect(parejas).toHaveLength((await leer('parejas.json')).length); expect(Object.keys(enlaces3d)).toHaveLength(Object.keys(await leer('enlaces3d.json')).length);
+    for (const { ids } of parejas) for (const id of ids) expect(preguntas.get(id)?.correcta, id).toBeGreaterThan(0);
+    for (const [id, e] of Object.entries(enlaces3d)) {
+      expect(preguntas.has(id), id).toBe(true); if (!e) continue;
+      const organo = organoPorId(e.organo); expect(organo, `${id} ${e.organo}`).toBeDefined();
+      if (e.estructura) expect(organo.estructuras.some((x) => x.id === e.estructura), `${id} ${e.estructura}`).toBe(true);
+      if (e.localizar) expect(e.estructura, id).toBeTruthy();
+    }
+    expect(Object.keys(recortes).sort()).toEqual([...preguntas.values()].filter((q) => q.imagen).map((q) => q.id).sort());
+    for (const fichero of Object.values(recortes).flat()) expect((await readFile(resolve(destination, fichero.replace(/^\/content\//, '')))).length).toBeGreaterThan(1000);
   });
 
   it('updates explanation availability and removes stale files; a missing source leaves no manifest', async () => {

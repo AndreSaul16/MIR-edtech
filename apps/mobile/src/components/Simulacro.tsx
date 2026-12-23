@@ -25,7 +25,8 @@ export function Simulacro({ content }: { content: Content }) {
   const [busy, setBusy] = useState(false);
   const [confirmFinish, setConfirmFinish] = useState(false);
   const loadingYear = useRef<number | undefined>(undefined);
-  const { sync } = useSync();
+  const { sync, configured } = useSync();
+  const sinImagen = content.questions.filter((q) => q.anio === year && q.imagen_pendiente).length;
   const ids = [...new Set(orderedAttempts(attempts).filter((a) => isExamMarker(a)).map((a) => a.simulacroId).filter((id): id is string => !!id))];
   const sessions = ids.map((id) => deriveExam(attempts, id, now)).filter((s) => s !== undefined).reverse();
   const session = selectedId ? sessions.find((s) => s.id === selectedId) : sessions.find((s) => !s.finished) ?? sessions[0];
@@ -85,15 +86,16 @@ export function Simulacro({ content }: { content: Content }) {
     {notice && <p role="alert" className="warning">{notice}</p>}
     {(!session || session.finished) && <section className="card stack"><h2>Elige un año oficial</h2>
       <label htmlFor="exam-year">Año del examen</label><select id="exam-year" required value={year} onChange={(e) => setYear(Number(e.target.value))}>{years.map((entry) => <option key={entry} value={entry}>{entry}</option>)}</select>
+      {sinImagen > 0 && <p className="warning" role="note">A este cuaderno le faltan {sinImagen} imágenes. Esas preguntas salen sin ella y puntúan igual, así que tu nota saldrá más baja de lo real. Para medirte, elige otro año.</p>}
       <button className="primary" disabled={busy || !years.includes(year)} onClick={() => void run(start)}>Iniciar simulacro</button>
-      <p className="small muted">Requiere el cuaderno oficial completo del año elegido. El tiempo sigue al cerrar la app; pulsa Pausar para detenerlo y sincronizar.</p>
+      <p className="small muted">Requiere el cuaderno oficial completo del año elegido. El tiempo sigue al cerrar la app; pulsa Pausar para detenerlo.</p>
     </section>}
     {sessions.length > 0 && <label className="stack section">Sesiones guardadas<select aria-label="Sesiones guardadas" value={session?.id ?? ''} onChange={(e) => { setSelectedId(e.target.value); setConfirmFinish(false); }}>
       {sessions.map((s) => <option key={s.id} value={s.id}>{s.year} · {new Date(s.startedAt).toLocaleString('es-ES')} · {s.finished ? 'Terminado' : s.paused ? 'En pausa' : 'En curso'}</option>)}
     </select></label>}
     {session && <section className="card section"><h2>{session.year} · {session.finished ? 'Resultado' : session.paused ? 'En pausa' : 'En curso'}</h2>
       <p className="exam-clock" role="timer" aria-label="Tiempo restante">{clock(session.remaining)}</p><p>{Object.keys(session.answers).length} / 210 respuestas guardadas · {session.marked.size} marcadas</p>
-      {!session.finished && <div className="stack"><button disabled={busy} onClick={() => void run(() => record({ type: session.paused ? 'resume' : 'pause' }))}>{session.paused ? 'Reanudar' : 'Pausar y sincronizar'}</button>
+      {!session.finished && <div className="stack"><button disabled={busy} onClick={() => void run(() => record({ type: session.paused ? 'resume' : 'pause' }))}>{session.paused ? 'Reanudar' : configured ? 'Pausar y sincronizar' : 'Pausar'}</button>
         <button disabled={busy} onClick={() => setConfirmFinish(true)}>Terminar simulacro</button>
         {confirmFinish && <div className="warning"><p>Las preguntas sin respuesta contarán como blancos. ¿Terminar ahora?</p><button disabled={busy} onClick={() => void run(async () => { await record({ type: 'finish' }); setConfirmFinish(false); })}>Sí, terminar</button><button onClick={() => setConfirmFinish(false)}>Continuar simulacro</button></div>}
       </div>}

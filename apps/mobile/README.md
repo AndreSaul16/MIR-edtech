@@ -60,5 +60,6 @@ La atribución es obligatoria y está en Ajustes. No la quites.
 
 - Revisión médica de las lecciones 3D.
 - Explicaciones de las preguntas: se generan con `pipeline/` y una clave de API.
-- Sincronización y tutor: necesitan un proyecto de Supabase.
+- Sincronización y tutor: necesitan un proyecto de Supabase. Sin él no se muestran.
+- Las parejas de preguntas, los enlaces 3D y las etiquetas de tema corregidas a mano están pendientes de revisión médica.
 - Grupos, foro, pagos y pacientes virtuales siguen solo en `apps/web`, porque necesitan servidor.

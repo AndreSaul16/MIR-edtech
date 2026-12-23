@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { draftKey, getState, saveAttempt, setState, type ContentSource, type StoredAttempt, type QuestionDraft } from '../db';
+import { contexto } from '../lib/serie';
 import type { Answer, Confidence, Mode, Pregunta } from '../types';
 import { QuestionImage } from './QuestionImage';
 
-export function Question({ question, source, mode = 'practica', simulacroId, initialAttempt, onSaved }: { question: Pregunta; source: ContentSource; mode?: Mode; simulacroId?: string; initialAttempt?: StoredAttempt; onSaved?: () => Promise<void> }) {
+export function Question({ question, source, mode = 'practica', simulacroId, initialAttempt, onSaved, avance }: { question: Pregunta; source: ContentSource; mode?: Mode; simulacroId?: string; initialAttempt?: StoredAttempt; onSaved?: () => Promise<void>; avance?: string }) {
   const navigate = useNavigate();
   const [search] = useSearchParams();
   const [answer, setAnswer] = useState<Answer | null | undefined>();
@@ -12,8 +13,10 @@ export function Question({ question, source, mode = 'practica', simulacroId, ini
   const [ready, setReady] = useState(false);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState('');
-  const startedAt = useRef(performance.now());
+  const startedAt = useRef<number | undefined>(undefined);
   const accumulatedMs = useRef(0);
+  // Solo cuenta el tiempo con la pregunta delante: ni otra app ni la pantalla apagada.
+  const transcurrido = () => accumulatedMs.current + (startedAt.current === undefined ? 0 : performance.now() - startedAt.current);
   const completed = useRef(false);
   const submitting = useRef(false);
   const latestDraft = useRef<QuestionDraft | undefined>(undefined);
@@ -31,15 +34,15 @@ export function Question({ question, source, mode = 'practica', simulacroId, ini
         accumulatedMs.current = draft.elapsedMs;
       }
       else if (initialAttempt) { setAnswer(initialAttempt.elegida); setConfidence(initialAttempt.seguridad); }
-      startedAt.current = performance.now();
+      startedAt.current = document.hidden ? undefined : performance.now();
       setReady(true);
     }).catch(() => {
       if (active) setError('No se puede abrir el almacenamiento local. Actívalo para guardar tus respuestas.');
     });
-    void setState(`lastQuestion:${source}`, question.id).catch(() => {});
-    void setState(`resume:${source}`, { id: question.id, at: new Date().toISOString() }).catch(() => {});
+    // Abrir una del simulacro o del repaso no mueve el punto donde se dejó la práctica.
+    if (mode === 'practica') void setState(`resume:${source}`, { id: question.id, at: new Date().toISOString() }).catch(() => {});
     return () => { active = false; };
-  }, [key, fingerprint, question.id, source]);
+  }, [key, fingerprint, mode, question.id, source]);
 
   useEffect(() => {
     if (!ready) return;
@@ -47,16 +50,22 @@ export function Question({ question, source, mode = 'practica', simulacroId, ini
       if (!completed.current && latestDraft.current) {
         void setState(key, {
           ...latestDraft.current,
-          elapsedMs: accumulatedMs.current + performance.now() - startedAt.current,
+          elapsedMs: transcurrido(),
         }).catch(() => setError('No se ha podido guardar el borrador. Comprueba el almacenamiento disponible.'));
       }
     };
     const interval = window.setInterval(persist, 5000);
+    const alternar = () => {
+      if (document.hidden) { accumulatedMs.current = transcurrido(); startedAt.current = undefined; persist(); }
+      else startedAt.current ??= performance.now();
+    };
     window.addEventListener('pagehide', persist);
+    document.addEventListener('visibilitychange', alternar);
     return () => {
       persist();
       window.clearInterval(interval);
       window.removeEventListener('pagehide', persist);
+      document.removeEventListener('visibilitychange', alternar);
     };
   }, [key, ready]);
 
@@ -64,7 +73,7 @@ export function Question({ question, source, mode = 'practica', simulacroId, ini
     if (!ready || completed.current) return;
     const draft: QuestionDraft = {
       fingerprint, elegida: answer, seguridad: confidence,
-      elapsedMs: accumulatedMs.current + performance.now() - startedAt.current,
+      elapsedMs: transcurrido(),
     };
     latestDraft.current = draft;
     void setState(key, draft).catch(() => setError('No se ha podido guardar el borrador.'));
@@ -79,12 +88,12 @@ export function Question({ question, source, mode = 'practica', simulacroId, ini
     try {
       const attempt = savedAttempt.current ?? await saveAttempt({
         preguntaId: question.id, elegida: answer, seguridad: confidence,
-        ms: accumulatedMs.current + performance.now() - startedAt.current, modo: mode,
+        ms: transcurrido(), modo: mode,
         ...(simulacroId ? { simulacroId } : {}),
       }, source);
       savedAttempt.current = attempt;
       if (onSaved) { await onSaved(); return; }
-      navigate(`/solucion/${question.id}/${attempt.id}${search.get('asignatura') ? `?asignatura=${encodeURIComponent(search.get('asignatura')!)}` : ''}`, { replace: true });
+      navigate(`/solucion/${question.id}/${attempt.id}${contexto(search)}`, { replace: true });
     } catch {
       completed.current = !!savedAttempt.current;
       submitting.current = false;
@@ -95,9 +104,9 @@ export function Question({ question, source, mode = 'practica', simulacroId, ini
 
   return (
     <article className="question-page">
-      <div className="eyebrow">{mode === 'simulacro' ? 'Simulacro' : mode === 'repaso' ? 'Repaso' : 'Práctica'} · {question.id}{question.reserva ? ' · Reserva' : ''}</div>
-      <h1>{question.asignatura}</h1>
-      <p className="muted">{question.tema}</p>
+      {/* La asignatura y el tema orientan la respuesta: en el examen no aparecen, así que aquí salen en la solución. */}
+      {mode !== 'simulacro' && <><div className="eyebrow">{avance ?? (mode === 'repaso' ? 'Repaso' : 'Práctica')}</div>
+        <h1 className="pregunta-n">Pregunta {question.num} <span>MIR {question.anio}{question.reserva ? ' · Reserva' : ''}</span></h1></>}
       <p className="stem">{question.enunciado}</p>
       {question.imagen_pendiente ? <p className="warning" role="status">Imagen no disponible</p> : question.imagen && <QuestionImage src={question.imagen} questionId={question.id} />}
       <fieldset disabled={!ready || saving || !!savedAttempt.current}>

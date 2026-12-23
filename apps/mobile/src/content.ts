@@ -2,15 +2,22 @@ import sampleQuestions from './sample/preguntas-sample.json';
 import sampleExplanations from './sample/explicaciones-sample.json';
 import type { Explicacion, Pregunta } from './types';
 import type { ContentSource } from './db';
+import type { EnlacesManuales } from './features/atlas/preguntas';
+
+/** Material curado a mano sobre las preguntas oficiales. Todo es opcional: sin él, la app funciona igual. */
+export type Pareja = { ids: [string, string]; cambia: string; fijate: string; repetida?: boolean };
+export type Extras = { parejas: Pareja[]; enlaces3d: EnlacesManuales; recortes: Record<string, string[]> };
+export const SIN_EXTRAS: Extras = { parejas: [], enlaces3d: {}, recortes: {} };
 
 export type Content = {
+  extras?: Extras;
   questions: Pregunta[];
   explanations: Record<string, Explicacion>;
   source: ContentSource;
   years?: ContentYear[];
 };
 export type ContentYear = { year: number; explanations: boolean };
-export type ContentManifest = { years: ContentYear[] };
+export type ContentManifest = { years: ContentYear[]; extras?: string[] };
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -95,6 +102,20 @@ export async function loadContent(year = 2026, manifest?: ContentManifest): Prom
     }
   }
   return { questions: [...questions].sort((a, b) => a.num - b.num), explanations, source: 'oficial', years: index.years };
+}
+
+const esPareja = (v: unknown): v is Pareja => isRecord(v) && Array.isArray(v.ids) && v.ids.length === 2 && v.ids.every(isText) && isText(v.cambia) && isText(v.fijate);
+const esEnlace = (v: unknown) => v === null || (isRecord(v) && isText(v.organo) && optionalText(v.estructura));
+
+export async function loadExtras(manifest: ContentManifest): Promise<Extras> {
+  const pedir = async (nombre: string) => manifest.extras?.includes(nombre) ? fetchJson(`/content/${nombre}.json`).catch(() => undefined) : undefined;
+  const [parejas, enlaces3d, recortes] = await Promise.all(['parejas', 'enlaces3d', 'recortes'].map(pedir));
+  const filtrar = <T,>(valor: unknown, vale: (v: unknown) => boolean) => (isRecord(valor) ? Object.fromEntries(Object.entries(valor).filter(([, v]) => vale(v))) : {}) as Record<string, T>;
+  return {
+    parejas: Array.isArray(parejas) ? parejas.filter(esPareja) : [],
+    enlaces3d: filtrar(enlaces3d, esEnlace),
+    recortes: filtrar(recortes, (v) => Array.isArray(v) && v.length > 0 && v.every(isText)),
+  };
 }
 
 export function imageUrl(image: string): string {

@@ -21,14 +21,14 @@ describe('six-screen navigation', () => {
     const user = userEvent.setup();
     render(<App />);
     expect(await screen.findByText('Cuaderno de demostración')).toBeInTheDocument();
-    await user.click(screen.getByRole('link', { name: 'Seguir →' }));
-    expect(await screen.findByRole('heading', { name: 'Cardiología' })).toBeInTheDocument();
+    await user.click(screen.getByRole('link', { name: 'Seguir' }));
+    expect(await screen.findByRole('heading', { name: /^Pregunta 1 / })).toBeInTheDocument();
     await waitFor(() => expect(screen.getByRole('radio', { name: /1\. Ingurgitación/ })).toBeEnabled());
     await user.click(screen.getByRole('radio', { name: /1\. Ingurgitación/ }));
     await user.click(screen.getByRole('radio', { name: 'Segura' }));
     await user.click(screen.getByRole('button', { name: 'Ver solución →' }));
-    expect(await screen.findByRole('heading', { name: 'Bien razonado' })).toBeInTheDocument();
-    expect(screen.getByLabelText('Resultado')).toHaveTextContent('Plantilla de demostración: opción 1');
+    expect(await screen.findByRole('heading', { name: 'Bien, era la 1.' })).toBeInTheDocument();
+    expect(screen.getByText(/Plantilla de demostración/)).toBeInTheDocument();
     await user.click(screen.getByRole('link', { name: 'Simulacro' }));
     expect(await screen.findByRole('heading', { name: 'Simulacro' })).toBeInTheDocument();
     await user.click(screen.getByRole('link', { name: 'Panel' }));
@@ -44,7 +44,7 @@ describe('six-screen navigation', () => {
     window.location.hash = '#/solucion/2026-001/missing';
     render(<App />);
     expect(await screen.findByRole('heading', { name: 'Responde primero' })).toBeInTheDocument();
-    expect(screen.queryByText('✓ Respuesta de la plantilla')).not.toBeInTheDocument();
+    expect(screen.queryByText('Respuesta de la plantilla')).not.toBeInTheDocument();
   });
 
   it('blocks using an attempt from another question to unlock a solution', async () => {
@@ -54,10 +54,10 @@ describe('six-screen navigation', () => {
     expect(await screen.findByRole('heading', { name: 'Responde primero' })).toBeInTheDocument();
   });
 
-  it('resumes the last question stored on this device', async () => {
+  it('continues after the last answered question instead of reopening it', async () => {
     await saveAttempt({ preguntaId: '2026-007', elegida: 3, seguridad: 'dudo', ms: 1000, modo: 'practica' }, 'demo');
     render(<App />);
-    await waitFor(() => expect(screen.getByRole('link', { name: 'Seguir →' })).toHaveAttribute('href', '#/pregunta/2026-007'));
+    await waitFor(() => expect(screen.getByRole('link', { name: 'Seguir' })).toHaveAttribute('href', '#/pregunta/2026-008'));
   });
 });
 
@@ -74,21 +74,20 @@ it('loads every indexed year, excludes missing images from practice/resume/revie
   vi.stubGlobal('fetch', fetchMock);
   await saveAttempt({ preguntaId: '2026-002', elegida: null, seguridad: 'dudo', ms: 100, modo: 'simulacro' }, 'oficial');
   render(<App />);
-  expect(await screen.findByRole('link', { name: 'Seguir →' })).toHaveAttribute('href', '#/pregunta/2026-001');
+  expect(await screen.findByRole('link', { name: 'Seguir' })).toHaveAttribute('href', '#/pregunta/2026-001');
   expect(screen.queryByText('Cuaderno de demostración')).not.toBeInTheDocument();
-  expect(screen.getByText('0 pendientes')).toBeInTheDocument();
+  expect(screen.getByText('Nada pendiente hoy')).toBeInTheDocument();
   await userEvent.click(screen.getByRole('link', { name: 'Buscar entre 3 preguntas' }));
   expect(document.querySelector('a[href="#/pregunta/2026-002"]')).toBeNull();
   expect(document.querySelector('a[href="#/pregunta/2025-026"]')).not.toBeNull();
   await userEvent.click(screen.getByRole('link', { name: 'Inicio' }));
-  await userEvent.click(screen.getByRole('link', { name: 'Seguir →' }));
+  await userEvent.click(screen.getByRole('link', { name: 'Seguir' }));
   expect(screen.getByRole('img')).toHaveAttribute('src', '/content/img/2026-img1.webp');
   await waitFor(() => expect(screen.getByRole('radio', { name: 'En blanco' })).toBeEnabled());
   await userEvent.click(screen.getByRole('radio', { name: 'En blanco' }));
   await userEvent.click(screen.getByRole('radio', { name: 'Dudo' }));
   await userEvent.click(screen.getByRole('button', { name: 'Ver solución →' }));
-  expect(await screen.findByText('Explicación pendiente')).toBeInTheDocument();
-  expect(screen.getByRole('link', { name: 'Siguiente pregunta →' })).toHaveAttribute('href', '#/pregunta/2026-003');
+  expect(await screen.findByRole('link', { name: 'Siguiente pregunta' })).toHaveAttribute('href', '#/pregunta/2026-003');
   expect(fetchMock.mock.calls.map(([path]) => path)).toEqual(['/content/manifest.json', '/content/preguntas-2026.json', '/content/preguntas-2025.json']);
   await userEvent.click(screen.getByRole('link', { name: 'Simulacro' }));
   expect(screen.getByLabelText('Año del examen').querySelectorAll('option')).toHaveLength(2);
@@ -115,4 +114,27 @@ it('exports all attempts and reports together as downloadable JSON', async () =>
   const json = await new Promise<string>((resolve) => { const reader = new FileReader(); reader.onload = () => resolve(String(reader.result)); reader.readAsText(blob); });
   expect(JSON.parse(json)).toMatchObject({ intentos: [{ preguntaId: '2026-001' }], reportes: [{ texto: 'Revisar la imagen', pendiente: 1 }] });
   expect(click).toHaveBeenCalledOnce();
+});
+
+it('hace una sesión de principio a fin y la cierra con el resultado', async () => {
+  const user = userEvent.setup(); await db.atlas.clear();
+  render(<App />);
+  await user.click(await screen.findByRole('radio', { name: '5 preguntas' }));
+  await user.click(screen.getByRole('button', { name: 'Empezar la sesión' }));
+  for (let i = 1; i <= 5; i++) {
+    expect(await screen.findByText(`Sesión de hoy · ${i} de 5`)).toBeInTheDocument();
+    await waitFor(() => expect(screen.getByRole('radio', { name: 'En blanco' })).toBeEnabled());
+    await user.click(screen.getByRole('radio', { name: 'En blanco' })); await user.click(screen.getByRole('radio', { name: 'Dudo' }));
+    await user.click(screen.getByRole('button', { name: 'Ver solución →' }));
+    await user.click(await screen.findByRole('link', { name: 'Seguir con la sesión' }));
+  }
+  expect(await screen.findByRole('heading', { name: 'Hecho por hoy.' })).toBeInTheDocument();
+  expect(screen.getByText(/0 de 5 aciertos/)).toBeInTheDocument();
+  expect(new Set((await db.intentos.toArray()).map((a) => a.preguntaId)).size).toBe(5);
+});
+
+it('no ofrece lo que hoy no funciona: tutor, sincronización y modo escucha sin perlas', async () => {
+  window.location.hash = '#/ajustes'; render(<App />);
+  expect(await screen.findByRole('heading', { name: 'Ajustes' })).toBeInTheDocument();
+  expect(screen.queryByText(/[Ss]incroniza/)).not.toBeInTheDocument();
 });

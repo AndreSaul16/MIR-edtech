@@ -18,6 +18,24 @@ function mount() {
 }
 
 describe('answer flow', () => {
+  it('no enseña la asignatura ni el tema antes de contestar', () => {
+    mount();
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(`Pregunta ${question.num}`);
+    expect(screen.queryByText(question.asignatura)).not.toBeInTheDocument();
+    expect(screen.queryByText(question.tema)).not.toBeInTheDocument();
+  });
+  it('no cuenta el tiempo con la app en segundo plano', async () => {
+    let ahora = 0; vi.spyOn(performance, 'now').mockImplementation(() => ahora);
+    const oculta = vi.spyOn(document, 'hidden', 'get').mockReturnValue(false);
+    const pasar = (hidden: boolean) => { oculta.mockReturnValue(hidden); document.dispatchEvent(new Event('visibilitychange')); };
+    mount(); await waitFor(() => expect(screen.getByRole('radio', { name: 'Dudo' })).toBeEnabled());
+    ahora = 4000; pasar(true); ahora = 600_000; pasar(false); ahora = 603_000;
+    await userEvent.click(screen.getByRole('radio', { name: /En blanco/ })); await userEvent.click(screen.getByRole('radio', { name: 'Dudo' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Ver solución →' })); await screen.findByRole('heading', { name: 'Solución guardada' });
+    expect((await db.intentos.toArray())[0].ms).toBe(7000);
+    vi.restoreAllMocks();
+  });
+
   it('requires an answer AND a confidence mark, then saves elapsed time before navigating', async () => {
     const user = userEvent.setup();
     mount();

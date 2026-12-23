@@ -20,6 +20,7 @@ describe('exam screen', () => {
     const published: Content = { questions: exam, explanations: {}, source: 'oficial', years: [{ year: 2025, explanations: false }] };
     vi.stubGlobal('fetch', vi.fn(async (url: string) => new Response(JSON.stringify(url.endsWith('manifest.json') ? { years: published.years } : exam))));
     render(<MemoryRouter><Simulacro content={published} /></MemoryRouter>);
+    expect(screen.getByRole('note')).toHaveTextContent('le faltan 1 imágenes');
     await userEvent.click(screen.getByRole('button', { name: 'Iniciar simulacro' }));
     expect(await screen.findByText('Imagen no disponible')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Pregunta 210' })).toBeInTheDocument();
@@ -48,7 +49,7 @@ describe('exam screen', () => {
     const saved = (await db.intentos.toArray()).filter((a) => !isExamMarker(a));
     expect(saved).toHaveLength(1); expect(saved[0]).toMatchObject({ modo: 'simulacro', elegida: 2, seguridad: 'dudo' });
     expect(saved[0].simulacroId).toBeTruthy();
-    await user.click(screen.getByRole('button', { name: 'Pausar y sincronizar' }));
+    await user.click(screen.getByRole('button', { name: 'Pausar' }));
     expect(await screen.findByRole('button', { name: 'Reanudar' })).toBeInTheDocument();
     await act(async () => view.unmount()); mount();
     expect(await screen.findByRole('button', { name: 'Reanudar' })).toBeInTheDocument();

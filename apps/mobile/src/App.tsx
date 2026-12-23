@@ -10,6 +10,7 @@ import { Escucha } from './screens/Escucha';
 import { Inicio } from './screens/Inicio';
 import { Panel } from './screens/Panel';
 import { QuestionRoute, SolutionRoute } from './screens/Pregunta';
+import { SesionRoute } from './screens/Sesion';
 import { SyncProvider } from './sync/SyncProvider';
 
 // Three.js y GSAP solo se cargan al abrir el atlas: el arranque sigue siendo inmediato.
@@ -41,6 +42,7 @@ export default function App() {
           <Route path="/buscar" element={<Buscar />} />
           <Route path="/pregunta/:id" element={<QuestionRoute />} />
           <Route path="/solucion/:id/:attemptId" element={<SolutionRoute />} />
+          <Route path="/sesion" element={<SesionRoute />} />
           <Route path="/simulacro" element={<SimulacroRoute />} />
           <Route path="/escucha" element={<Escucha />} />
           <Route path="/panel" element={<Panel />} />

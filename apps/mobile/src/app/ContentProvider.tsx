@@ -1,9 +1,10 @@
-import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
+import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { useLocation } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { loadContent, loadManifest, sampleContent, type Content } from '../content';
+import { loadContent, loadExtras, loadManifest, sampleContent, SIN_EXTRAS, type Content } from '../content';
 import { cacheContent, mergeContent, readCachedContent } from '../contentCache';
 import { db } from '../db';
+import { sinSimulacroAbierto } from '../lib/simulacro';
 
 export const emptyContent: Content = { questions: [], explanations: {}, source: 'oficial' };
 export const ContentContext = createContext<Content>(emptyContent);
@@ -36,7 +37,7 @@ export function ContentProvider({ children }: { children: ReactNode }) {
         return;
       }
       if (!manifest.years.length) throw new Error('No hay años publicados.');
-      const loaded = await Promise.all(manifest.years.map(async ({ year }) => {
+      const [extras, ...loaded] = await Promise.all([loadExtras(manifest), ...manifest.years.map(async ({ year }) => {
         try {
           const result = await loadContent(year, manifest);
           cacheContent(`mir:content:${year}`, result);
@@ -46,8 +47,8 @@ export function ContentProvider({ children }: { children: ReactNode }) {
           if (cached) return { ...cached, years: manifest.years };
           throw error;
         }
-      }));
-      if (active) setAvailable(loaded.reduce(mergeContent, emptyContent));
+      })]);
+      if (active) setAvailable({ ...loaded.reduce(mergeContent, emptyContent), extras });
     })().catch(() => { if (active) setError('No se pudo cargar el contenido oficial. Comprueba la conexión y vuelve a cargar.'); });
     return () => { active = false; };
   }, []);
@@ -60,8 +61,15 @@ export function ContentProvider({ children }: { children: ReactNode }) {
 }
 
 export const useContent = () => useContext(ContentContext);
+export const useExtras = () => useContext(ContentContext).extras ?? SIN_EXTRAS;
 
-export function useAttempts() {
+/** Todo lo guardado, también lo de un simulacro sin terminar. */
+export function useAllAttempts() {
   const { source } = useContext(ContentContext);
   return useLiveQuery(() => db.intentos.where('origen').equals(source).sortBy('fecha'), [source], []);
+}
+
+export function useAttempts() {
+  const todos = useAllAttempts();
+  return useMemo(() => sinSimulacroAbierto(todos), [todos]);
 }

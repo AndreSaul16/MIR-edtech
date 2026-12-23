@@ -1,48 +1,56 @@
 import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { describe, expect, it } from 'vitest';
+import { beforeEach, describe, expect, it } from 'vitest';
 import { MemoryRouter } from 'react-router-dom';
 import { sampleContent } from '../content';
-import type { StoredAttempt } from '../db';
+import { ContentContext } from '../app/ContentProvider';
+import { db, type StoredAttempt } from '../db';
+import { organoPorId } from '../features/atlas/organos';
 import { Solution } from './Solution';
 import { ExplanationVisual, parsePipeTable } from './ExplanationVisual';
 
 const question = sampleContent.questions[8];
 const attempt: StoredAttempt = { id: 'attempt', preguntaId: question.id, fecha: '2026-11-07T12:00:00Z', elegida: 4, seguridad: 'azar', ms: 12345, modo: 'practica', pendiente: 1, origen: 'demo' };
 
+const siguiente = { a: '/pregunta/2026-010', texto: 'Siguiente pregunta' };
+
 describe('solution', () => {
   it('highlights the question key even if the explanation claims another answer', async () => {
     const explanation = { ...sampleContent.explanations[question.id], clave: '4' };
-    render(<MemoryRouter><Solution question={question} explanation={explanation} attempt={attempt} nextId="2026-010" demo={false} /></MemoryRouter>);
-    expect(screen.getByLabelText('Resultado')).toHaveTextContent('Plantilla oficial: opción 1');
-    expect(screen.getByLabelText('Resultado')).toHaveTextContent('Tu respuesta: opción 4');
-    const keyLabel = screen.getByText('✓ Respuesta de la plantilla');
-    expect(keyLabel.closest('li')).toHaveTextContent('1. Reconocer');
+    render(<MemoryRouter><Solution question={question} explanation={explanation} attempt={attempt} demo={false} siguiente={siguiente} /></MemoryRouter>);
+    expect(screen.getByRole('heading', { name: 'Era la 1.' })).toBeInTheDocument();
+    expect(screen.getByLabelText('Resultado')).toHaveTextContent('Marcaste la 4, al azar. −1 punto.');
+    expect(screen.getByText('Respuesta de la plantilla').closest('li')).toHaveTextContent('1. Reconocer');
+    expect(screen.getByText('La que marcaste').closest('li')).toHaveTextContent('4. ');
     expect(screen.getByRole('note')).toHaveTextContent('Confianza baja');
     expect(screen.getByRole('note')).toHaveTextContent('Posible desactualización');
     expect(screen.getByRole('heading', { name: 'Qué mirar' })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: 'Bibliografía oficial' })).toBeInTheDocument();
+    expect(screen.getByText('Bibliografía oficial')).toBeInTheDocument();
     expect(screen.getByText(explanation.perla)).toBeInTheDocument();
     for (const reason of Object.values(explanation.por_que_no)) expect(screen.getByText(reason)).toBeInTheDocument();
-    await userEvent.click(screen.getByRole('button', { name: 'Esto no cuadra' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Avisar de un error' }));
     expect(screen.getByRole('textbox', { name: /Qué no cuadra/ })).toBeInTheDocument();
-    await userEvent.click(screen.getByRole('button', { name: 'Preguntar al tutor' }));
-    expect(screen.getByRole('status')).toHaveTextContent('El tutor estará disponible');
+    // Sin servidor configurado no se ofrece lo que no puede funcionar.
+    expect(screen.queryByRole('button', { name: 'Preguntar al tutor' })).not.toBeInTheDocument();
+  });
+
+  it.each([[1, 'mañana'], [6, 'en 6 días'], [undefined, undefined]] as const)('dice cuándo vuelve de verdad: %s', (vuelve, texto) => {
+    render(<MemoryRouter><Solution question={question} attempt={attempt} demo={false} siguiente={siguiente} vuelve={vuelve} /></MemoryRouter>);
+    if (texto) expect(screen.getByText(`Vuelve a tu repaso ${texto}.`)).toBeInTheDocument(); else expect(screen.queryByText(/Vuelve a tu repaso/)).not.toBeInTheDocument();
   });
 
   it('shows annulment without highlighting any option as correct', () => {
     const annulled = sampleContent.questions[9];
-    render(<MemoryRouter><Solution question={annulled} explanation={sampleContent.explanations[annulled.id]} attempt={{ ...attempt, preguntaId: annulled.id }} nextId="2026-201" demo /></MemoryRouter>);
+    render(<MemoryRouter><Solution question={annulled} explanation={sampleContent.explanations[annulled.id]} attempt={{ ...attempt, preguntaId: annulled.id }} demo siguiente={siguiente} /></MemoryRouter>);
     expect(screen.getByLabelText('Resultado')).toHaveTextContent('anulada');
     expect(screen.getByLabelText('Resultado')).toHaveTextContent('No puntúa');
-    expect(screen.queryByText('✓ Respuesta de la plantilla')).not.toBeInTheDocument();
+    expect(screen.queryByText('Respuesta de la plantilla')).not.toBeInTheDocument();
   });
 
   it('preserves the key when the explanation is unavailable', () => {
-    render(<MemoryRouter><Solution question={question} attempt={attempt} nextId="2026-010" demo={false} /></MemoryRouter>);
-    expect(screen.getByLabelText('Resultado')).toHaveTextContent('Plantilla oficial: opción 1');
-    expect(screen.getByLabelText('Resultado')).toHaveTextContent('Tu respuesta: opción 4');
-    expect(screen.getByText('Explicación pendiente')).toBeInTheDocument();
+    render(<MemoryRouter><Solution question={question} attempt={attempt} demo={false} siguiente={siguiente} /></MemoryRouter>);
+    expect(screen.getByRole('heading', { name: 'Era la 1.' })).toBeInTheDocument();
+    expect(screen.queryByText(/pendiente/i)).not.toBeInTheDocument();
     expect(screen.getByText(question.bibliografia!)).toBeInTheDocument();
   });
 
@@ -55,18 +63,47 @@ describe('solution', () => {
       ...sampleContent.explanations[question.id], confianza: confidence,
       posible_desactualizada: { marca: outdated, motivo: outdated ? 'Revisar fuente' : '' },
     };
-    render(<MemoryRouter><Solution question={question} explanation={explanation} attempt={attempt} nextId="2026-010" demo /></MemoryRouter>);
+    render(<MemoryRouter><Solution question={question} explanation={explanation} attempt={attempt} demo siguiente={siguiente} /></MemoryRouter>);
     expect(screen.queryByRole('note') !== null).toBe(expected);
   });
 
   it('opens a full-screen zoom dialog and closes it', async () => {
-    render(<MemoryRouter><Solution question={question} attempt={attempt} nextId="2026-010" demo /></MemoryRouter>);
+    render(<MemoryRouter><Solution question={question} attempt={attempt} demo siguiente={siguiente} /></MemoryRouter>);
+    await userEvent.click(screen.getByText('Enunciado y las otras opciones'));
     await userEvent.click(screen.getByRole('button', { name: 'Abrir a pantalla completa ↗' }));
     const dialog = screen.getByRole('dialog', { name: 'Imagen a pantalla completa' });
     expect(within(dialog).getByRole('img', { name: /Imagen ampliada/ })).toHaveAttribute('src', '/img/placeholder.svg');
     expect(within(dialog).getByRole('button', { name: 'Acercar imagen' })).toBeInTheDocument();
     await userEvent.click(within(dialog).getByRole('button', { name: 'Cerrar ✕' }));
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+  });
+});
+
+describe('material curado', () => {
+  const extras = { parejas: [{ ids: [question.id, 'otra'] as [string, string], cambia: 'Cambia la edad', fijate: 'Ahora la respuesta es la 3' }], enlaces3d: { [question.id]: { organo: 'pulmon', estructura: organoPorId('pulmon')!.estructuras[0].id, localizar: true } }, recortes: { [question.id]: ['/content/img/recortes/a.webp', '/content/img/recortes/b.webp'] } };
+  const montar = () => render(<MemoryRouter><ContentContext.Provider value={{ ...sampleContent, questions: [question, { ...question, id: 'otra', anio: 2023, num: 45 }], extras }}><Solution question={question} attempt={attempt} demo={false} siguiente={siguiente} /></ContentContext.Provider></MemoryRouter>);
+  beforeEach(() => db.intentos.clear());
+
+  it('invita a la gemela sin destriparla y enseña la diferencia cuando ya está contestada', async () => {
+    const vista = montar();
+    expect(screen.getByText('Cambia la edad')).toBeInTheDocument();
+    expect(screen.queryByText(/la respuesta es la 3/)).not.toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Responder la gemela' })).toHaveAttribute('href', '/pregunta/otra');
+    vista.unmount();
+    await db.intentos.add({ ...attempt, id: 'g', preguntaId: 'otra' });
+    montar();
+    expect(await screen.findByText(/la respuesta es la 3/)).toBeInTheDocument();
+  });
+  it('de la imagen al órgano: pide localizar la estructura con la imagen a mano', () => {
+    montar();
+    expect(screen.getByRole('link', { name: /Ahora localízalo tú/ })).toHaveAttribute('href', `/atlas/pulmon?localiza=${extras.enlaces3d[question.id].estructura}&pregunta=${question.id}`);
+  });
+  it('muestra solo los recortes de la pregunta y deja ver la lámina entera', async () => {
+    montar();
+    await userEvent.click(screen.getByText('Enunciado y las otras opciones'));
+    expect(screen.getAllByRole('img', { name: /Imagen adjunta/ }).map((i) => i.getAttribute('src'))).toEqual(extras.recortes[question.id]);
+    await userEvent.click(screen.getByRole('button', { name: 'Ver lámina completa' }));
+    expect(within(screen.getByRole('dialog', { name: 'Lámina completa' })).getByRole('img')).toHaveAttribute('src', '/img/placeholder.svg');
   });
 });
 

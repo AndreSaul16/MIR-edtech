@@ -69,3 +69,10 @@ export function deriveExam(attempts: readonly Intento[], id: string, now: number
     finished: finished || elapsed >= EXAM_DURATION_MS };
 }
 export type ExamState = NonNullable<ReturnType<typeof deriveExam>>;
+
+/** Mientras un simulacro sigue abierto, sus respuestas no cuentan en ningún sitio: delatarían si vas acertando. */
+export function sinSimulacroAbierto<T extends Intento>(attempts: readonly T[], now = Date.now()): T[] {
+  const ids = new Set(attempts.flatMap((a) => a.simulacroId ? [a.simulacroId] : []));
+  const abiertos = new Set([...ids].filter((id) => { const s = deriveExam(attempts, id, now); return s && !s.finished; }));
+  return abiertos.size ? attempts.filter((a) => !a.simulacroId || !abiertos.has(a.simulacroId)) : [...attempts];
+}

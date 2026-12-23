@@ -10,7 +10,7 @@ afterEach(() => vi.unstubAllGlobals());
 describe('solution actions', () => {
   it.each(['', 'La imagen no se ve'] as const)('saves a pending report locally with optional text: %s', async (text) => {
     render(<SolutionActions questionId="2026-001" source="oficial" />);
-    const user = userEvent.setup(); await user.click(screen.getByRole('button', { name: 'Esto no cuadra' }));
+    const user = userEvent.setup(); await user.click(screen.getByRole('button', { name: 'Avisar de un error' }));
     if (text) await user.type(screen.getByRole('textbox', { name: /Qué no cuadra/ }), text);
     await user.click(screen.getByRole('button', { name: 'Guardar reporte' }));
     expect(await screen.findByRole('status')).toHaveTextContent('Reporte guardado');

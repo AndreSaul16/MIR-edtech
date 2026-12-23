@@ -65,7 +65,9 @@ export const MINIMO = 5;
 export function dominio(intentos: readonly Intento[], questions: readonly Pregunta[]) {
   const clave = new Map(questions.filter((q) => q.correcta !== null).map((q) => [q.id, q]));
   const estado = new Map<string, { p: number; n: number }>();
-  for (const a of [...intentos].sort((x, y) => x.fecha.localeCompare(y.fecha))) {
+  // De cada pregunta cuenta solo la última vez: acertar cinco veces la misma no es dominar la asignatura.
+  const ultimas = new Map([...intentos].sort((x, y) => x.fecha.localeCompare(y.fecha)).map((a) => [a.preguntaId, a]));
+  for (const a of [...ultimas.values()].sort((x, y) => x.fecha.localeCompare(y.fecha))) {
     const q = clave.get(a.preguntaId); if (!q) continue;
     const e = estado.get(q.asignatura) ?? { p: BKT.inicial, n: 0 };
     const si = a.elegida === q.correcta;

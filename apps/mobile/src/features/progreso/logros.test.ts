@@ -47,4 +47,8 @@ describe('mapa de conocimiento', () => {
     expect([a.asignatura, b.asignatura]).toEqual(['Nefrología', 'Cardiología']);
     expect(b.p).toBeGreaterThan(0.9); expect(a.p).toBeLessThan(0.3);
   });
+  it('acertar cinco veces la misma pregunta no es dominar la asignatura', () => {
+    const repetida = dominio([1, 2, 3, 4, 5].map((i) => intento('q1', 1, d(10 + i))), qs).find((x) => x.asignatura === 'Cardiología')!;
+    expect(repetida.n).toBe(1); expect(repetida.p).toBeLessThan(0.5);
+  });
 });

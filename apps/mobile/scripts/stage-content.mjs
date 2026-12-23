@@ -22,7 +22,8 @@ export async function stageContent(source = resolve(appDirectory, '../../content
     const match = /^preguntas-(\d{4})\.json$/.exec(name);
     return match ? [{ year: Number(match[1]), explanations: files.includes(`explicaciones-${match[1]}.json`) }] : [];
   }).sort((a, b) => b.year - a.year);
-  await writeFile(resolve(destination, 'manifest.json'), `${JSON.stringify({ years }, null, 2)}\n`);
+  const extras = ['parejas', 'enlaces3d', 'recortes'].filter((nombre) => files.includes(`${nombre}.json`));
+  await writeFile(resolve(destination, 'manifest.json'), `${JSON.stringify({ years, extras }, null, 2)}\n`);
   console.log(`Contenido preparado: ${years.map(({ year }) => year).join(', ')}.`);
 }
 

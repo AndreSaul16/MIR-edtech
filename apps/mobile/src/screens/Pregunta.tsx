@@ -1,14 +1,16 @@
 import { useEffect, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useContent } from '../app/ContentProvider';
+import { useAttempts, useContent, useExtras } from '../app/ContentProvider';
 import { NotFound } from '../app/NotFound';
 import { Question } from '../components/Question';
 import { Solution } from '../components/Solution';
 import { loadContent, type Content } from '../content';
 import { readCachedContent } from '../contentCache';
 import { db } from '../db';
-import { practiceQuestions, replayReview, todayQueue } from '../lib/review';
+import { replayReview, siguienteEn, todayQueue } from '../lib/review';
+import { contexto, serieDe } from '../lib/serie';
+import { useSesion } from './Sesion';
 import { deriveExam } from '../lib/simulacro';
 
 export function QuestionRoute() {
@@ -17,14 +19,18 @@ export function QuestionRoute() {
   const { questions, source } = useContent();
   const question = questions.find((q) => q.id === id);
   const mode = search.get('modo') === 'repaso' ? 'repaso' : 'practica';
+  const { sesion, quedan } = useSesion();
+  const avance = search.get('sesion') && sesion && quedan?.length ? `Sesión de hoy · ${sesion.pasos.length - quedan.length + 1} de ${sesion.pasos.length}` : undefined;
   if (question?.imagen_pendiente) return <><h1>Imagen no disponible</h1><p>Esta pregunta está excluida de práctica y repaso hasta disponer de su imagen.</p><Link to="/">Volver al inicio</Link></>;
-  return question ? <Question key={`${source}:${question.id}:${mode}`} question={question} source={source} mode={mode} /> : <NotFound />;
+  return question ? <Question key={`${source}:${question.id}:${mode}`} question={question} source={source} mode={mode} avance={avance} /> : <NotFound />;
 }
 
 export function SolutionRoute() {
   const { id, attemptId } = useParams();
   const [search] = useSearchParams();
   const content = useContent();
+  const { enlaces3d } = useExtras();
+  const practicados = useAttempts();
   const [examContent, setExamContent] = useState<Content>();
   const attempt = useLiveQuery(async () => attemptId ? (await db.intentos.get(attemptId)) ?? null : null, [attemptId]);
   const examAttempts = useLiveQuery(() => db.intentos.toArray(), [], []);
@@ -47,9 +53,14 @@ export function SolutionRoute() {
     return <><h1>Responde primero</h1><p>Registra tu respuesta y tu seguridad antes de consultar la solución.</p><Link className="button primary" to={questionIndex >= 0 ? `/pregunta/${id}` : '/'}>Ir a la pregunta</Link></>;
   }
   const question = questions[questionIndex];
-  const subject = search.get('asignatura');
-  const eligible = practiceQuestions(questions).filter((q) => !subject || q.asignatura === subject);
-  const nextReview = attempt.modo === 'repaso' ? todayQueue(replayReview(questions, examAttempts.filter((a) => a.origen === source))).find((entry) => entry.question.id !== question.id)?.question.id : undefined;
-  const nextId = eligible[(eligible.findIndex((q) => q.id === id) + 1) % eligible.length]?.id ?? '';
-  return <Solution key={attempt.id} question={question} explanation={explanations[question.id]} attempt={attempt} nextId={nextId} demo={source === 'demo'} nextTarget={attempt.simulacroId ? '/simulacro' : attempt.modo === 'repaso' ? nextReview ? `/pregunta/${nextReview}?modo=repaso` : '/' : subject ? `/pregunta/${nextId}?asignatura=${encodeURIComponent(subject)}` : undefined} />;
+  const repaso = replayReview(questions, practicados);
+  const vence = repaso.find((entry) => entry.question.id === question.id)?.card.due;
+  const vuelve = vence && Math.round((new Date(vence).setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / 86_400_000);
+  const nextReview = attempt.modo === 'repaso' ? todayQueue(repaso).find((entry) => entry.question.id !== question.id)?.question.id : undefined;
+  const proxima = siguienteEn(serieDe(questions, practicados, search, enlaces3d), practicados, id);
+  const siguiente = attempt.simulacroId ? { a: '/simulacro', texto: 'Volver al simulacro' }
+    : search.get('sesion') ? { a: '/sesion', texto: 'Seguir con la sesión' }
+      : attempt.modo === 'repaso' ? nextReview ? { a: `/pregunta/${nextReview}?modo=repaso`, texto: 'Siguiente repaso' } : { a: '/', texto: 'Repaso terminado' }
+        : proxima ? { a: `/pregunta/${proxima.id}${contexto(search)}`, texto: 'Siguiente pregunta' } : { a: '/', texto: 'Volver al inicio' };
+  return <Solution key={attempt.id} question={question} explanation={explanations[question.id]} attempt={attempt} demo={source === 'demo'} siguiente={siguiente} vuelve={vuelve} />;
 }

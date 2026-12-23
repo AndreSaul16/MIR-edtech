@@ -10,7 +10,7 @@ export default function AtlasInicio() {
     const retos = suyos.filter((e) => e.tipo === 'reto');
     const mejor = retos.length ? Math.max(...retos.map((e) => e.puntos ?? 0)) : undefined;
     if (mejor !== undefined) return `Mejor reto: ${mejor} de ${retos[0].total}`;
-    return suyos.length ? 'Lección hecha. Te falta el reto' : undefined;
+    return suyos.some((e) => e.tipo === 'leccion') ? 'Lección hecha. Te falta el reto' : undefined;
   };
   return (
     <>

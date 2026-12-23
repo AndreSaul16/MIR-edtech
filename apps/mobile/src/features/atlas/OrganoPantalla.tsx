@@ -2,7 +2,8 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { gsap } from 'gsap';
 import { useGSAP } from '@gsap/react';
-import { useContent } from '../../app/ContentProvider';
+import { useContent, useExtras } from '../../app/ContentProvider';
+import { useImagenGrande } from '../../components/QuestionImage';
 import { Icono } from '../../app/Iconos';
 import { NotFound } from '../../app/NotFound';
 import { practiceQuestions } from '../../lib/review';
@@ -11,13 +12,15 @@ import { useBarrasOscuras } from '../../native/barras';
 import './atlas.css';
 import { organoPorId } from './organos';
 import { preguntasDeOrgano } from './preguntas';
-import { Reto } from './Reto';
+import { Localizar, Reto } from './Reto';
 import { colocarEtiquetas } from './etiquetas';
 import type { Escena, Organo } from './types';
 import { VisorOrgano } from './visorOrgano';
 
 gsap.registerPlugin(useGSAP);
-type Modo = 'explorar' | 'leccion' | 'reto';
+type Modo = 'explorar' | 'leccion' | 'reto' | 'localizar';
+/** Solo rutas de la propia app: el parámetro viene en la URL. */
+const VUELTAS = ['/sesion'];
 const MODOS: [Modo, string][] = [['explorar', 'Explorar'], ['leccion', 'Lección'], ['reto', 'Reto']];
 
 export default function OrganoPantalla() {
@@ -32,10 +35,15 @@ function Pantalla({ organo }: { organo: Organo }) {
   const pedida = organo.estructuras.find((e) => e.id === params.get('ver'))?.id;
   const host = useRef<HTMLDivElement>(null); const etiqueta = useRef<HTMLDivElement>(null);
   const [visor, setVisor] = useState<VisorOrgano>(); const [error, setError] = useState('');
-  const [modo, setModo] = useState<Modo>(pedida ? 'explorar' : 'leccion');
+  const buscada = organo.estructuras.find((e) => e.id === params.get('localiza'));
+  const [modo, setModo] = useState<Modo>(buscada ? 'localizar' : pedida ? 'explorar' : 'leccion');
   const alTocar = useRef<(id: string | null, x: number, y: number) => void>(() => {});
-  const { questions } = useContent();
-  const relacionadas = preguntasDeOrgano(practiceQuestions(questions), organo).length;
+  const { questions } = useContent(); const { enlaces3d } = useExtras();
+  const relacionadas = preguntasDeOrgano(practiceQuestions(questions), organo, enlaces3d).length;
+  const origen = questions.find((q) => q.id === params.get('pregunta'));
+  const imagen = useImagenGrande(origen?.id ?? '', origen?.imagen ?? '');
+  const vuelta = VUELTAS.find((v) => v === params.get('volver'));
+  const salir = () => { if (vuelta) navigate(vuelta, { replace: true }); else if (window.history.state?.idx > 0) navigate(-1); else navigate('/atlas', { replace: true }); };
 
   useEffect(() => {
     let v: VisorOrgano | undefined; let vivo = true;
@@ -48,20 +56,22 @@ function Pantalla({ organo }: { organo: Organo }) {
   return (
     <div className="atlas">
       <header className="atlas-top">
-        <button className="atlas-icon" aria-label="Volver" onClick={() => { if (window.history.state?.idx > 0) navigate(-1); else navigate('/atlas', { replace: true }); }}><Icono de="atras" /></button>
+        <button className="atlas-icon" aria-label="Volver" onClick={() => { if (window.history.state?.idx > 0) navigate(-1); else navigate(vuelta ? '/' : '/atlas', { replace: true }); }}><Icono de="atras" /></button>
         <h1>{organo.nombre}</h1>
-        {relacionadas > 0 && <Link to={`/buscar?organo=${organo.id}`}>{relacionadas} preguntas</Link>}
+        {modo === 'localizar' ? origen?.imagen && <button className="atlas-enlace" onClick={() => imagen.abrir('recorte')}>Ver la imagen</button> : relacionadas > 0 && <Link to={`/buscar?organo=${organo.id}`}>{relacionadas} preguntas</Link>}
       </header>
       <div className="atlas-stage" ref={host} role="img" aria-label={`Modelo 3D: ${organo.nombre}. Arrastra para girar, pellizca para acercar.`}>
         <div className="atlas-labels" ref={etiqueta} aria-hidden="true">{[0, 1, 2, 3].map((i) => <div key={i} hidden><i /><b /><span /></div>)}</div>
         {!visor && !error && <p className="atlas-carga" role="status">Preparando el modelo…</p>}
         {error && <p className="atlas-carga" role="alert">{error}</p>}
       </div>
+      {origen?.imagen && imagen.dialogo}
       <section className="atlas-panel">
-        <div className="atlas-modos" role="tablist" aria-label="Modo">
+        {modo !== 'localizar' && <div className="atlas-modos" role="tablist" aria-label="Modo">
           {MODOS.map(([m, nombre]) => <button key={m} role="tab" aria-selected={modo === m} onClick={() => setModo(m)}>{nombre}</button>)}
-        </div>
-        {modo === 'explorar' ? <Explorar organo={organo} visor={visor} inicial={pedida} alTocar={alTocar} />
+        </div>}
+        {modo === 'localizar' && buscada ? <Localizar organo={organo} estructura={buscada} visor={visor} alTocar={alTocar} conocida={!!origen} alSeguir={salir} alExplorar={() => setModo('explorar')} />
+          : modo === 'explorar' ? <Explorar organo={organo} visor={visor} inicial={pedida} alTocar={alTocar} />
           : modo === 'leccion' ? <Leccion organo={organo} visor={visor} alTocar={alTocar} alReto={() => setModo('reto')} />
             : <Reto organo={organo} visor={visor} alTocar={alTocar} />}
       </section>
@@ -82,7 +92,7 @@ function Explorar({ organo, visor, inicial, alTocar }: { organo: Organo; visor?:
     setElegida(id);
     const escena: Escena = id ? { ...mezcla, resaltar: [id] } : { ...mezcla };
     visor?.aplicar(escena, { dur: 0.8, camara });
-    lista.current?.querySelector(`[data-id="${id}"]`)?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+    lista.current?.querySelector(`[data-id="${id}"]`)?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }, [mezcla, visor]);
   useEffect(() => { alTocar.current = (id) => mostrar(id ?? undefined); }, [alTocar, mostrar]);
   // Solo al entrar en el modo: después manda la persona.

@@ -17,6 +17,7 @@ export function mergeContent(previous: Content, incoming: Content): Content {
   if (previous.source !== 'oficial') return incoming;
   return {
     source: 'oficial',
+    extras: incoming.extras ?? previous.extras,
     years: incoming.years ?? previous.years,
     questions: [...new Map([...previous.questions, ...incoming.questions].map((q) => [q.id, q])).values()].sort((a, b) => b.anio - a.anio || a.num - b.num),
     explanations: { ...previous.explanations, ...incoming.explanations },

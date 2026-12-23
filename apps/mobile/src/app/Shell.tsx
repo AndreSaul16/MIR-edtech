@@ -29,8 +29,9 @@ export function Shell() {
         event.preventDefault();
         document.getElementById('main-content')?.focus();
       }}>Saltar al contenido</a>
-      <header className="app-header"><Link className="brand" to="/" aria-label="MIR visual, inicio"><img className="brand-mark" src="/favicon.svg" alt="" /><span>MIR <b>visual</b></span></Link>
-        <span className="header-tools"><span className="connection"><span className={online ? 'online-dot' : 'offline-dot'} />{online ? configured ? status : 'Modo local' : 'Sin conexión'}</span>
+      <header className={`app-header ${pathname === '/' ? 'sobre-portada' : ''}`}><Link className="brand" to="/" aria-label="MIR visual, inicio"><img className="brand-mark" src="/marca.svg" alt="" /><span>MIR <b>visual</b></span></Link>
+        <span className="header-tools">{/* Todo funciona sin red: la conexión solo importa si hay algo que sincronizar. */}
+          {configured && <span className="connection"><span className={online ? 'online-dot' : 'offline-dot'} />{online ? status : 'Sin conexión'}</span>}
           <Link className="icon-link" to="/buscar" aria-label="Buscar preguntas"><Icono de="buscar" /></Link></span></header>
       <main id="main-content" tabIndex={-1}>
         {content.source === 'demo' && <aside className="demo-banner"><strong>Cuaderno de demostración</strong><span>Casos ficticios para probar la app. No son preguntas ni respuestas oficiales del MIR.</span></aside>}

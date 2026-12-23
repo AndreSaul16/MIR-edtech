@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Intento, Pregunta } from '../types';
 import { sampleContent } from '../content';
-import { decodeExamAction, deriveExam, encodeExamAction, EXAM_DURATION_MS, isCompleteExam, type ExamAction } from './simulacro';
+import { decodeExamAction, deriveExam, encodeExamAction, EXAM_DURATION_MS, isCompleteExam, sinSimulacroAbierto, type ExamAction } from './simulacro';
 import { scoreSimulacro } from './scoring';
 import { replayReview } from './review';
 const start = Date.parse('2026-11-07T10:00:00Z');
@@ -51,4 +51,13 @@ describe('immutable exam progress', () => {
     const events = [began, event('z-answer', 1), action('a-finish', 1, { type: 'finish' })];
     expect(deriveExam(events, 'session', now(5))!.answers['2026-001'].id).toBe('z-answer');
   });
+});
+
+it('las respuestas de un simulacro no cuentan fuera hasta que se termina', () => {
+  const practica = event('p', 0, { simulacroId: undefined, modo: 'practica' });
+  const abierto = [practica, began, event('a', 1)];
+  expect(sinSimulacroAbierto(abierto, now(5)).map((a) => a.id)).toEqual(['p']);
+  expect(sinSimulacroAbierto([...abierto, action('pausa', 6, { type: 'pause' })], now(900)).map((a) => a.id)).toEqual(['p']);
+  expect(sinSimulacroAbierto([...abierto, action('fin', 6, { type: 'finish' })], now(7))).toHaveLength(4);
+  expect(sinSimulacroAbierto(abierto, now(271))).toHaveLength(3);
 });

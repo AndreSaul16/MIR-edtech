@@ -6,7 +6,12 @@ export type ContentSource = 'demo' | 'oficial';
 export type StoredAttempt = Intento & { pendiente: 0 | 1; origen: ContentSource };
 export type StoredReport = { id: string; preguntaId: string; texto: string; creadoEn: string; pendiente: 0 | 1; origen: ContentSource };
 /** Actividad en el atlas 3D. Local: todavía no se sincroniza. */
-export type AtlasEvent = { id: string; organo: string; tipo: 'leccion' | 'reto'; puntos?: number; total?: number; fecha: string };
+export type AtlasEvent = {
+  id: string; organo: string; tipo: 'leccion' | 'reto' | 'estructura'; fecha: string;
+  puntos?: number; total?: number;
+  /** Solo en «estructura»: cuál se buscaba, cuántos fallos hubo (2 = no la encontró) y qué se tocó por error. */
+  estructura?: string; fallos?: number; tocada?: string;
+};
 export type StateEntry = { key: string; value: unknown };
 
 export class MirDatabase extends Dexie {

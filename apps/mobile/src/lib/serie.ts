@@ -8,7 +8,7 @@ import { ordenDePractica } from './sesion';
 /** De dónde viene una pregunta (búsqueda, órgano, asignatura o sesión): viaja en la URL para poder seguir la serie. */
 export function contexto(search: URLSearchParams): string {
   const p = new URLSearchParams(search);
-  for (const clave of ['modo', 'ver', 'n']) p.delete(clave);
+  for (const clave of ['modo', 'ver', 'n', 'por']) p.delete(clave);
   const texto = p.toString();
   return texto ? `?${texto}` : '';
 }

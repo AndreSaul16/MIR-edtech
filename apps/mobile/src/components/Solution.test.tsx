@@ -39,6 +39,11 @@ describe('solution', () => {
     if (texto) expect(screen.getByText(`Vuelve a tu repaso ${texto}.`)).toBeInTheDocument(); else expect(screen.queryByText(/Vuelve a tu repaso/)).not.toBeInTheDocument();
   });
 
+  it('explica que ha salido en lugar de la que tocaba repasar', () => {
+    render(<MemoryRouter><Solution question={question} attempt={attempt} demo={false} siguiente={siguiente} tocaba={{ question: { ...question, id: '2022-044', anio: 2022, num: 44 }, vuelve: 3 }} /></MemoryRouter>);
+    expect(screen.getByText(/en lugar de la 44 del MIR 2022.*Esa vuelve en 3 días\./)).toBeInTheDocument();
+  });
+
   it('shows annulment without highlighting any option as correct', () => {
     const annulled = sampleContent.questions[9];
     render(<MemoryRouter><Solution question={annulled} explanation={sampleContent.explanations[annulled.id]} attempt={{ ...attempt, preguntaId: annulled.id }} demo siguiente={siguiente} /></MemoryRouter>);

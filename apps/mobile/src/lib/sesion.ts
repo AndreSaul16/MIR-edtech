@@ -1,19 +1,13 @@
 import type { AtlasEvent } from '../db';
 import type { Intento, Pregunta } from '../types';
-import { preguntasUtiles, type ReviewEntry } from './review';
+import { pasoDeRepaso, type PasoRepaso } from './parecidas';
+import { aniosReservados, preguntasUtiles, type ReviewEntry } from './review';
 
-export type Paso = { tipo: 'pregunta'; id: string; modo: 'repaso' | 'practica' } | { tipo: 'estructura'; organo: string; estructura: string };
+export { aniosReservados };
+
+export type Paso = PasoRepaso | { tipo: 'pregunta'; id: string; modo: 'practica' } | { tipo: 'estructura'; organo: string; estructura: string };
 export type Sesion = { creada: string; pasos: Paso[] };
 export const TAMANOS = [5, 15, 30] as const;
-
-/** Los dos cuadernos completos más recientes se guardan para simulacros, mientras no se hayan usado. */
-export function aniosReservados(questions: readonly Pregunta[], attempts: readonly Intento[]): Set<number> {
-  const anios = [...new Set(questions.map((q) => q.anio))];
-  if (anios.length < 4) return new Set();
-  const completos = anios.filter((a) => !questions.some((q) => q.anio === a && q.imagen_pendiente)).sort((a, b) => b - a).slice(0, 2);
-  const usados = new Set(attempts.filter((a) => a.modo === 'simulacro').map((a) => Number(a.preguntaId.split('-')[0])));
-  return new Set(completos.filter((a) => !usados.has(a)));
-}
 
 /** Práctica libre: los cuadernos reservados van al final. */
 export function ordenDePractica(questions: readonly Pregunta[], attempts: readonly Intento[]): Pregunta[] {
@@ -30,9 +24,9 @@ function huella(texto: string) {
   return (h ^ (h >>> 13)) >>> 0;
 }
 
-export function crearSesion({ questions, attempts, cola, estructuras, tamano, ahora = new Date() }: {
+export function crearSesion({ questions, attempts, cola, estructuras, tamano, parejas = [], ahora = new Date() }: {
   questions: readonly Pregunta[]; attempts: readonly Intento[]; cola: readonly ReviewEntry[];
-  estructuras: readonly { organo: string; estructura: string }[]; tamano: number; ahora?: Date;
+  estructuras: readonly { organo: string; estructura: string }[]; tamano: number; parejas?: Parameters<typeof pasoDeRepaso>[1]['parejas']; ahora?: Date;
 }): Sesion {
   const vistas = new Set(attempts.map((a) => a.preguntaId));
   const reservados = aniosReservados(questions, attempts);
@@ -43,11 +37,13 @@ export function crearSesion({ questions, attempts, cola, estructuras, tamano, ah
   const huecos = tamano - en3d.length;
   // Siempre entra algo nuevo, salvo que no quede: solo repasar cansa y no hace avanzar el temario.
   const repaso = Math.min(cola.length, Math.max(Math.ceil(huecos * 0.7), huecos - nuevas.length));
+  const usadas = new Set(cola.map((e) => e.question.id));
+  const deRepaso = cola.slice(0, repaso).map((e) => { const paso = pasoDeRepaso(e, { questions, attempts, parejas, usadas }); usadas.add(paso.id); return paso; });
   return {
     creada: ahora.toISOString(),
     pasos: [
-      ...cola.slice(0, repaso).map((e): Paso => ({ tipo: 'pregunta', id: e.question.id, modo: 'repaso' })),
-      ...nuevas.slice(0, huecos - repaso).map((q): Paso => ({ tipo: 'pregunta', id: q.id, modo: 'practica' })),
+      ...deRepaso,
+      ...nuevas.filter((q) => !usadas.has(q.id)).slice(0, huecos - repaso).map((q): Paso => ({ tipo: 'pregunta', id: q.id, modo: 'practica' })),
       ...en3d.map((e): Paso => ({ tipo: 'estructura', organo: e.organo, estructura: e.estructura })),
     ],
   };
@@ -63,8 +59,9 @@ export function pendientes(sesion: Sesion, attempts: readonly Intento[], atlas: 
 
 export const esDeHoy = (sesion: Sesion, ahora = new Date()) => new Date(sesion.creada).toDateString() === ahora.toDateString();
 
-export const rutaDe = (paso: Paso) => paso.tipo === 'pregunta'
-  ? `/pregunta/${paso.id}?${paso.modo === 'repaso' ? 'modo=repaso&' : ''}sesion=1`
+/** `enSesion`: al terminar vuelve a la sesión del día; sin ella, es repaso suelto. */
+export const rutaDe = (paso: Paso, enSesion = true) => paso.tipo === 'pregunta'
+  ? `/pregunta/${paso.id}?${paso.modo === 'repaso' ? `modo=repaso&${paso.repasaA ? `por=${paso.repasaA}&` : ''}` : ''}${enSesion ? 'sesion=1' : ''}`.replace(/[?&]$/, '')
   : `/atlas/${paso.organo}?localiza=${paso.estructura}&volver=/sesion`;
 
 /** Minutos previstos con tu ritmo; sin datos, el del examen (270 min para 210 preguntas). */

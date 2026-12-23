@@ -5,7 +5,7 @@ import { contexto } from '../lib/serie';
 import type { Answer, Confidence, Mode, Pregunta } from '../types';
 import { QuestionImage } from './QuestionImage';
 
-export function Question({ question, source, mode = 'practica', simulacroId, initialAttempt, onSaved, avance }: { question: Pregunta; source: ContentSource; mode?: Mode; simulacroId?: string; initialAttempt?: StoredAttempt; onSaved?: () => Promise<void>; avance?: string }) {
+export function Question({ question, source, mode = 'practica', simulacroId, initialAttempt, onSaved, avance, repasaA }: { question: Pregunta; source: ContentSource; mode?: Mode; simulacroId?: string; initialAttempt?: StoredAttempt; onSaved?: () => Promise<void>; avance?: string; repasaA?: string }) {
   const navigate = useNavigate();
   const [search] = useSearchParams();
   const [answer, setAnswer] = useState<Answer | null | undefined>();
@@ -90,7 +90,7 @@ export function Question({ question, source, mode = 'practica', simulacroId, ini
       const attempt = savedAttempt.current ?? await saveAttempt({
         preguntaId: question.id, elegida: answer, seguridad: confidence,
         ms: transcurrido(), modo: mode,
-        ...(simulacroId ? { simulacroId } : {}),
+        ...(simulacroId ? { simulacroId } : {}), ...(repasaA ? { repasaA } : {}),
       }, source);
       savedAttempt.current = attempt;
       if (onSaved) { await onSaved(); return; }

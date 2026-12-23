@@ -14,12 +14,21 @@ export function ratingFor(attempt: Intento, question: Pregunta): Rating.Again | 
   return attempt.seguridad === 'azar' ? Rating.Hard : attempt.seguridad === 'dudo' ? Rating.Good : Rating.Easy;
 }
 
-/** `confiado`: el último fallo se marcó como seguro. */
-export type ReviewEntry = { question: Pregunta; card: Card; lastAttempt: Intento; confiado: boolean };
+/** `confiado`: el último fallo se marcó como seguro. `porOtra`: lo último fue un repaso con otra pregunta, así que ahora toca ella misma. */
+export type ReviewEntry = { question: Pregunta; card: Card; lastAttempt: Intento; confiado: boolean; porOtra: boolean };
 
 export const practiceQuestions = (questions: readonly Pregunta[]): Pregunta[] => questions.filter((q) => !q.imagen_pendiente);
 /** Con respuesta válida: las anuladas se pueden consultar, pero no se practican. */
 export const preguntasUtiles = (questions: readonly Pregunta[]): Pregunta[] => practiceQuestions(questions).filter((q) => q.correcta !== null);
+
+/** Los dos cuadernos completos más recientes se guardan para simulacros, mientras no se hayan usado. */
+export function aniosReservados(questions: readonly Pregunta[], attempts: readonly Intento[]): Set<number> {
+  const anios = [...new Set(questions.map((q) => q.anio))];
+  if (anios.length < 4) return new Set();
+  const completos = anios.filter((a) => !questions.some((q) => q.anio === a && q.imagen_pendiente)).sort((a, b) => b - a).slice(0, 2);
+  const usados = new Set(attempts.filter((a) => a.modo === 'simulacro').map((a) => Number(a.preguntaId.split('-')[0])));
+  return new Set(completos.filter((a) => !usados.has(a)));
+}
 
 /** Rebuild from the complete immutable log. No wall clock or randomness inside replay. */
 export function replayReview(questions: readonly Pregunta[], attempts: readonly Intento[]): ReviewEntry[] {
@@ -39,7 +48,10 @@ export function replayReview(questions: readonly Pregunta[], attempts: readonly 
     const confiado = rating === Rating.Again ? attempt.elegida !== null && attempt.seguridad === 'segura' : false;
     // Lo que vence después del examen no se adelanta: FSRS ya espera que se recuerde ese día.
     if (rating !== Rating.Again && previous?.confiado) card.due = new Date(Math.min(card.due.getTime(), now.getTime() + VUELTA_SEGURA_MS));
-    cards.set(question.id, { question, card, lastAttempt: attempt, confiado });
+    cards.set(question.id, { question, card, lastAttempt: attempt, confiado, porOtra: !!attempt.repasaA });
+    // La que tocaba repasar avanza con esta respuesta, pero nunca como «fácil»: no es ella la que se ha contestado.
+    const suya = attempt.repasaA && attempt.repasaA !== question.id ? cards.get(attempt.repasaA) : undefined;
+    if (suya) cards.set(suya.question.id, { ...suya, card: scheduler.next(suya.card, now, rating === Rating.Easy ? Rating.Good : rating).card, porOtra: true });
   }
   return [...cards.values()].filter((entry) => enrolled.has(entry.question.id)).sort((a, b) => a.card.due.getTime() - b.card.due.getTime() || a.question.id.localeCompare(b.question.id));
 }

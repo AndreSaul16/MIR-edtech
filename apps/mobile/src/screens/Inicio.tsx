@@ -9,13 +9,16 @@ import { repasoAtlas } from '../features/atlas/repaso3d';
 import { racha as contarRacha } from '../features/progreso/logros';
 import { diasParaExamen } from '../lib/examen';
 import { preguntasUtiles, replayReview, resumeQuestion, siguienteEn, todayQueue, type ResumePoint } from '../lib/review';
+import { pasoDeRepaso } from '../lib/parecidas';
 import { crearSesion, minutosPrevistos, ordenDePractica, rutaDe, TAMANOS } from '../lib/sesion';
 import { deriveExam, isExamMarker } from '../lib/simulacro';
+import { useBarrasOscuras } from '../native/barras';
 import { claveSesion, useSesion } from './Sesion';
 
 export function Inicio() {
+  useBarrasOscuras();
   const { questions: todas, explanations, source } = useContent();
-  const { enlaces3d } = useExtras();
+  const { enlaces3d, parejas } = useExtras();
   const navigate = useNavigate();
   const attempts = useAttempts();
   const conSimulacros = useAllAttempts();
@@ -54,7 +57,7 @@ export function Inicio() {
   const enMarcha = sesion && quedan && quedan.length > 0;
 
   async function empezar() {
-    const nueva = crearSesion({ questions: todas, attempts, cola, estructuras: en3d.map((e) => ({ organo: e.organo.id, estructura: e.estructura.id })), tamano });
+    const nueva = crearSesion({ questions: todas, attempts, cola, estructuras: en3d.map((e) => ({ organo: e.organo.id, estructura: e.estructura.id })), tamano, parejas });
     if (!nueva.pasos.length) return;
     await setState(claveSesion(source), nueva);
     navigate(rutaDe(nueva.pasos[0]));
@@ -85,7 +88,7 @@ export function Inicio() {
         <section className="section stack">
           <h2>A tu aire</h2>
           {resume && <div className="fila"><span><strong>Donde lo dejaste</strong><small>MIR {resume.anio}, pregunta {resume.num}</small></span><Link className="button secondary" to={`/pregunta/${resume.id}`}>Seguir</Link></div>}
-          <div className="fila"><span><strong>Repaso</strong><small>{cola.length ? `${cola.length} ${cola.length === 1 ? 'pendiente' : 'pendientes'} hoy` : 'Nada pendiente hoy'}</small></span>{cola.length > 0 && <Link className="button secondary" to={`/pregunta/${cola[0].question.id}?modo=repaso`}>Repasar</Link>}</div>
+          <div className="fila"><span><strong>Repaso</strong><small>{cola.length ? `${cola.length} ${cola.length === 1 ? 'pendiente' : 'pendientes'} hoy` : 'Nada pendiente hoy'}</small></span>{cola.length > 0 && <Link className="button secondary" to={rutaDe(pasoDeRepaso(cola[0], { questions: todas, attempts, parejas }), false)}>Repasar</Link>}</div>
           <div className="fila asignatura"><label htmlFor="practice-subject"><strong>Por asignatura</strong></label>
             <select id="practice-subject" value={elegida} onChange={(e) => setSubject(e.target.value)}>{subjects.map((s) => <option key={s}>{s}</option>)}</select>
             {primera && <Link className="button secondary" aria-label={`Practicar ${elegida}`} to={`/pregunta/${primera.id}?asignatura=${encodeURIComponent(elegida)}`}>Practicar</Link>}</div>

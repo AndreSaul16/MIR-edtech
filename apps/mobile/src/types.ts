@@ -26,6 +26,8 @@ export type Intento = {
   ms: number;
   modo: Mode;
   simulacroId?: string;
+  /** Se contestó en lugar de esta otra, que era la que tocaba repasar. Local: no se sincroniza. */
+  repasaA?: string;
 };
 
 export type Explicacion = {

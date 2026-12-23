@@ -148,7 +148,13 @@ legend .muted { font-weight: 400; font-size: .84rem; margin-left: 6px; }
 /* La cabecera va encima de la imagen: 82 px suyos y 14 del margen de main. */
 .sobre-portada { position: relative; z-index: 3; }
 .sobre-portada .brand, .sobre-portada .icon-link { color: #eef5ef; }
-.portada { display: flex; flex-direction: column; justify-content: flex-end; margin: -96px -20px 0; padding: 20px; height: clamp(300px, 46dvh, 460px); background: #13211b center 60% / cover no-repeat; color: #eef5ef; text-decoration: none; position: relative; isolation: isolate; }
+/* La imagen llega hasta arriba. Con los iconos claros del sistema, la franja del reloj es oscura en los dos temas. */
+.sobre-portada::before { background: #101d18; }
+@supports (animation-timeline: scroll()) {
+  .sobre-portada::before { animation: franja linear both; animation-timeline: scroll(); animation-range: 0 90px; }
+  @keyframes franja { from { background: #101d1800; } to { background: #101d18; } }
+}
+.portada { display: flex; flex-direction: column; justify-content: flex-end; margin: calc(-96px - env(safe-area-inset-top)) -20px 0; padding: 20px; height: calc(clamp(300px, 46dvh, 460px) + env(safe-area-inset-top)); background: #13211b center 60% / cover no-repeat; color: #eef5ef; text-decoration: none; position: relative; isolation: isolate; }
 .portada::after { content: ''; position: absolute; inset: 40% 0 0; z-index: -1; background: linear-gradient(#0b131000, #0b1310d9); }
 .portada strong { font-family: var(--titulo); font-weight: 650; font-size: clamp(2.7rem, 13vw, 3.7rem); line-height: 1; letter-spacing: -.02em; word-spacing: .14em; }
 .portada span { font-size: 1rem; margin-top: 6px; color: #d3e0d8; }

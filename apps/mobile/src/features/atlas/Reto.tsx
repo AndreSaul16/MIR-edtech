@@ -80,7 +80,7 @@ export function Reto({ organo, visor, alTocar }: { organo: Organo; visor?: Visor
       <div className="atlas-pasos">
         {objetivo ? <><span className="atlas-puntos">{`${r.n + 1} de ${ronda.length}`} · <span ref={marcador}>{puntos}</span> puntos</span>
           {resuelta && <button className="atlas-cta" onClick={siguiente}>{r.n + 1 >= ronda.length ? 'Ver resultado' : 'Siguiente'}</button>}</>
-          : <>{r.falladas.length > 0 && <button className="atlas-suave" onClick={() => otra(r.falladas)}>Repetir las falladas</button>}<button className="atlas-cta" onClick={() => otra(sortear(organo))}>Otra ronda</button></>}
+          : <>{r.falladas.length > 0 && <button className="atlas-suave" onClick={() => otra(r.falladas)}>Repetir falladas</button>}<button className="atlas-cta" onClick={() => otra(sortear(organo))}>Otra ronda</button></>}
       </div>
     </>
   );

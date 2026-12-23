@@ -20,7 +20,9 @@ function Opcion({ numero, texto, estado, motivo }: { numero: number; texto: stri
   );
 }
 
-export function Solution({ question, explanation, attempt, demo, siguiente, vuelve }: {
+const cuando = (dias: number) => dias <= 0 ? 'hoy' : dias === 1 ? 'mañana' : `en ${dias} días`;
+
+export function Solution({ question, explanation, attempt, demo, siguiente, vuelve, tocaba }: {
   question: Pregunta;
   explanation?: Explicacion;
   attempt: StoredAttempt;
@@ -28,6 +30,8 @@ export function Solution({ question, explanation, attempt, demo, siguiente, vuel
   siguiente: { a: string; texto: string };
   /** Días hasta que el repaso la vuelva a sacar; sin valor, no está en el repaso. */
   vuelve?: number;
+  /** Se ha contestado en lugar de esta otra, que era la que tocaba repasar. */
+  tocaba?: { question: Pregunta; vuelve?: number };
 }) {
   const { enlaces3d } = useExtras();
   const annulled = question.correcta === null;
@@ -46,7 +50,8 @@ export function Solution({ question, explanation, attempt, demo, siguiente, vuel
       <section className={`veredicto ${correct ? 'bien' : annulled || attempt.elegida === null ? '' : 'mal'}`} aria-label="Resultado">
         <h1>{annulled ? 'Pregunta anulada' : correct ? `Bien, era la ${question.correcta}.` : `Era la ${question.correcta}.`}</h1>
         <p>{attempt.elegida === null ? 'La dejaste en blanco' : `Marcaste la ${attempt.elegida}`}{attempt.seguridad === 'segura' ? ', con seguridad' : attempt.seguridad === 'dudo' ? ', dudando' : ', al azar'}. {puntos}.</p>
-        {vuelve !== undefined && <p className="muted small">{!correct && attempt.elegida !== null && attempt.seguridad === 'segura' ? 'Lo tenías claro y no era: saldrá de las primeras. ' : ''}Vuelve a tu repaso {vuelve <= 0 ? 'hoy' : vuelve === 1 ? 'mañana' : `en ${vuelve} días`}.</p>}
+        {vuelve !== undefined && <p className="muted small">{!correct && attempt.elegida !== null && attempt.seguridad === 'segura' ? 'Lo tenías claro y no era: saldrá de las primeras. ' : ''}Vuelve a tu repaso {cuando(vuelve)}.</p>}
+        {tocaba && <p className="muted small">Ha salido en lugar de la {tocaba.question.num} del MIR {tocaba.question.anio}, que tocaba repasar: es del mismo tema y se le parece.{tocaba.vuelve !== undefined && ` Esa vuelve ${cuando(tocaba.vuelve)}.`}</p>}
       </section>
       {en3d && <Link className="atlas-card grande" to={`/atlas/${en3d.organo.id}${localizar ? `?localiza=${localizar.id}&pregunta=${question.id}` : en3d.estructura ? `?ver=${en3d.estructura.id}` : ''}`} style={{ backgroundImage: `url(/organos/${en3d.organo.id}.webp)` }}>
         <span className="eyebrow">{localizar ? question.imagen ? 'De la imagen al órgano' : 'Ahora, en el órgano' : en3d.estructura ? 'Míralo en 3D' : 'Repásalo en 3D'}</span>

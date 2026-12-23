@@ -39,6 +39,8 @@ El contenido oficial válido se conserva en `localStorage` (`mir:content:YYYY` y
 
 Inicio propone una sesión de 5, 15 o 30 pasos (`src/lib/sesion.ts`): como mucho un 70 % de repaso, el resto preguntas nuevas y, si toca, una o dos estructuras del atlas. La lista se guarda en `estado['sesion:<origen>']` y lo hecho se deduce de los intentos posteriores, así que cerrar la app no pierde el avance. Mientras no se usen, los dos cuadernos completos más recientes se reservan para simulacros. «Seguir» abre la pregunta que se dejó sin contestar o la siguiente nueva, nunca la recién contestada. Las respuestas de un simulacro abierto no cuentan en Inicio, Panel ni repaso hasta que se termina (`sinSimulacroAbierto`).
 
+Al repasar un fallo puede salir otra pregunta oficial en su lugar (`src/lib/parecidas.ts`): una pareja curada o la más parecida del mismo tema, si supera el mínimo, no se ha visto y no es de un cuaderno reservado. El intento guarda `repasaA`, que hace avanzar también a la original; la vez siguiente sale la original. Es un dato local que no se sincroniza.
+
 La asignatura y el tema no se muestran antes de contestar. El tiempo de cada pregunta se detiene con la app en segundo plano.
 
 `src/features/atlas/repaso3d.ts` aplica el mismo FSRS a las estructuras del atlas. Entran las que no se encontraron a la primera en un reto y las que son la clave de una pregunta fallada; se guardan como eventos `estructura` en la tabla `atlas`.

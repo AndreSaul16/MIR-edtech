@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { draftKey, getState, saveAttempt, setState, type ContentSource, type StoredAttempt, type QuestionDraft } from '../db';
 import { contexto } from '../lib/serie';
@@ -44,7 +44,8 @@ export function Question({ question, source, mode = 'practica', simulacroId, ini
     return () => { active = false; };
   }, [key, fingerprint, mode, question.id, source]);
 
-  useEffect(() => {
+  // Antes de pintar: si la app se oculta justo al activarse los botones, el reloj ya se entera.
+  useLayoutEffect(() => {
     if (!ready) return;
     const persist = () => {
       if (!completed.current && latestDraft.current) {

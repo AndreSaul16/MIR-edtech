@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+public/content/
+.env*
+!.env.example
+
+# Descargas originales del Human Reference Atlas (se regeneran con pnpm organs)
+.organ-cache/

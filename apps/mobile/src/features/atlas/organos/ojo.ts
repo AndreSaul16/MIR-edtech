@@ -1,0 +1,32 @@
+import type { Organo } from '../types';
+
+export const ojo: Organo = {
+  id: 'ojo', nombre: 'Ojo', sistema: 'Oftalmología', gancho: 'El camino del humor acuoso, al detalle',
+  vista: { az: 48, el: 10 }, corte: { normal: [-1, 0, 0], desde: 1, hasta: 0 },
+  asignaturas: ['Oftalmología', 'Anatomía', 'Neurología', 'Reumatología', 'Endocrinología', 'Medicina Familiar y Comunitaria', 'Pediatría', 'Geriatría'],
+  busca: /ocular|retin|córnea|queratitis|uveítis|glaucoma|catarata|mácula|agudeza visual|papiledema|\bojo/i,
+  estructuras: [
+    { id: 'cornea', nombre: 'Córnea', color: '#bfe3ee', ancla: [0, -0.4, 1], nota: 'Transparente, sin vasos y muy inervada. Aporta dos tercios de la potencia óptica del ojo.', pista: 'Aporta dos tercios de la potencia óptica del ojo', dir: [0, 0, 2.3], busca: /córnea|corneal|queratitis/i },
+    { id: 'esclera', nombre: 'Esclera', color: '#f1ede4', nota: 'La capa blanca y resistente. Azulada en la osteogénesis imperfecta.', pista: 'Se ve azulada en la osteogénesis imperfecta', dir: [0, 0, -1.9], busca: /esclera|escleritis|escleras azules/i },
+    { id: 'coroides', nombre: 'Coroides', color: '#8a3a34', nota: 'Capa vascular que nutre la retina externa. Junto a iris y cuerpo ciliar forma la úvea.', pista: 'La capa vascular que nutre la retina externa', dir: [0, 0, -1.25], busca: /coroid|melanoma (uveal|de coroides)/i },
+    { id: 'retina', nombre: 'Retina', color: '#e5a15c', ancla: [0.8, -0.6, 0], nota: 'Moscas volantes, destellos y una cortina: desprendimiento de retina.', pista: 'Moscas volantes, destellos y una cortina', dir: [0, 0, -0.65], busca: /desprendimiento de retina|retinopatía|arteria central de la retina/i },
+    { id: 'macula', nombre: 'Mácula y fóvea', color: '#f7d154', nota: 'Visión central y de detalle. Su degeneración deja una mancha en el centro y líneas torcidas.', pista: 'Su degeneración tuerce las líneas rectas', dir: [0, 0, -0.35], busca: /mácula|macular/i },
+    { id: 'papila_optica', nombre: 'Papila óptica', color: '#ffb48a', nota: 'Salida del nervio óptico y punto ciego. Excavada en el glaucoma; borrosa en la hipertensión intracraneal.', pista: 'Se excava en el glaucoma', dir: [0, 0, -0.35], busca: /papila|papiledema|neuritis óptica/i },
+    { id: 'iris', nombre: 'Iris', color: '#4f8a72', ancla: [0.4, -1, 0], nota: 'Diafragma del ojo. Su inflamación es la uveítis anterior: ojo rojo, dolor y pupila pequeña.', pista: 'Su inflamación da ojo rojo doloroso con miosis', dir: [0, 0, 1.55], busca: /uveítis|\biritis|\biris\b/i },
+    { id: 'cristalino', nombre: 'Cristalino', color: '#cfe0f2', ancla: [0, -0.3, 1], nota: 'La lente que enfoca. Si se opacifica, catarata.', pista: 'Si se opacifica, hay catarata', dir: [0, 0, 0.75], busca: /catarata|cristalino/i },
+    { id: 'zonula', nombre: 'Zónula', color: '#efe3b5', ancla: [0, 1, 0], nota: 'Fibras que sujetan el cristalino. Fallan en el síndrome de Marfan y el cristalino se desplaza hacia arriba.', pista: 'Falla en el síndrome de Marfan', dir: [0, 0, 0.75], busca: /marfan|subluxación del cristalino|ectopia/i },
+    { id: 'cuerpo_ciliar', nombre: 'Cuerpo ciliar', color: '#b5653f', ancla: [1, 0.5, 0], nota: 'Fabrica el humor acuoso y, al contraerse, relaja la zónula para enfocar de cerca.', pista: 'Fabrica el humor acuoso', dir: [0, 0, 1.15], busca: /cuerpo ciliar|acomodación/i },
+    { id: 'malla_trabecular', nombre: 'Malla trabecular', color: '#d8c06a', ancla: [0, 1, 0.3], nota: 'El filtro por el que drena el humor acuoso, en el ángulo entre iris y córnea.', pista: 'El filtro que falla en el glaucoma de ángulo abierto', dir: [0, 0, 1.95], busca: /glaucoma|presión intraocular/i },
+    { id: 'canal_schlemm', nombre: 'Canal de Schlemm', color: '#6d8fe0', ancla: [-0.6, -0.8, 0], nota: 'Anillo que recoge el humor acuoso filtrado y lo pasa a las venas.', pista: 'El anillo que lleva el humor acuoso a las venas', dir: [0, 0, 1.95] },
+    { id: 'humor_vitreo', nombre: 'Humor vítreo', color: '#dfeef0', nota: 'Gel que rellena el ojo. Al desprenderse con la edad da moscas volantes y puede rasgar la retina.', dir: [0, 0, 0], busca: /vítre/i },
+  ],
+  leccion: [
+    { titulo: 'Una cámara de 24 mm', texto: 'Tres capas: fuera, esclera y córnea; en medio, la úvea; dentro, la retina.', separar: 0.55, vista: { az: 68, el: 10 } },
+    { titulo: 'Las lentes', texto: 'La córnea hace la mayor parte del trabajo óptico. El cristalino ajusta el foco.', perla: 'Para ver de cerca, el músculo ciliar se contrae, la zónula se relaja y el cristalino se abomba. Con la edad deja de hacerlo: presbicia.', resaltar: ['cornea', 'cristalino', 'zonula'], vista: { az: 58, el: 8 } },
+    { titulo: 'El humor acuoso', texto: 'Nace en el cuerpo ciliar, pasa entre iris y cristalino, sale por la pupila y se filtra en el ángulo hacia el canal de Schlemm.', resaltar: ['cuerpo_ciliar', 'iris', 'malla_trabecular', 'canal_schlemm'], vista: { az: 62, el: 14, foco: ['cuerpo_ciliar', 'iris', 'malla_trabecular', 'cornea'] },
+      rutas: [{ color: '#8fe3ff', puntos: [[0, 0.53, 0.66], [0, 0.3, 0.7], [0, 0.08, 0.76], [0, 0.12, 0.9], [0, 0.34, 0.86], [0, 0.46, 0.79]] }, { color: '#8fe3ff', puntos: [[0, -0.53, 0.66], [0, -0.3, 0.7], [0, -0.08, 0.76], [0, -0.12, 0.9], [0, -0.34, 0.86], [0, -0.46, 0.79]] }] },
+    { titulo: 'Glaucoma: el desagüe atascado', texto: 'Si la malla se obstruye poco a poco, la presión sube sin avisar. Si el iris cierra el ángulo de golpe, hay dolor, halos y una pupila fija en midriasis media.', perla: 'Ojo rojo, dolor intenso, náuseas y midriasis media arreactiva: glaucoma agudo de ángulo cerrado. No dilates la pupila.', resaltar: ['malla_trabecular', 'canal_schlemm', 'iris'], vista: { az: 30, el: 12, foco: ['malla_trabecular', 'iris'] } },
+    { titulo: 'La película', texto: 'La retina recibe la imagen. En la mácula se lee y se reconocen las caras; alrededor se detecta el movimiento.', perla: 'Pérdida brusca e indolora con mancha rojo cereza: oclusión de la arteria central de la retina.', resaltar: ['retina', 'macula', 'papila_optica'], corte: 0.6, vista: { az: 40, el: 10 } },
+    { titulo: 'La salida', texto: 'En la papila se juntan las fibras del nervio óptico. No hay fotorreceptores: es tu punto ciego.', perla: 'Bordes borrosos en los dos ojos con cefalea matutina: papiledema. Descarta hipertensión intracraneal.', resaltar: ['papila_optica', 'macula'], vista: { az: 12, el: 6, foco: ['papila_optica', 'macula', 'retina'] } },
+  ],
+};

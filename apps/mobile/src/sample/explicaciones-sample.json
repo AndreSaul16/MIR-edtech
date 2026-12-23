@@ -1,0 +1,272 @@
+[
+  {
+    "id": "2026-001",
+    "clave": "Plantilla ficticia: 1",
+    "por_que_correcta": "La ingurgitación yugular es un signo de elevación de la presión venosa.",
+    "por_que_no": {
+      "1": "Coincide con la plantilla de demostración.",
+      "2": "«Sequedad de mucosas aislada» no responde al dato que pide este caso ficticio.",
+      "3": "«Bradicardia del deportista» no responde al dato que pide este caso ficticio.",
+      "4": "«Dolor a la palpación costal» no responde al dato que pide este caso ficticio."
+    },
+    "perla": "Relaciona los síntomas con los signos de congestión.",
+    "visual": {
+      "tipo": "mermaid",
+      "contenido": "flowchart TD\n  A[Disnea y edemas] --> B[Explorar signos de congestión]\n  B --> C[Presión venosa elevada]\n  C --> D[Ingurgitación yugular]"
+    },
+    "que_mirar": [],
+    "posible_desactualizada": {
+      "marca": false,
+      "motivo": ""
+    },
+    "confianza": "alta"
+  },
+  {
+    "id": "2026-002",
+    "clave": "Plantilla ficticia: 2",
+    "por_que_correcta": "Un cociente FEV1/FVC reducido orienta a un patrón obstructivo.",
+    "por_que_no": {
+      "1": "«Restrictivo confirmado» no responde al dato que pide este caso ficticio.",
+      "2": "Coincide con la plantilla de demostración.",
+      "3": "«Difusión normal demostrada» no responde al dato que pide este caso ficticio.",
+      "4": "«Patrón vascular específico» no responde al dato que pide este caso ficticio."
+    },
+    "perla": "Un cociente reducido orienta a obstrucción; la restricción exige valorar volúmenes.",
+    "visual": {
+      "tipo": "ninguno",
+      "contenido": ""
+    },
+    "que_mirar": [],
+    "posible_desactualizada": {
+      "marca": false,
+      "motivo": ""
+    },
+    "confianza": "alta"
+  },
+  {
+    "id": "2026-003",
+    "clave": "Plantilla ficticia: 3",
+    "por_que_correcta": "La acidemia junto con bicarbonato bajo es compatible con una acidosis metabólica.",
+    "por_que_no": {
+      "1": "«Alcalosis metabólica» no responde al dato que pide este caso ficticio.",
+      "2": "«Alcalosis respiratoria» no responde al dato que pide este caso ficticio.",
+      "3": "Coincide con la plantilla de demostración.",
+      "4": "«Equilibrio ácido-base normal» no responde al dato que pide este caso ficticio."
+    },
+    "perla": "Empieza por el pH y después identifica el componente que explica su dirección.",
+    "visual": {
+      "tipo": "ninguno",
+      "contenido": ""
+    },
+    "que_mirar": [],
+    "posible_desactualizada": {
+      "marca": false,
+      "motivo": ""
+    },
+    "confianza": "alta"
+  },
+  {
+    "id": "2026-004",
+    "clave": "Plantilla ficticia: 4",
+    "por_que_correcta": "El momento de inicio es un dato esencial ante un déficit neurológico brusco.",
+    "por_que_no": {
+      "1": "«Color favorito» no responde al dato que pide este caso ficticio.",
+      "2": "«Calzado habitual» no responde al dato que pide este caso ficticio.",
+      "3": "«Peso al nacer» no responde al dato que pide este caso ficticio.",
+      "4": "Coincide con la plantilla de demostración."
+    },
+    "perla": "En los cuadros de inicio brusco, reconstruye primero la cronología.",
+    "visual": {
+      "tipo": "ninguno",
+      "contenido": ""
+    },
+    "que_mirar": [],
+    "posible_desactualizada": {
+      "marca": false,
+      "motivo": ""
+    },
+    "confianza": "alta"
+  },
+  {
+    "id": "2026-005",
+    "clave": "Plantilla ficticia: 1",
+    "por_que_correcta": "La melena describe heces negras de características compatibles con sangre digerida.",
+    "por_que_no": {
+      "1": "Coincide con la plantilla de demostración.",
+      "2": "«Acolia» no responde al dato que pide este caso ficticio.",
+      "3": "«Esteatorrea» no responde al dato que pide este caso ficticio.",
+      "4": "«Tenesmo» no responde al dato que pide este caso ficticio."
+    },
+    "perla": "Define el síntoma antes de construir el diagnóstico diferencial.",
+    "visual": {
+      "tipo": "ninguno",
+      "contenido": ""
+    },
+    "que_mirar": [],
+    "posible_desactualizada": {
+      "marca": false,
+      "motivo": ""
+    },
+    "confianza": "alta"
+  },
+  {
+    "id": "2026-006",
+    "clave": "Plantilla ficticia: 2",
+    "por_que_correcta": "La combinación de TSH alta y T4 libre baja corresponde al patrón de hipotiroidismo primario.",
+    "por_que_no": {
+      "1": "«Hipertiroidismo primario» no responde al dato que pide este caso ficticio.",
+      "2": "Coincide con la plantilla de demostración.",
+      "3": "«Hipertiroidismo central» no responde al dato que pide este caso ficticio.",
+      "4": "«Función tiroidea normal» no responde al dato que pide este caso ficticio."
+    },
+    "perla": "Interpreta TSH y T4 libre de forma conjunta.",
+    "visual": {
+      "tipo": "ninguno",
+      "contenido": ""
+    },
+    "que_mirar": [],
+    "posible_desactualizada": {
+      "marca": false,
+      "motivo": ""
+    },
+    "confianza": "alta"
+  },
+  {
+    "id": "2026-007",
+    "clave": "Plantilla ficticia: 3",
+    "por_que_correcta": "La sensibilidad es la proporción de personas con enfermedad que presentan una prueba positiva.",
+    "por_que_no": {
+      "1": "«Especificidad» no responde al dato que pide este caso ficticio.",
+      "2": "«Valor predictivo positivo» no responde al dato que pide este caso ficticio.",
+      "3": "Coincide con la plantilla de demostración.",
+      "4": "«Prevalencia» no responde al dato que pide este caso ficticio."
+    },
+    "perla": "Sensibilidad: positivos entre quienes tienen la enfermedad.",
+    "visual": {
+      "tipo": "tabla",
+      "contenido": "| Medida | Denominador |\n| --- | --- |\n| Sensibilidad | Personas con enfermedad |\n| Especificidad | Personas sin enfermedad |"
+    },
+    "que_mirar": [],
+    "posible_desactualizada": {
+      "marca": false,
+      "motivo": ""
+    },
+    "confianza": "alta"
+  },
+  {
+    "id": "2026-008",
+    "clave": "Plantilla ficticia: 4",
+    "por_que_correcta": "Un esquema sin escala ni datos clínicos no permite establecer un diagnóstico.",
+    "por_que_no": {
+      "1": "«Permite medir el intervalo QT con precisión» no responde al dato que pide este caso ficticio.",
+      "2": "«Confirma una arritmia concreta» no responde al dato que pide este caso ficticio.",
+      "3": "«Sustituye un ECG de doce derivaciones» no responde al dato que pide este caso ficticio.",
+      "4": "Coincide con la plantilla de demostración."
+    },
+    "perla": "Comprueba escala, calibración y contexto antes de interpretar una imagen.",
+    "visual": {
+      "tipo": "ninguno",
+      "contenido": ""
+    },
+    "que_mirar": [
+      "La etiqueta de demostración.",
+      "La ausencia de escala y de información diagnóstica."
+    ],
+    "posible_desactualizada": {
+      "marca": false,
+      "motivo": ""
+    },
+    "confianza": "alta"
+  },
+  {
+    "id": "2026-009",
+    "clave": "Plantilla ficticia: 1",
+    "por_que_correcta": "El marcador no contiene información radiológica interpretable.",
+    "por_que_no": {
+      "1": "Coincide con la plantilla de demostración.",
+      "2": "«Inventar los hallazgos que no se ven» no responde al dato que pide este caso ficticio.",
+      "3": "«Asumir que la exploración es normal» no responde al dato que pide este caso ficticio.",
+      "4": "«Asignar un estadio tumoral» no responde al dato que pide este caso ficticio."
+    },
+    "perla": "Si la imagen no está disponible, no atribuyas hallazgos que no puedes observar.",
+    "visual": {
+      "tipo": "ninguno",
+      "contenido": ""
+    },
+    "que_mirar": [
+      "La etiqueta de demostración.",
+      "La ausencia de escala y de información diagnóstica."
+    ],
+    "posible_desactualizada": {
+      "marca": true,
+      "motivo": "Ejemplo de aviso: la imagen diagnóstica todavía no está disponible."
+    },
+    "confianza": "baja"
+  },
+  {
+    "id": "2026-010",
+    "clave": "Plantilla ficticia: anulada",
+    "por_que_correcta": "La plantilla de demostración anula esta pregunta; no tiene respuesta correcta puntuable.",
+    "por_que_no": {
+      "1": "La pregunta está anulada: ninguna opción puntúa.",
+      "2": "La pregunta está anulada: ninguna opción puntúa.",
+      "3": "La pregunta está anulada: ninguna opción puntúa.",
+      "4": "La pregunta está anulada: ninguna opción puntúa."
+    },
+    "perla": "La anulación la determina la plantilla, nunca la explicación.",
+    "visual": {
+      "tipo": "ninguno",
+      "contenido": ""
+    },
+    "que_mirar": [],
+    "posible_desactualizada": {
+      "marca": false,
+      "motivo": ""
+    },
+    "confianza": "alta"
+  },
+  {
+    "id": "2026-201",
+    "clave": "Plantilla ficticia: 2",
+    "por_que_correcta": "El volumen corpuscular medio expresa el volumen medio de los hematíes.",
+    "por_que_no": {
+      "1": "«Hemoglobina total» no responde al dato que pide este caso ficticio.",
+      "2": "Coincide con la plantilla de demostración.",
+      "3": "«Recuento de plaquetas» no responde al dato que pide este caso ficticio.",
+      "4": "«Tiempo de protrombina» no responde al dato que pide este caso ficticio."
+    },
+    "perla": "Clasifica el tamaño eritrocitario con el VCM.",
+    "visual": {
+      "tipo": "ninguno",
+      "contenido": ""
+    },
+    "que_mirar": [],
+    "posible_desactualizada": {
+      "marca": false,
+      "motivo": ""
+    },
+    "confianza": "alta"
+  },
+  {
+    "id": "2026-202",
+    "clave": "Plantilla ficticia: 3",
+    "por_que_correcta": "Las mediciones seriadas permiten valorar la trayectoria del crecimiento.",
+    "por_que_no": {
+      "1": "«Una talla aislada sin edad» no responde al dato que pide este caso ficticio.",
+      "2": "«El grupo sanguíneo aislado» no responde al dato que pide este caso ficticio.",
+      "3": "Coincide con la plantilla de demostración.",
+      "4": "«El número de calzado de los padres» no responde al dato que pide este caso ficticio."
+    },
+    "perla": "Para evaluar crecimiento, importa la trayectoria en el tiempo.",
+    "visual": {
+      "tipo": "ninguno",
+      "contenido": ""
+    },
+    "que_mirar": [],
+    "posible_desactualizada": {
+      "marca": false,
+      "motivo": ""
+    },
+    "confianza": "alta"
+  }
+]

@@ -1,0 +1,73 @@
+import { act, render, screen, waitFor } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
+import { MemoryRouter } from 'react-router-dom';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { db } from '../db';
+import { sampleContent, type Content } from '../content';
+import { decodeExamAction, isExamMarker } from '../lib/simulacro';
+import { Simulacro } from './Simulacro';
+const questions = Array.from({ length: 210 }, (_, i) => ({ ...sampleContent.questions[0], id: `2026-${String(i + 1).padStart(3, '0')}`, num: i + 1, reserva: i >= 200 }));
+const content: Content = { questions, explanations: {}, source: 'oficial' };
+const mount = () => render(<MemoryRouter><Simulacro content={content} /></MemoryRouter>);
+beforeEach(async () => {
+  await db.intentos.clear(); await db.estado.clear(); localStorage.clear();
+  vi.stubGlobal('fetch', vi.fn(async (url: string) => new Response(JSON.stringify(url.endsWith('manifest.json') ? { years: [{ year: 2026, explanations: false }] } : questions), { status: 200 })));
+});
+
+describe('exam screen', () => {
+  it('keeps all 210 questions and scores pending-image questions using the official 2025 key', async () => {
+    const exam = questions.map((q, i) => ({ ...q, id: q.id.replace('2026', '2025'), anio: 2025, imagen: undefined, imagen_pendiente: i === 0 }));
+    const published: Content = { questions: exam, explanations: {}, source: 'oficial', years: [{ year: 2025, explanations: false }] };
+    vi.stubGlobal('fetch', vi.fn(async (url: string) => new Response(JSON.stringify(url.endsWith('manifest.json') ? { years: published.years } : exam))));
+    render(<MemoryRouter><Simulacro content={published} /></MemoryRouter>);
+    await userEvent.click(screen.getByRole('button', { name: 'Iniciar simulacro' }));
+    expect(await screen.findByText('Imagen no disponible')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Pregunta 210' })).toBeInTheDocument();
+    await waitFor(() => expect(screen.getByRole('radio', { name: /1\. Ingurgitación/ })).toBeEnabled());
+    await userEvent.click(screen.getByRole('radio', { name: /1\. Ingurgitación/ }));
+    await userEvent.click(screen.getByRole('radio', { name: 'Segura' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Guardar y seguir →' }));
+    expect(await screen.findByRole('heading', { name: 'Pregunta 2 / 210' })).toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'Terminar simulacro' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Sí, terminar' }));
+    expect(await screen.findByText('1/200')).toBeInTheDocument();
+    expect(screen.getByText(/0 fallos · 199 blancos/)).toBeInTheDocument();
+  });
+  it('starts 210 questions, saves without revealing the solution, marks, pauses, resumes after remount and scores', async () => {
+    const user = userEvent.setup(); const view = mount();
+    await user.click(screen.getByRole('button', { name: 'Iniciar simulacro' }));
+    expect(await screen.findByRole('heading', { name: 'Pregunta 1 / 210' })).toBeInTheDocument();
+    await waitFor(() => expect(screen.getByRole('radio', { name: /2\. Sequedad/ })).toBeEnabled());
+    await user.click(screen.getByRole('button', { name: 'Marcar para revisar' }));
+    expect(await screen.findByRole('button', { name: 'Quitar marca' })).toHaveAttribute('aria-pressed', 'true');
+    await user.click(screen.getByRole('radio', { name: /2\. Sequedad/ }));
+    await user.click(screen.getByRole('radio', { name: 'Dudo' }));
+    await user.click(screen.getByRole('button', { name: 'Guardar y seguir →' }));
+    expect(await screen.findByRole('heading', { name: 'Pregunta 2 / 210' })).toBeInTheDocument();
+    expect(screen.queryByText(/Plantilla oficial/)).not.toBeInTheDocument();
+    const saved = (await db.intentos.toArray()).filter((a) => !isExamMarker(a));
+    expect(saved).toHaveLength(1); expect(saved[0]).toMatchObject({ modo: 'simulacro', elegida: 2, seguridad: 'dudo' });
+    expect(saved[0].simulacroId).toBeTruthy();
+    await user.click(screen.getByRole('button', { name: 'Pausar y sincronizar' }));
+    expect(await screen.findByRole('button', { name: 'Reanudar' })).toBeInTheDocument();
+    await act(async () => view.unmount()); mount();
+    expect(await screen.findByRole('button', { name: 'Reanudar' })).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Reanudar' }));
+    expect(await screen.findByRole('heading', { name: 'Pregunta 2 / 210' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Pregunta 1, contestada, marcada' })).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Terminar simulacro' }));
+    await user.click(screen.getByRole('button', { name: 'Sí, terminar' }));
+    expect(await screen.findByRole('heading', { name: 'Tu puntuación' })).toBeInTheDocument();
+    expect(screen.getByText(/1 fallos · 199 blancos/)).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Tiempo de respuesta por bloque' })).toBeInTheDocument();
+    const markers = (await db.intentos.toArray()).filter(isExamMarker);
+    expect(markers.some((a) => decodeExamAction(a.preguntaId)?.type === 'simulacro_iniciado')).toBe(true);
+    expect((await db.estado.get(`simulacro_iniciado:${saved[0].simulacroId}`))?.value).toMatchObject({ year: 2026 });
+  });
+  it('does not start a demo or incomplete exam as official', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => new Response('', { status: 404 })));
+    mount(); await userEvent.click(screen.getByRole('button', { name: 'Iniciar simulacro' }));
+    expect(await screen.findByRole('alert')).toHaveTextContent('No hay un examen oficial completo');
+    expect(await db.intentos.count()).toBe(0);
+  });
+});

@@ -1,0 +1,208 @@
+[
+  {
+    "id": "2026-001",
+    "anio": 2026,
+    "num": 1,
+    "enunciado": "En un caso ficticio, una paciente de 72 años presenta disnea de esfuerzo, ortopnea y edemas maleolares. ¿Qué hallazgo apoya un síndrome de congestión?",
+    "opciones": [
+      "Ingurgitación yugular",
+      "Sequedad de mucosas aislada",
+      "Bradicardia del deportista",
+      "Dolor a la palpación costal"
+    ],
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Cardiología",
+    "tema": "Insuficiencia cardiaca",
+    "bibliografia": "Material ficticio de interfaz. No procede de un examen ni de bibliografía oficial."
+  },
+  {
+    "id": "2026-002",
+    "anio": 2026,
+    "num": 2,
+    "enunciado": "Un paciente ficticio presenta una espirometría con cociente FEV1/FVC reducido. ¿Qué patrón funcional describe este dato?",
+    "opciones": [
+      "Restrictivo confirmado",
+      "Obstructivo",
+      "Difusión normal demostrada",
+      "Patrón vascular específico"
+    ],
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Neumología",
+    "tema": "Espirometría",
+    "bibliografia": "Material ficticio de interfaz. No procede de un examen ni de bibliografía oficial."
+  },
+  {
+    "id": "2026-003",
+    "anio": 2026,
+    "num": 3,
+    "enunciado": "En un ejercicio ficticio, una gasometría muestra pH 7,28 y bicarbonato bajo. ¿Qué alteración primaria es compatible con estos datos?",
+    "opciones": [
+      "Alcalosis metabólica",
+      "Alcalosis respiratoria",
+      "Acidosis metabólica",
+      "Equilibrio ácido-base normal"
+    ],
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Nefrología",
+    "tema": "Equilibrio ácido-base",
+    "bibliografia": "Material ficticio de interfaz. No procede de un examen ni de bibliografía oficial."
+  },
+  {
+    "id": "2026-004",
+    "anio": 2026,
+    "num": 4,
+    "enunciado": "En un caso ficticio se describe pérdida de fuerza en el hemicuerpo derecho de inicio brusco. ¿Qué dato de la historia es esencial recoger para orientar la atención urgente?",
+    "opciones": [
+      "Color favorito",
+      "Calzado habitual",
+      "Peso al nacer",
+      "Hora del inicio de los síntomas"
+    ],
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Neurología",
+    "tema": "Exploración",
+    "bibliografia": "Material ficticio de interfaz. No procede de un examen ni de bibliografía oficial."
+  },
+  {
+    "id": "2026-005",
+    "anio": 2026,
+    "num": 5,
+    "enunciado": "Un paciente ficticio refiere deposiciones negras, pegajosas y malolientes. ¿Qué término describe este hallazgo?",
+    "opciones": [
+      "Melena",
+      "Acolia",
+      "Esteatorrea",
+      "Tenesmo"
+    ],
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Digestivo",
+    "tema": "Semiología",
+    "bibliografia": "Material ficticio de interfaz. No procede de un examen ni de bibliografía oficial."
+  },
+  {
+    "id": "2026-006",
+    "anio": 2026,
+    "num": 6,
+    "enunciado": "En un ejercicio ficticio se observan TSH elevada y T4 libre reducida. ¿Qué patrón analítico representa?",
+    "opciones": [
+      "Hipertiroidismo primario",
+      "Hipotiroidismo primario",
+      "Hipertiroidismo central",
+      "Función tiroidea normal"
+    ],
+    "correcta": 2,
+    "reserva": false,
+    "asignatura": "Endocrinología",
+    "tema": "Tiroides",
+    "bibliografia": "Material ficticio de interfaz. No procede de un examen ni de bibliografía oficial."
+  },
+  {
+    "id": "2026-007",
+    "anio": 2026,
+    "num": 7,
+    "enunciado": "En una muestra ficticia, una prueba detecta 90 de los 100 casos de enfermedad. ¿Qué medida se obtiene al dividir 90 entre 100?",
+    "opciones": [
+      "Especificidad",
+      "Valor predictivo positivo",
+      "Sensibilidad",
+      "Prevalencia"
+    ],
+    "correcta": 3,
+    "reserva": false,
+    "asignatura": "Estadística",
+    "tema": "Pruebas diagnósticas",
+    "bibliografia": "Material ficticio de interfaz. No procede de un examen ni de bibliografía oficial."
+  },
+  {
+    "id": "2026-008",
+    "anio": 2026,
+    "num": 8,
+    "enunciado": "La imagen adjunta es un trazado esquemático ficticio, sin escala ni calibración. ¿Qué conclusión metodológica es adecuada?",
+    "opciones": [
+      "Permite medir el intervalo QT con precisión",
+      "Confirma una arritmia concreta",
+      "Sustituye un ECG de doce derivaciones",
+      "No permite establecer un diagnóstico clínico"
+    ],
+    "correcta": 4,
+    "reserva": false,
+    "asignatura": "Cardiología",
+    "tema": "Lectura de imágenes",
+    "bibliografia": "Material ficticio de interfaz. No procede de un examen ni de bibliografía oficial.",
+    "imagen": "/img/placeholder.svg"
+  },
+  {
+    "id": "2026-009",
+    "anio": 2026,
+    "num": 9,
+    "enunciado": "Se muestra un marcador gráfico de demostración en lugar de una imagen radiológica. ¿Cuál es la conducta adecuada en este ejercicio?",
+    "opciones": [
+      "Reconocer que falta la imagen diagnóstica",
+      "Inventar los hallazgos que no se ven",
+      "Asumir que la exploración es normal",
+      "Asignar un estadio tumoral"
+    ],
+    "correcta": 1,
+    "reserva": false,
+    "asignatura": "Radiología",
+    "tema": "Calidad de imagen",
+    "bibliografia": "Material ficticio de interfaz. No procede de un examen ni de bibliografía oficial.",
+    "imagen": "/img/placeholder.svg"
+  },
+  {
+    "id": "2026-010",
+    "anio": 2026,
+    "num": 10,
+    "enunciado": "Pregunta ficticia anulada por ambigüedad del enunciado. ¿Qué opción debe puntuar en el simulacro?",
+    "opciones": [
+      "La primera",
+      "La segunda",
+      "La tercera",
+      "Ninguna: se aplica una reserva válida"
+    ],
+    "correcta": null,
+    "reserva": false,
+    "asignatura": "Medicina preventiva",
+    "tema": "Pregunta anulada",
+    "bibliografia": "Material ficticio de interfaz. No procede de un examen ni de bibliografía oficial."
+  },
+  {
+    "id": "2026-201",
+    "anio": 2026,
+    "num": 201,
+    "enunciado": "Pregunta de reserva ficticia: ¿qué parámetro expresa el tamaño medio de los hematíes?",
+    "opciones": [
+      "Hemoglobina total",
+      "Volumen corpuscular medio",
+      "Recuento de plaquetas",
+      "Tiempo de protrombina"
+    ],
+    "correcta": 2,
+    "reserva": true,
+    "asignatura": "Hematología",
+    "tema": "Anemia",
+    "bibliografia": "Material ficticio de interfaz. No procede de un examen ni de bibliografía oficial."
+  },
+  {
+    "id": "2026-202",
+    "anio": 2026,
+    "num": 202,
+    "enunciado": "Pregunta de reserva ficticia: al valorar el crecimiento de un niño, ¿qué información permite estudiar su evolución?",
+    "opciones": [
+      "Una talla aislada sin edad",
+      "El grupo sanguíneo aislado",
+      "Mediciones seriadas en curvas por edad",
+      "El número de calzado de los padres"
+    ],
+    "correcta": 3,
+    "reserva": true,
+    "asignatura": "Pediatría",
+    "tema": "Historia clínica",
+    "bibliografia": "Material ficticio de interfaz. No procede de un examen ni de bibliografía oficial."
+  }
+]

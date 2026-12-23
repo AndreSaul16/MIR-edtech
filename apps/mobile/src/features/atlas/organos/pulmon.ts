@@ -1,0 +1,30 @@
+import type { Organo } from '../types';
+
+export const pulmon: Organo = {
+  id: 'pulmon', nombre: 'Pulmones', sistema: 'Neumología', gancho: 'Dónde cae lo que se aspira',
+  vista: { az: 0, el: 6 }, corte: { normal: [0, 0, -1], desde: 0.7, hasta: -0.35 },
+  asignaturas: ['Neumología', 'Anatomía', 'Radiología', 'Infecciosas', 'Oncología', 'Fisiología', 'Pediatría', 'Urgencias', 'Cirugía General'],
+  busca: /pulm[oó]n|pulmonar|neumon[ií]a|bronqui|bronco|lóbulo (superior|medio|inferior)|língula|tuberculosis|atelectasia|EPOC|\basma/i,
+  estructuras: [
+    { id: 'traquea', nombre: 'Tráquea y carina', color: '#dfe5dc', nota: 'Se divide en la carina, a la altura del ángulo de Louis (T4-T5).', pista: 'Se divide a la altura del ángulo de Louis', dir: [0, 0.55, 0], busca: /tráquea|traqueal|carina/i },
+    { id: 'bronquio_derecho', nombre: 'Bronquio derecho', color: '#c9dcc4', nota: 'El principal derecho es más ancho, más corto y más vertical que el izquierdo: por ahí se van los cuerpos extraños.', pista: 'Más ancho, corto y vertical: el camino de los cuerpos extraños', dir: [-0.12, 0.3, 0], busca: /cuerpo extraño|bronquio (principal )?derecho/i },
+    { id: 'bronquio_izquierdo', nombre: 'Bronquio izquierdo', color: '#b9d0ce', nota: 'Más largo y horizontal; pasa por debajo del cayado aórtico.', pista: 'Pasa por debajo del cayado aórtico', dir: [0.12, 0.3, 0] },
+    { id: 'arbol_bronquial', nombre: 'Bronquios lobares y segmentarios', color: '#9fc2b4', nota: 'Cada segmento tiene su bronquio y su arteria: por eso puede extirparse por separado.', dir: [0, 0, 0], busca: /bronquiectasia|segmentectomía/i },
+    { id: 'lobulo_superior_derecho', nombre: 'Lóbulo superior derecho', color: '#d98f8a', nota: 'Segmentos anterior y posterior. El posterior es zona típica de aspiración en decúbito.', dir: [-0.65, 0.5, 0.15], busca: /lóbulo superior derecho/i },
+    { id: 'segmento_apical_derecho', nombre: 'Segmento apical derecho', color: '#e6a9a0', nota: 'La relación ventilación/perfusión más alta del pulmón: rincón favorito de la reactivación tuberculosa.', pista: 'Zona típica de la reactivación tuberculosa', dir: [-0.55, 0.95, 0], busca: /tuberculosis (pulmonar|cavitada)|segmentos? apical|vértice pulmonar|pancoast/i },
+    { id: 'lobulo_medio', nombre: 'Lóbulo medio', color: '#c9736f', nota: 'Solo existe en el derecho. Al condensarse borra el borde cardíaco derecho.', pista: 'Su neumonía borra el borde cardíaco derecho', dir: [-0.75, -0.15, 0.6], busca: /lóbulo medio/i },
+    { id: 'lobulo_inferior_derecho', nombre: 'Lóbulo inferior derecho', color: '#b7625f', nota: 'Al condensarse borra el hemidiafragma. Sus basales reciben lo aspirado de pie o sentado.', pista: 'Su neumonía borra el hemidiafragma derecho', dir: [-0.6, -0.6, -0.3], busca: /lóbulo inferior derecho|base(s)? pulmonar/i },
+    { id: 'segmento_superior_derecho', nombre: 'Segmento superior (S6) derecho', color: '#dd8074', nota: 'Su bronquio sale hacia atrás: tumbado boca arriba, es de los primeros en recibir lo aspirado.', pista: 'Recibe lo aspirado cuando el paciente está boca arriba', dir: [-0.6, 0.15, -0.75], busca: /neumonía aspirativa|broncoaspira|absceso pulmonar/i },
+    { id: 'lobulo_superior_izquierdo', nombre: 'Lóbulo superior izquierdo', color: '#d59a93', nota: 'Incluye la língula, que equivale al lóbulo medio.', dir: [0.65, 0.6, 0.1], busca: /lóbulo superior izquierdo/i },
+    { id: 'lingula', nombre: 'Língula', color: '#c67c76', nota: 'Parte del lóbulo superior izquierdo. Al condensarse borra el borde cardíaco izquierdo.', pista: 'Su neumonía borra el borde cardíaco izquierdo', dir: [0.75, -0.05, 0.65], busca: /língula/i },
+    { id: 'lobulo_inferior_izquierdo', nombre: 'Lóbulo inferior izquierdo', color: '#b46a66', nota: 'Queda en gran parte detrás del corazón: su neumonía se escapa en la placa de frente.', pista: 'Su neumonía se esconde detrás del corazón', dir: [0.6, -0.55, -0.4], busca: /lóbulo inferior izquierdo/i },
+  ],
+  leccion: [
+    { titulo: 'Tres a la derecha, dos a la izquierda', texto: 'El pulmón derecho tiene tres lóbulos y diez segmentos. El izquierdo cede sitio al corazón: dos lóbulos y la língula.', separar: 0.35, vista: { az: 0, el: 6 } },
+    { titulo: 'El camino de un cacahuete', texto: 'El bronquio derecho es más ancho, más corto y más vertical. Lo que se aspira tiende a irse por ahí.', perla: 'Sibilancias en un solo lado en un niño pequeño: cuerpo extraño hasta que se demuestre lo contrario.', resaltar: ['traquea', 'bronquio_derecho', 'bronquio_izquierdo'], vista: { az: 0, el: 4, foco: ['traquea', 'bronquio_derecho', 'bronquio_izquierdo', 'arbol_bronquial'] }, rutas: [{ color: '#ffd27a', puntos: [{ tramo: 'traquea', sentido: 'baja' }, 'bronquio_derecho', 'lobulo_inferior_derecho'] }] },
+    { titulo: 'Aspirar tumbado', texto: 'Boca arriba, lo aspirado cae hacia atrás: segmento superior del lóbulo inferior y posterior del superior. Sentado, a los basales.', perla: 'Alcoholismo, mala dentadura y cavidad con nivel hidroaéreo: absceso por anaerobios.', resaltar: ['segmento_superior_derecho'], vista: { az: -145, el: 10 }, rutas: [{ color: '#ffd27a', puntos: ['traquea', 'bronquio_derecho', 'segmento_superior_derecho'] }] },
+    { titulo: 'El vértice', texto: 'Aquí la relación ventilación/perfusión es la más alta. Ese oxígeno favorece a M. tuberculosis, que al reactivarse prefiere los segmentos apicales y posteriores.', resaltar: ['segmento_apical_derecho'], vista: { az: -20, el: 22 } },
+    { titulo: 'El signo de la silueta', texto: 'Dos densidades iguales en contacto borran su límite. Si desaparece el borde cardíaco derecho, la neumonía está en el lóbulo medio.', perla: 'Borde cardíaco derecho: lóbulo medio. Borde izquierdo: língula. Diafragma: lóbulo inferior.', resaltar: ['lobulo_medio', 'lingula'], vista: { az: 0, el: 2 } },
+    { titulo: 'Lo que tapa el corazón', texto: 'De frente, el corazón esconde buena parte del lóbulo inferior izquierdo. La radiografía lateral lo descubre.', resaltar: ['lobulo_inferior_izquierdo'], vista: { az: 78, el: 6 } },
+  ],
+};

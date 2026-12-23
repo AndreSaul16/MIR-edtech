@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MIR visual</string>
+    <string name="title_activity_main">MIR visual</string>
+    <string name="package_name">app.mirvisual</string>
+    <string name="custom_url_scheme">app.mirvisual</string>
+</resources>

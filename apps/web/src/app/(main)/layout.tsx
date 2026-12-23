@@ -1,6 +1,7 @@
 import { MainNav } from '@/components/layout/MainNav';
 import { NotificationBell } from '@/components/notifications/NotificationBell';
 import { OnlineIndicator } from '@/components/pwa/OnlineIndicator';
+import { Toaster } from '@/components/ui/Toaster';
 
 export default function MainLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -18,6 +19,7 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
         </header>
         <main className="flex-1 px-4 pb-24 pt-6 md:px-8 md:pb-8">{children}</main>
       </div>
+      <Toaster />
     </div>
   );
 }

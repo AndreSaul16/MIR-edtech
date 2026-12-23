@@ -36,6 +36,14 @@
   --color-rating-good: #00cc66;
   --color-rating-easy: #0066ff;
 
+  /* Series de gráficas (SVG inline) */
+  --color-chart-1: #0066ff;
+  --color-chart-2: #00d4aa;
+  --color-chart-3: #ffaa00;
+  --color-chart-4: #ff3366;
+  --color-chart-5: #a855f7;
+  --color-chart-6: #38bdf8;
+
   /* Tipografía */
   --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
   --font-body: "Inter", system-ui, -apple-system, sans-serif;
@@ -73,4 +81,110 @@ body {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/*
+ * Componentes del design system (src/components/ui): animaciones y `<dialog>` nativo.
+ * Modal y Sheet usan <dialog> para foco atrapado + Escape gratis; aquí solo se estiliza
+ * el ::backdrop (Tailwind 4 alpha no soporta de forma fiable la variante `backdrop:`).
+ */
+dialog::backdrop {
+  background-color: rgb(10 10 15 / 0.75);
+  backdrop-filter: blur(2px);
+}
+
+dialog[open] {
+  animation-fill-mode: both;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slide-in-left {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slide-in-bottom {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 1.6s infinite;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.12s ease-out;
+}
+
+.animate-scale-in {
+  animation: scale-in 0.18s ease-out;
+}
+
+.animate-slide-in-right {
+  animation: slide-in-right 0.22s ease-out;
+}
+
+.animate-slide-in-left {
+  animation: slide-in-left 0.22s ease-out;
+}
+
+.animate-slide-in-bottom {
+  animation: slide-in-bottom 0.22s ease-out;
+}
+
+.animate-toast-in {
+  animation: toast-in 0.18s ease-out;
 }

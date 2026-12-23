@@ -3,16 +3,29 @@ import * as T from 'three';
 import { cargarGLB, Visor } from './visor';
 
 export const CAPAS = [
-  { id: 'huesos', nombre: 'Huesos', color: '#e8dcc0' },
-  { id: 'musculos', nombre: 'Músculos', color: '#b04a3e' },
-  { id: 'visceras', nombre: 'Vísceras', color: '#c98a6b' },
-  { id: 'arterias', nombre: 'Arterias', color: '#e2412f' },
-  { id: 'venas', nombre: 'Venas', color: '#4b7bc4' },
-  { id: 'nervioso', nombre: 'Nervioso', color: '#e9c46a' },
+  { id: 'huesos', nombre: 'Huesos', color: '#e8dcc0', rugosidad: 0.6 },
+  { id: 'musculos', nombre: 'Músculos', color: '#b04a3e', rugosidad: 0.48 },
+  { id: 'visceras', nombre: 'Vísceras', color: '#c98a6b', rugosidad: 0.42 },
+  { id: 'arterias', nombre: 'Arterias', color: '#e2412f', rugosidad: 0.34 },
+  { id: 'venas', nombre: 'Venas', color: '#4b7bc4', rugosidad: 0.4 },
+  { id: 'nervioso', nombre: 'Nervioso', color: '#e9c46a', rugosidad: 0.55 },
 ] as const;
 export type Capa = (typeof CAPAS)[number]['id'];
 
 type Pieza = { id: string; nombre: string; capa: Capa; caja: T.Box3; lote: T.BatchedMesh; instancia: number; base: T.Matrix4; color: T.Color };
+
+/** Oscurece los huecos con la sombra de su propia capa; con la pieza aislada se apaga, porque sus vecinas no están. */
+function tejido(roughness: number, uSombra: { value: number }) {
+  const m = new T.MeshStandardMaterial({ color: '#ffffff', roughness, side: T.DoubleSide });
+  m.onBeforeCompile = (shader) => {
+    shader.uniforms.uSombra = uSombra;
+    shader.vertexShader = `attribute float _sombra;\nvarying float vSombra;\n${shader.vertexShader}`.replace('#include <begin_vertex>', '#include <begin_vertex>\nvSombra = _sombra;');
+    shader.fragmentShader = `uniform float uSombra;\nvarying float vSombra;\n${shader.fragmentShader}`.replace('#include <opaque_fragment>', `
+      outgoingLight *= mix(vec3(1.0), 0.3 + 0.4 * diffuseColor.rgb, (1.0 - vSombra) * uSombra);
+      #include <opaque_fragment>`);
+  };
+  return m;
+}
 
 /** Cuerpo completo: cada capa es un BatchedMesh, así cientos de piezas cuestan pocas llamadas de dibujo. */
 export class VisorCuerpo extends Visor {
@@ -21,6 +34,7 @@ export class VisorCuerpo extends Visor {
   private capas = new Set<Capa>(['huesos']);
   private elegida?: Pieza;
   private aislada = false;
+  private readonly uSombra = { value: 1 };
 
   async cargar(url = '/organos/cuerpo.glb') {
     const { scene } = await cargarGLB(url);
@@ -32,11 +46,11 @@ export class VisorCuerpo extends Visor {
       o.userData = datos; porCapa.set(datos.capa, [...porCapa.get(datos.capa) ?? [], o]);
     });
     const azar = (n: string) => [...n].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % 1000 / 1000;
-    for (const { id: capa, color } of CAPAS) {
+    for (const { id: capa, color, rugosidad } of CAPAS) {
       const mallas = porCapa.get(capa) ?? [];
       const vertices = mallas.reduce((n, m) => n + m.geometry.attributes.position.count, 0);
       const indices = mallas.reduce((n, m) => n + m.geometry.index!.count, 0);
-      const lote = new T.BatchedMesh(mallas.length, vertices, indices, new T.MeshStandardMaterial({ color: '#ffffff', roughness: 0.5, side: T.DoubleSide }));
+      const lote = new T.BatchedMesh(mallas.length, vertices, indices, tejido(rugosidad, this.uSombra));
       lote.sortObjects = false; lote.visible = this.capas.has(capa); lote.name = capa;
       for (const m of mallas) {
         const instancia = lote.addInstance(lote.addGeometry(m.geometry));
@@ -62,6 +76,7 @@ export class VisorCuerpo extends Visor {
   }
 
   private refrescar() {
+    this.uSombra.value = this.aislada ? 0 : 1;
     for (const [capa, lote] of this.lotes) lote.visible = this.aislada ? this.elegida?.capa === capa : this.capas.has(capa) || this.elegida?.capa === capa;
     for (const p of this.piezas.values()) p.lote.setVisibleAt(p.instancia, this.aislada ? p === this.elegida : this.capas.has(p.capa) || p === this.elegida);
     this.invalidar();

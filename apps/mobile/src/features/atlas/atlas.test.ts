@@ -1,6 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import type { Pregunta } from '../../types';
+import { CICLO, fases, SALIDA, tanda, VIAJE } from './latido';
 import { ORGANOS } from './organos';
 import { enlace3D, preguntasDeOrgano } from './preguntas';
 import { RONDAS, sortear } from './reto';
@@ -21,7 +22,7 @@ describe.each(ORGANOS.map((o) => [o.id, o] as const))('%s', (id, organo) => {
   });
   it('no cita en la lección estructuras que no existen', () => {
     for (const p of organo.leccion) {
-      const citadas = [...p.resaltar ?? [], ...p.ocultar ?? [], ...p.vista?.foco ?? [], ...(p.rutas ?? []).flatMap((r) => r.puntos.flatMap((x) => typeof x === 'string' ? [x] : 'tramo' in x ? [x.tramo] : []))];
+      const citadas = [...p.resaltar ?? [], ...p.ocultar ?? [], ...p.contexto ?? [], ...p.vista?.foco ?? [], ...(p.rutas ?? []).flatMap((r) => r.puntos.flatMap((x) => typeof x === 'string' ? [x] : 'tramo' in x ? [x.tramo] : []))];
       expect(citadas.filter((c) => !ids.has(c)), p.titulo).toEqual([]);
     }
   });
@@ -30,6 +31,23 @@ describe.each(ORGANOS.map((o) => [o.id, o] as const))('%s', (id, organo) => {
     expect(new Set(r.map((e) => e.id)).size).toBe(RONDAS);
     for (const e of organo.estructuras) if (e.pista) expect(e.pista.toLowerCase()).not.toContain(e.nombre.toLowerCase());
   });
+});
+
+it.each([...ORGANOS.map((o) => [o.id, 'VEC2']), ['cuerpo', 'SCALAR']])('la sombra precalculada va en todas las piezas: %s', (id, type) => {
+  const b = readFileSync(`public/organos/${id}.glb`); const g = JSON.parse(b.subarray(20, 20 + b.readUInt32LE(12)).toString('utf8')) as { meshes: { primitives: { attributes: Record<string, number> }[] }[]; accessors: { type: string; count: number; normalized?: boolean }[] };
+  for (const { primitives: [{ attributes: a }] } of g.meshes) expect(g.accessors[a._SOMBRA]).toMatchObject({ type, normalized: true, count: g.accessors[a.POSITION].count });
+});
+
+it('la sangre solo cruza una válvula mientras está abierta', () => {
+  const valvulas = { av: 0.35, semilunar: 0.7 }; const dt = 0.005; const cruces = { av: 0, semilunar: 0 };
+  for (let s = 0; s < VIAJE - dt; s += dt) for (const parte of [0.05, 0.5, 0.95]) {
+    const u = (t: number) => { const [a, b] = tanda(t, valvulas.av, valvulas.semilunar); return a + (b - a) * parte; };
+    for (const v of ['av', 'semilunar'] as const) {
+      if (!(u(s) < valvulas[v] && u(s + dt) >= valvulas[v] + 1e-9)) continue;
+      cruces[v]++; expect(fases((s + dt / 2 + SALIDA) % CICLO)[v], `${v} a los ${s.toFixed(3)} s`).toBe(true);
+    }
+  }
+  expect(cruces).toEqual({ av: 3, semilunar: 3 });
 });
 
 it('el cuerpo completo trae todas las capas y nombres en español', () => {

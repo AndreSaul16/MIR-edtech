@@ -6,6 +6,10 @@ export type Estructura = {
   nombre: string;
   nota: string;
   color: string;
+  /** Cómo responde a la luz (ver TEJIDOS en visorOrgano.ts). */
+  tejido: 'musculo' | 'valvula' | 'arteria' | 'vena' | 'viscera' | 'nervioso' | 'conjuntivo' | 'cartilago' | 'lente';
+  /** Va por dentro de otras: atenuada, se sigue viendo bajo la silueta de fuera. */
+  interior?: boolean;
   /** Pista clínica para el reto; sin ella se pregunta por el nombre. */
   pista?: string;
   /** Dirección en el despiece; por defecto, desde el centro del órgano. */
@@ -14,6 +18,8 @@ export type Estructura = {
   ancla?: Vec3;
   /** Escala fija, para separar superficies que en el modelo coinciden y parpadean. */
   holgura?: number;
+  /** Gel transparente: al cortarla no se dibuja por dentro y deja ver lo que hay detrás. */
+  gel?: boolean;
   /** Reconoce la estructura en una pregunta oficial. */
   busca?: RegExp;
 };
@@ -37,12 +43,15 @@ export type Escena = {
   /** Qué hacer con lo no resaltado. */
   resto?: 'normal' | 'fantasma' | 'oculto';
   ocultar?: string[];
+  /** Qué siluetas acompañan a lo resaltado; el resto se oculta. Sin ella, todas. */
+  contexto?: string[];
   /** 0 = montado, 1 = despiece completo. */
   separar?: number;
   /** 0 = entero, 1 = corte hasta el final del recorrido. */
   corte?: number;
   rutas?: Ruta[];
-  latido?: boolean;
+  /** «lento»: a cámara lenta, para seguir la sangre válvula a válvula. */
+  latido?: boolean | 'lento';
 };
 
 export type Paso = Escena & { titulo: string; texto: string; perla?: string };
@@ -54,8 +63,6 @@ export type Organo = {
   gancho: string;
   vista: Vista;
   corte: { normal: Vec3; desde: number; hasta: number };
-  /** Opacidad de lo atenuado; baja donde hay muchas capas superpuestas. */
-  fantasma?: number;
   estructuras: Estructura[];
   leccion: Paso[];
   asignaturas: string[];

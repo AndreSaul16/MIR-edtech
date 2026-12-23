@@ -54,6 +54,20 @@ const CINGULO = ['cingulate_gyrus_rostral_anterior_part', 'cingulate_gyrus_cauda
 const INSULA = ['long_insular_gyri', 'short_insular_gyri'];
 const both = (...names) => names.flatMap((n) => [`${n}_L`, `${n}_R`]);
 
+/**
+ * Piezas que encierran un volumen y al cortarlas se pintan macizas. Fuera quedan las abiertas
+ * (vasos, aurícula izquierda, columnas renales, tálamo) y los lóbulos del pulmón y segmentos del hígado:
+ * además de abiertos, macizos taparían los bronquios y vasos de dentro. El vítreo tampoco: escondería la retina.
+ */
+export const MACIZAS = {
+  corazon: ['auricula_derecha', 'ventriculo_derecho', 'ventriculo_izquierdo', 'tabique_interventricular', 'papilar_anterolateral', 'papilar_posteromedial', 'papilares_derechos'],
+  rinon: ['capsula', 'corteza', 'piramides'],
+  ojo: ['cornea', 'esclera', 'coroides', 'retina', 'macula', 'cristalino'],
+  cerebro: ['lobulo_frontal', 'corteza_motora', 'area_broca', 'corteza_somatosensitiva', 'lobulo_parietal', 'lobulo_temporal', 'lobulo_occipital', 'insula', 'giro_cingulado', 'hemisferio_derecho', 'hipocampo', 'caudado', 'putamen', 'globo_palido', 'nucleo_subtalamico', 'sustancia_negra', 'cuerpo_calloso', 'mesencefalo', 'protuberancia', 'bulbo', 'cerebelo'],
+};
+/** Sus huecos son la unión con la pieza vecina (papilares con su pared, pirámides con su papila) o grietas de 0,1 mm (cerebelo): se cierran ahí. */
+export const TAPAR = ['ventriculo_derecho', 'papilares_derechos', 'piramides', 'cerebelo'];
+
 export const ORGANS = {
   corazon: {
     auricula_derecha: s('heart-f', ['right_cardiac_atrium'], 5000),
@@ -79,6 +93,7 @@ export const ORGANS = {
     coronaria_derecha: s('vasc', ['right_coronary_artery', 'right_marginal_artery', 'posterior_left_ventricular_branch'], 4500),
     descendente_posterior: s('vasc', ['left_posterior_descending_branch_of_circumflex_branch_of_left_coronary_artery'], 1800),
     seno_coronario: s('vasc', ['coronary_sinus'], 2200),
+    venas_cardiacas: s('vasc', ['great_cardiac_vein', 'middle_cardiac_vein', 'small_cardiac_vein', 'anterior_cardiac_vein', 'posterior_vein_of_left_ventricle', 'left_marginal_vein'], 9000),
   },
   rinon: {
     capsula: s('kidney-l', ['kidney_capsule_L'], 6000),
@@ -93,9 +108,9 @@ export const ORGANS = {
     vena_renal: s('vasc', ['left_renal_vein'], 2600),
   },
   pulmon: {
-    traquea: s('trachea', ['trachea', 'tracheal_cartilage', 'carina'], 9000, { maxY: 0.6 }),
-    bronquio_derecho: s('bronchus', ['right_main_bronchus', 'cartilage_of_main_bronchus_R'], 5000),
-    bronquio_izquierdo: s('bronchus', ['left_main_bronchus', 'cartilage_of_main_bronchus_L'], 5000),
+    traquea: s('trachea', ['trachea', 'tracheal_cartilage', 'carina'], 18000, { maxY: 0.6 }),
+    bronquio_derecho: s('bronchus', ['right_main_bronchus', 'cartilage_of_main_bronchus_R'], 10000),
+    bronquio_izquierdo: s('bronchus', ['left_main_bronchus', 'cartilage_of_main_bronchus_L'], 10000),
     arbol_bronquial: s('lung', ['left_superior_lobar_bronchus', 'left_inferior_lobar_bronchus', 'left_anterior_basal_bronchus', 'left_lingula_superior_bronchus', 'left_apical_bronchus', 'left_posterior_basal_bronchus', 'left_medial_basal_bronchus', 'left_superior_bronchus', 'left_anterior_bronchus', 'left_posterior_bronchus', 'left_lateral_basal_bronchus', 'left_lingula_inferior_bronchi', 'right_middle_lobar_bronchus', 'right_superior_lobar_bronchus', 'right_inferior_lobar_bronchus', 'right_anterior_bronchus', 'right_lateral_basal_bronchus', 'right_lateral_bronchus', 'right_medial_bronchus', 'right_medial_basal_bronchus', 'right_posterior_basal_bronchus', 'right_posterior_bronchus', 'right_superior_bronchus', 'right_apical_bronchus', 'right_anterior_basal_bronchus'], 14000),
     lobulo_superior_derecho: s('lung', ['right_anterior_bronchopulmonary_segm', 'right_posterior_bronchopulmonary_segment'], 3900),
     segmento_apical_derecho: s('lung', ['right_apical_bronchopulmonary_segment'], 1176),
@@ -123,41 +138,41 @@ export const ORGANS = {
     vena_cava_inferior: s('vasc', ['inferior_vena_cava_a', 'inferior_vena_cava_b'], 3000, { minY: 0.25, maxY: 0.42 }),
   },
   cerebro: {
-    lobulo_frontal: s('brain', left(...FRONTAL), 16000),
-    corteza_motora: s('brain', left(...MOTOR), 6000),
-    area_broca: s('brain', left(...BROCA), 4000),
-    corteza_somatosensitiva: s('brain', left(...SENSITIVA), 5000),
-    lobulo_parietal: s('brain', left(...PARIETAL), 11000),
-    lobulo_temporal: s('brain', left(...TEMPORAL), 12000),
-    lobulo_occipital: s('brain', left(...OCCIPITAL), 9000),
-    insula: s('brain', left(...INSULA), 1800),
-    giro_cingulado: s('brain', left(...CINGULO), 3500),
-    hemisferio_derecho: s('brain', [...FRONTAL, ...PARIETAL, ...TEMPORAL, ...OCCIPITAL, ...MOTOR, ...SENSITIVA, ...BROCA, ...CINGULO].map((n) => `${n}_L`), 26000),
+    lobulo_frontal: s('brain', left(...FRONTAL), 32000),
+    corteza_motora: s('brain', left(...MOTOR), 12000),
+    area_broca: s('brain', left(...BROCA), 8000),
+    corteza_somatosensitiva: s('brain', left(...SENSITIVA), 10000),
+    lobulo_parietal: s('brain', left(...PARIETAL), 22000),
+    lobulo_temporal: s('brain', left(...TEMPORAL), 24000),
+    lobulo_occipital: s('brain', left(...OCCIPITAL), 18000),
+    insula: s('brain', left(...INSULA), 2698),
+    giro_cingulado: s('brain', left(...CINGULO), 7000),
+    hemisferio_derecho: s('brain', [...FRONTAL, ...PARIETAL, ...TEMPORAL, ...OCCIPITAL, ...MOTOR, ...SENSITIVA, ...BROCA, ...CINGULO].map((n) => `${n}_L`), 52000),
     hipocampo: s('brain', left('head_of_hippocampus', 'body_of_hippocampus', 'tail_of_hippocampus'), 1400),
     amigdala: s('brain', left('amygdaloid_complex'), 680),
-    caudado: s('brain', left('head_of_caudate', 'body_of_caudate', 'tail_of_caudate'), 3000),
+    caudado: s('brain', left('head_of_caudate', 'body_of_caudate', 'tail_of_caudate'), 4784),
     putamen: s('brain', left('putamen', 'optic_radiation'), 1900),
     globo_palido: s('brain', left('external_segment_of_globus_pallidus', 'internal_segment_of_globus_pallidus'), 1090),
-    talamo: s('brain', left('thalamus'), 2500),
+    talamo: s('brain', left('thalamus'), 5000),
     nucleo_subtalamico: s('brain', left('subthalamic_nucleus'), 204),
     sustancia_negra: s('brain', left('substantia_nigra'), 118),
-    cuerpo_calloso: s('brain', both('corpus_callosum'), 4000),
+    cuerpo_calloso: s('brain', both('corpus_callosum'), 8000),
     mesencefalo: s('brain', both('midbrain_tegmentum', 'cerebral_peduncle_crus_cerebri', 'superior_colliculus', 'inferior_colliculus'), 2600),
     protuberancia: s('brain', both('basilar_part_of_pons', 'pontine_tegmentum'), 2800),
     bulbo: s('brain', both('pyramidal_part_of_medulla_oblongata', 'tegmentum_of_medulla_oblongata', 'inferior_olive'), 1700),
-    cerebelo: s('brain', both('lateral_hemisphere_of_cerebellum', 'paravermis_of_cerebellum', 'cerebellar_vermis'), 16000),
+    cerebelo: s('brain', both('lateral_hemisphere_of_cerebellum', 'paravermis_of_cerebellum', 'cerebellar_vermis'), 32000),
   },
   ojo: {
     cornea: s('eye', ['cornea_L'], 2500),
     esclera: s('eye', ['sclera_L'], 6000),
-    coroides: s('eye', ['optic_choroid_L'], 6000),
+    coroides: s('eye', ['optic_choroid_L'], 12100),
     retina: s('eye', ['retina_L'], 6000),
     macula: s('eye', ['macula_lutea_L', 'fovea_L'], 1200),
     papila_optica: s('eye', ['optic_disc_L'], 1500),
-    iris: s('eye', ['iris_L'], 5000),
+    iris: s('eye', ['iris_L'], 15000),
     cristalino: s('eye', ['lens_L'], 1684),
     zonula: s('eye', ['suspensory_ligament_of_lens_L'], 6000),
-    cuerpo_ciliar: s('eye', ['ciliary_body_L', 'ciliary_processes_L'], 9000),
+    cuerpo_ciliar: s('eye', ['ciliary_body_L', 'ciliary_processes_L'], 27000),
     malla_trabecular: s('eye', ['trabecular_meshwork_L'], 5000),
     canal_schlemm: s('eye', ['schlemms_canal_L'], 3000),
     humor_vitreo: s('eye', ['vitreous_humor_L'], 4000),

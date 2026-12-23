@@ -11,6 +11,7 @@ import { ALL_EXTENSIONS } from '@gltf-transform/extensions';
 import { meshopt } from '@gltf-transform/functions';
 import { MeshoptEncoder, MeshoptSimplifier } from 'meshoptimizer';
 import { clasificar } from './nombres.mjs';
+import { sombras } from './sombra.mjs';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const source = resolve(root, '.organ-cache/body');
@@ -45,7 +46,7 @@ const document = new Document(); const buffer = document.createBuffer(); const s
 document.getRoot().getAsset().copyright = 'BodyParts3D, © The Database Center for Life Science, CC BY 4.0, vía ashemag/human-atlas. Modificado: agrupado, simplificado y traducido.';
 const material = document.createMaterial('tejido').setDoubleSided(true);
 const accessor = (type, array) => document.createAccessor().setType(type).setArray(array).setBuffer(buffer);
-const tris = {}; let n = 0;
+const tris = {}; let n = 0; const piezas = [];
 for (const { capa, nombre, lado, parts } of groups.values()) {
   const positions = []; const normals = []; const indices = [];
   for (const part of parts) {
@@ -83,10 +84,18 @@ for (const { capa, nombre, lado, parts } of groups.values()) {
     for (const i of reduced) indices.push(base + i);
   }
   tris[capa] = (tris[capa] ?? 0) + indices.length / 3;
-  scene.addChild(document.createNode(`p${n++}`).setExtras({ capa, nombre: lado ? `${nombre} (${lado})` : nombre })
+  piezas.push({ capa, nombre: lado ? `${nombre} (${lado})` : nombre, positions: new Float32Array(positions), normals: new Float32Array(normals), indices: new Uint32Array(indices) });
+}
+// La sombra se calcula capa a capa: las capas se encienden y apagan, y un músculo oculto no debe oscurecer el hueso.
+for (const capa of new Set(piezas.map((p) => p.capa))) {
+  const suyas = piezas.filter((p) => p.capa === capa);
+  sombras(suyas, { radio: 0.05, rayos: 32, salto: 0.0005 }).forEach((s, i) => { suyas[i].sombra = s.filter((_, k) => k % 2 === 0); });
+}
+for (const { capa, nombre, positions, normals, indices, sombra } of piezas) {
+  scene.addChild(document.createNode(`p${n++}`).setExtras({ capa, nombre })
     .setMesh(document.createMesh().addPrimitive(document.createPrimitive().setMaterial(material)
-      .setIndices(accessor('SCALAR', new Uint32Array(indices))).setAttribute('POSITION', accessor('VEC3', new Float32Array(positions)))
-      .setAttribute('NORMAL', accessor('VEC3', new Float32Array(normals))))));
+      .setIndices(accessor('SCALAR', indices)).setAttribute('POSITION', accessor('VEC3', positions))
+      .setAttribute('NORMAL', accessor('VEC3', normals)).setAttribute('_SOMBRA', accessor('SCALAR', sombra).setNormalized(true)))));
 }
 // Un único volumen de cuantización: todas las piezas comparten transformación y se pueden dibujar por lotes.
 await document.transform(meshopt({ encoder: MeshoptEncoder, level: 'medium', quantizationVolume: 'scene', quantizePosition: 16 }));

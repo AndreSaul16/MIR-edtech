@@ -29,6 +29,11 @@ export abstract class Visor {
   /** Repite el último encuadre al cambiar de tamaño, salvo que la persona ya haya movido la cámara. */
   protected ultimo?: () => void;
   private dirty = true;
+  /** Resolución mientras algo se mueve. */
+  private ratio = Math.min(devicePixelRatio, 2);
+  private movido = 0;
+  private afinado = false;
+  private afinar = true;
   private lentos = 0;
   private readonly observer: ResizeObserver;
   private down?: { x: number; y: number; t: number };
@@ -36,9 +41,10 @@ export abstract class Visor {
 
   constructor(protected readonly host: HTMLElement, protected readonly onTap: (id: string | null, x: number, y: number) => void) {
     this.dur = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 1;
-    this.renderer = new T.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
-    this.renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-    this.renderer.toneMapping = T.ACESFilmicToneMapping;
+    this.renderer = new T.WebGLRenderer({ antialias: true, alpha: true, stencil: true, powerPreference: 'high-performance' });
+    this.renderer.setPixelRatio(this.ratio);
+    // ACES lava los colores: una válvula azul acababa casi gris y ya no coincidía con su botón.
+    this.renderer.toneMapping = T.NeutralToneMapping;
     this.renderer.toneMappingExposure = 1.1;
     this.renderer.localClippingEnabled = true;
     const canvas = this.renderer.domElement;
@@ -82,17 +88,22 @@ export abstract class Visor {
     this.invalidar();
   }
 
-  private tick = (_: number, delta: number) => {
-    if (!this.dirty) return;
-    this.dirty = false;
+  private tick = (tiempo: number, delta: number) => {
+    // En reposo sobra tiempo: un último fotograma a más resolución, y se vuelve a la normal al mover.
+    const reposo = !this.dirty;
+    if (reposo && (!this.afinar || this.afinado || tiempo - this.movido < 0.15)) return;
+    if (!reposo) this.movido = tiempo;
+    this.dirty = false; this.afinado = reposo;
+    this.renderer.setPixelRatio(reposo ? Math.max(this.ratio, Math.min(devicePixelRatio, 3)) : this.ratio);
     this.renderer.render(this.scene, this.camera);
     this.onFrame?.();
+    if (reposo) return;
     // Si el móvil no llega (~25 fps sostenidos), se baja resolución antes que fluidez.
     this.lentos = delta > 38 ? this.lentos + 1 : Math.max(0, this.lentos - 1);
-    if (this.lentos > 24 && this.renderer.getPixelRatio() > 1) {
-      this.lentos = 0;
-      this.renderer.setPixelRatio(Math.max(1, this.renderer.getPixelRatio() - 0.5));
-      this.medir();
+    if (this.lentos > 24 && this.ratio > 1) {
+      this.lentos = 0; this.afinar = false;
+      this.ratio = Math.max(1, this.ratio - 0.5);
+      this.invalidar();
     }
   };
 

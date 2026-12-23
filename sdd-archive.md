@@ -59,7 +59,7 @@ requisito funcional de las specs originales — son el contrato; la matriz es el
 
 ## Qué entregó el ciclo (resumen de `CHANGELOG.md` [0.1.0])
 
-24 commits desde la baseline `24d9331` (scaffold post-design). Hitos principales:
+24 commits desde la baseline `d92fda2` (scaffold post-design). Hitos principales:
 
 - **Infraestructura viva**: Podman rootless (`deploy/podman/infra-compose.yml`) con PostgreSQL
   `timescaledb-ha:pg16` (incluye pgvector), MongoDB `rs0`, Redis 7; `scripts/smoke-e2e.sh`

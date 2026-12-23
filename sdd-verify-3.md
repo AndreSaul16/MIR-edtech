@@ -3,7 +3,7 @@
 **Change**: `mir-edtech-frontier-platform`
 **Date**: 2026-07-04
 **Mode**: **Validación viva** — infraestructura real en contenedores (Podman rootless) + servicios ejecutados con uvicorn + smoke e2e reproducible.
-**Scope**: Tercera pasada autónoma sobre la baseline `a9771e1` (verify-2 PASS acotado). Objetivo: pasar de "los servicios importan y los tests pasan sobre SQLite" a **"el sistema funciona de verdad contra PostgreSQL/Mongo/Redis reales"**, más modelos ML reales (FSRS-5, pgvector) y cierre de diseño (migraciones, ai-gen-svc, anatomy-svc, rutas UI).
+**Scope**: Tercera pasada autónoma sobre la baseline `7a9b3f1` (verify-2 PASS acotado). Objetivo: pasar de "los servicios importan y los tests pasan sobre SQLite" a **"el sistema funciona de verdad contra PostgreSQL/Mongo/Redis reales"**, más modelos ML reales (FSRS-5, pgvector) y cierre de diseño (migraciones, ai-gen-svc, anatomy-svc, rutas UI).
 
 ---
 

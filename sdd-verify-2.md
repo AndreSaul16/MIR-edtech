@@ -3,7 +3,7 @@
 **Change**: `mir-edtech-frontier-platform`
 **Date**: 2026-07-04
 **Mode**: Standard — con ejecución real de tests (venv Python + `npm`/`tsc`)
-**Scope**: Segunda pasada de apply autónoma sobre la baseline `24d9331` (reverify PASS 45%).
+**Scope**: Segunda pasada de apply autónoma sobre la baseline `d92fda2` (reverify PASS 45%).
 
 ---
 
